@@ -164,16 +164,16 @@ here 7340 0153 0056 0056, in A 7340 0000 2056 0056. See madlen/ITC.mad.''')
 
 M['PROGRAM'] = dict(lib='B', head='''
 PROGRAM - main program of variant B, "ASPID НА 57": open a card file on
-channel 57, run ASPID, close the file with STOPS (module PRINT8).
+channel 057 (Fortran unit 15), run ASPID, close the file with STOPS (module PRINT8).
 PRINT80 - the system name of the print routine, directed to PRINT8 here.''',
     decl=['WBEGIN:,SUBP,', 'ASPID:,SUBP,', 'PRINT8:,SUBP,', 'STOPS:,SUBP,', 'RETS:,SUBP,'],
     ext={1: 'WBEGIN', 2: 'ASPID', 3: 'PRINT8', 4: 'STOPS', 5: 'RETS'}, labels=L(_6='CH57'), data={6: 'L'},
-    com={(0, 0): 'return address of the job', (0, 1): 'STOPS will use it', (3, 0): 'open channel 57 from zone 0',
+    com={(0, 0): 'return address of the job', (0, 1): 'STOPS will use it', (3, 0): 'open channel 057 from zone 0',
          (4, 1): 'ASPID will return to STOPS'})
 
 M['PRINT8'] = dict(lib='B', be=1, head='''
 PRINT8 - in place of the print routine of the monitor: the printout of ASPID
-becomes a file of cards on channel 57. BILIST prints two pages side by side;
+becomes a file of cards on channel 057. BILIST prints two pages side by side;
 here the left 63 columns of a line go to the file at once, and the right part
 is kept in *ПPABAЯ* (66 lines of 12 words) and follows as a page of its own.
 Cards ".." start a page, "..NN" stand for NN empty lines.

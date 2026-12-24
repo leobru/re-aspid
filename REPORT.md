@@ -1,7 +1,10 @@
 # ASPID (АСПИД) library variants: comparison
 
-Numbers are octal for zones, codes and constants in tables; unit numbers (LUN)
-are decimal. Evidence is marked **run** (seen in an emulator run, decks in
+Numbers are octal for zones, codes and constants in tables. Two numberings of
+devices must not be mixed: **units** (LUN) of Fortran are decimal, **channels** of
+Диспак are octal and written here with a leading 0. Units 1–15 are channels
+041–057, both in Monitor-80 and in OS Dubna (**run**, units 1, 11, 15); units 50 and up are
+standard devices and have no channel of the same number. Evidence is marked **run** (seen in an emulator run, decks in
 `runs/`), **code** (read from the DTRAN text) or **inferred**.
 
 ## 1. Summary
@@ -11,7 +14,7 @@ There are three distinct variants of the library, and one formatter in them.
 | | Where | Header | Modules | Made for |
 |---|---|---|---|---|
 | A | volume 2048, logical zone 1470 | `10.02.84 М2 *ASPID*` | 28 | Monitor-80: output through Fortran units, 8-channel punched tape |
-| B | volume 2248, logical zone 2733 | `25.10.87 М2 ASPID НА 57` | 32 | as A, but the printout goes to a file on channel 57 |
+| B | volume 2248, logical zone 2733 | `25.10.87 М2 ASPID НА 57` | 32 | as A, but the printout goes to a file on channel 057 |
 | C | system library 22 of OS Dubna, tape 9 zone 172 | 31.08.88 | 28 (25 shared with A, 3 own) | called from the system, `*CALL ASPID*D` |
 
 - **B contains A unchanged**: all 28 modules are the same word for word; B adds 4.
@@ -65,9 +68,9 @@ What each variant does with them (**run**):
 
 ### Enabling unit 53
 
-The standard channel table of Monitor-80 has no unit 53 (only 50, 51, 52, 54 and
-1–16), so attaching a disk as channel 53 or 65 does not help. The unit has to be
-declared as a tape punch before `*EXECUTE` (`runs/FL-define-TP.b6`, **run**):
+The standard table of Monitor-80 has units 1–16, 50, 51, 52 and 54, but no 53.
+A disk on channel 053 does not help: that is unit 11. The unit has to be declared
+before `*EXECUTE`, as a tape punch (`runs/FL-define-TP.b6`, **run**):
 
     *perso:671470
     *main aspid
@@ -79,8 +82,17 @@ extracode 71. The standard `dispak` emulator does not implement punching to tape
 (`e71: unknown op 0`). `tools/dispak-ptape.patch` adds it: the rows go to the
 file named by `DISPAK_PTAPE`, and `tools/ptape.py` shows them.
 
-`*REFUSE:1` with `*DEFINE:53,41` (a disk on channel 41) also lets the job end
-normally on the standard emulator, but nothing was written to the disk (**run**).
+Unit 53 can also be put on a disk, and this works on the standard emulator
+(**run**). The second number of `*DEFINE` is a channel, and all of 041–057 belong to
+units 1–15, so one of these has to be given up first:
+
+    *refuse:11
+    *define:53,53
+
+This is unit 53 on channel 053, in place of unit 11. The guide of `runs/mkb/`
+then goes to the disk as Fortran records with the runs of blanks packed: 1233 of its
+1242 lines of text are there, the same as on the tape. `PTCONS` never closes the
+unit, so the last 9 stay in the buffer, and a short text does not reach the disk at all (`runs/FL-define-disk.b6`, the same with unit 1 and channel 041).
 
 ### What is on the tape
 
@@ -106,7 +118,7 @@ are underlined in the printout (`tools/ptcheck.py`).
 PTCONS was adapted for library 22 as well (**run**, `dubna/PTCONS.f`,
 `runs/lib22-tape/`; new code, not a find). OS Dubna has no tape driver, so parity,
 CR LF and filling to a word are done in the module, and the tape is written to a
-file. The tapes of A and C differ only around the full stop: C's `ITC` gives it no
+file on channel 053 (which is unit 11, not 53). The tapes of A and C differ only around the full stop: C's `ITC` gives it no
 shift, so fewer shifts are punched, and letters of one shape after it may come out
 in the other alphabet.
 
@@ -151,15 +163,15 @@ map shows the monitor's own `IOXXPTWT` (entry `PT8PUN`) and `IOXXPTWB` instead.
 
 ## 4. What B adds
 
-- `PROGRAM` — a main program: opens a file on channel 57 and starts ASPID, so
+- `PROGRAM` — a main program: opens a file on channel 057 and starts ASPID, so
   `*MAIN ASPID` is not needed.
 - `PRINT8` (`RETS`, `STOPS`) — replaces the system print routine and writes the
-  lines as card images (COSY) to channel 57, hence "ASPID НА 57". Monitor-80
+  lines as card images (COSY) to channel 057 (unit 15), hence "ASPID НА 57". Monitor-80
   warns that it should be removed from a personal library; it still works.
 - `ДИМИП` and its helper `IДИMДИ` — a separate utility that prints two
   63-character columns side by side with page numbers. ASPID does not call it.
 
-**Run**: with a scratch disk on channel 57 the printout contains no text, and
+**Run**: with a scratch disk on channel 057 the printout contains no text, and
 the formatted text is read back from the disk with `cosy2txt`.
 
 ## 5. Directives

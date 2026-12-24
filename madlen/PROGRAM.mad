@@ -1,6 +1,6 @@
 C=======================================================================
 C     PROGRAM - main program of variant B, "ASPID НА 57": open a card file on
-C     channel 57, run ASPID, close the file with STOPS (module PRINT8).
+C     channel 057 (Fortran unit 15), run ASPID, close the file with STOPS (module PRINT8).
 C     PRINT80 - the system name of the print routine, directed to PRINT8 here.
 C=======================================================================
  PROGRAM:,NAME,
@@ -15,7 +15,7 @@ C=======================================================================
  14,VTM,CH57
  ,ITA,13
  ,ITS,14
- 13,VJM,WBEGIN            . open channel 57 from zone 0
+ 13,VJM,WBEGIN            . open channel 057 from zone 0
  ,ATI,13
  ,UJ,ASPID                . ASPID will return to STOPS
  PRINT80:,ENTRY,

@@ -42,7 +42,7 @@ is physical zone − 4 (as on Dubna tapes). Physical 1474 → `*perso:601470`.
   tape with the printout. `runs/mkb/` — the Assembler guide done this way.
 - `dubna/PTCONS.f`, `dubna/PTE70.mad` — PTCONS (`ФЛ`, `FL`) for library 22, adapted
   from `fortran/PTCONS.f`; not a historical module. The tape goes to the file of
-  `*DISC:1/LOCAL` + `*FILE:LENTA,53,W`. `tools/lib22tape.py SOURCE OUTDIR` runs a text
+  `*DISC:1/LOCAL` + `*FILE:LENTA,53,W` (channel 053 = Fortran unit 11, not unit 53). `tools/lib22tape.py SOURCE OUTDIR` runs a text
   under `dubna` and decodes the tape; samples in `runs/lib22-tape/`.
 - `fortran/*.f`, `fortran/lib22/*.f` — recovered Fortran of all 23 Fortran
   modules (19 of A, ДИMИП of B, 3 of C); each compiles to the original DTRAN
@@ -75,7 +75,7 @@ B = A word for word (all 28 identical) + 4 modules:
 - `PROGRAM` (entry PRINT80): new main program — `WBEGIN(57 0000)`, sets
   RETS/STOPS, jumps to ASPID.
 - `PRINT8` (RETS, STOPS): replaces system PRINT8; turns printer lines into
-  card images written with `WRCARD`/`WRIEND` (COSY file on unit 57) —
+  card images written with `WRCARD`/`WRIEND` (COSY file on channel 057 = Fortran unit 15) —
   hence "ASPID НА 57"; common `*ПPABAЯ*` 792 words. Монитор-80 warns
   "исключите из личной библиотеки PRINT8".
 - `IДИMДИ` (IДИMДO): small helper (reads/packs words), used only by ДИMИП.
@@ -116,11 +116,15 @@ Texts in PTCONS/ДИMИП constants are КОИ-7/КОИ-8 (DTRAN shows them as L
 
 Final report: `REPORT.md`. Tools added: `directives.py` (directive table of
 ENDPR), `disw.py` (disassemble words of a zone). `runs/` has decks and outputs:
-A without and with `#ФЛ`/`#FL`, B on channel 57, C under `dubna`.
+A without and with `#ФЛ`/`#FL`, B on channel 057, C under `dubna`.
 
 DTRAN notes: negative offsets such as `7,XTA,-24` are decimal, `20B` octal;
 in PTCONS the real M7 is 0272, one less than the `7,VTM` shows. `UZA` in
 logical mode jumps when A = 0, i.e. on equality after AEX.
+
+Fortran units (decimal) are not Диспак channels (octal): units 1-15 = channels
+041-057 in Monitor-80 and Dubna. `*DEFINE:unit,channel`; `*REFUSE:11` +
+`*DEFINE:53,53` puts unit 53 on a disk at channel 053.
 
 `#FL`: needs `*DEFINE:53,TP` before `*EXECUTE` (and the dispak patch). The tape is
 КОИ-7 (even parity added by the monitor's driver); ordinary text lower case, emphasised text capitals.

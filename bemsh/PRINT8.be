@@ -1,5 +1,5 @@
 *     PRINT8 - in place of the print routine of the monitor: the printout of ASPID
-*     becomes a file of cards on channel 57. BILIST prints two pages side by side;
+*     becomes a file of cards on channel 057. BILIST prints two pages side by side;
 *     here the left 63 columns of a line go to the file at once, and the right part
 *     is kept in *ПPABAЯ* (66 lines of 12 words) and follows as a page of its own.
 *     Cards ".." start a page, "..NN" stand for NN empty lines.
