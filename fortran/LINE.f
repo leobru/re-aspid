@@ -1,0 +1,133 @@
+C     COLLECT AND JUSTIFY ONE OUTPUT LINE
+      SUBROUTINE LINE
+      INTEGER LAST,KEEP
+      INTEGER SYM,WID,SP,EN,BUF,WLIM,OUTDEN,BREAK,HY,HYFCHR
+      COMMON /ASP1/ INDENT,MARGIN,OUTDEN,JUSTIF,K1
+      COMMON /ASP2/ SYM,NPOS,WID,NCH,NW,SP(30),EN(30),BUF(256),
+     *K2(105),WLIM,K21(27),HY(8),IFHYF
+      COMMON /ASP3/ K3(20),HYFCHR
+      COMMON /ASP4/ K4(1548)
+      COMMON /ASP5/ MODE,BREAK,K5(7)
+      COMMON /ASP6/ K6(7),NERR,K61(3),ICENT,K62(3),INWORD
+      DATA ISIDE/1/,IFMORE/1/
+      IF(NPOS-WLIM-1) 10,10,1
+    1 WLIM=WID
+  101 L=MARGIN
+      J=EN(NW)+1
+  102 IF(WLIM-NCH) 2,3,3
+    2 NCH=WLIM
+      NERR=5
+      GO TO 5
+    3 IF(WLIM-MARGIN-NCH) 4,6,6
+    4 NERR=3
+    5 CALL ERROR
+      L=0
+      MARGIN=0
+    6 SP(1)=L
+      NPOS=L+NCH+1
+  103 DO 7 I=1,NCH
+      BUF(I)=BUF(J)
+    7 J=J+1
+      NW=1
+      EN(1)=NCH
+      EN(2)=NCH
+      SP(2)=1
+      IF(IFMORE) 20,90,20
+   10 KC=ICENT
+      ICENT=0
+      I=INDENT+MARGIN
+      L=I-OUTDEN
+      IF(L) 12,11,11
+   11 IF(WLIM-L) 13,13,15
+   12 IF(I-WLIM) 121,13,13
+  121 L=I
+      GO TO 14
+   13 L=0
+   14 NERR=4
+      CALL ERROR
+   15 SP(1)=L
+      INDENT=0
+      OUTDEN=0
+      IF(INWORD) 16,17,16
+   16 NPOS=NPOS+L
+      GO TO 18
+   17 EN(1)=0
+      NPOS=L
+   18 NW=0
+   19 WLIM=WID
+   20 IF(WLIM-NPOS) 22,21,21
+   21 NW=NW+1
+      CALL WORD
+      NPOS=NPOS+1
+      SP(NW+1)=1
+      EN(NW+1)=EN(NW)
+      IFMORE=BREAK
+      IF(BREAK) 20,211,20
+  211 BREAK=1
+   22 IF(NPOS-WLIM-1) 23,90,24
+   23 IF(KC) 90,90,25
+   24 NW=NW-1
+      IF(KC) 30,30,25
+   25 SP(1)=(WLIM-EN(NW)-NW-MARGIN+1)/2+MARGIN+1
+      KC=0
+      GO TO 90
+   30 IF(IFHYF) 31,50,31
+   31 K1L=WLIM-L-EN(NW)
+      IF(NW-1) 32,32,33
+   32 K2L=K1L
+      GO TO 34
+   33 K2L=K1L/(NW-1)
+   34 IF(K2L-2) 50,35,35
+   35 NW=NW+1
+      CALL HYPHEN
+      IF(HY(1)) 36,36,37
+   36 NW=NW-1
+      GO TO 50
+   37 K=HY(1)+1
+      N=HY(1)
+      M=WLIM-(NPOS-NCH)
+      DO 38 I=1,N
+      IF(M-IABS(HY(K))) 38,40,40
+   38 K=K-1
+      GO TO 36
+   40 IH=IABS(HY(K))
+      EN(NW)=EN(NW-1)+IH
+      IR=NCH-IH+1
+      EN(NW+1)=EN(NW)+IR-1
+      NCH=IR-1
+      IF(HY(K)) 50,41,41
+   41 EN(NW)=EN(NW)+1
+      EN(NW+1)=EN(NW+1)+1
+      J=EN(NW+1)+1
+      DO 42 I=1,IR
+      BUF(J)=BUF(J-1)
+   42 J=J-1
+      BUF(J)=HYFCHR
+   50 IF(JUSTIF) 51,90,51
+   51 IF(NW-1) 90,90,52
+   52 K1L=WLIM-L-EN(NW)
+      K2L=K1L/(NW-1)
+      K3L=K1L-(NW-1)*K2L
+      GO TO (60,70),ISIDE
+   60 IF(K2L-1) 63,63,61
+   61 K=NW-K3L
+      DO 62 I=2,K
+   62 SP(I)=K2L
+   63 IF(K3L) 90,90,64
+   64 K=NW-K3L+1
+      DO 65 I=K,NW
+   65 SP(I)=K2L+1
+      ISIDE=2
+      GO TO 90
+   70 ISIDE=1
+      IF(K3L) 90,73,71
+   71 K=K3L+1
+      DO 72 I=2,K
+   72 SP(I)=K2L+1
+   73 IF(K2L-1) 74,90,74
+   74 K=K3L+2
+      DO 75 I=K,NW
+   75 SP(I)=K2L
+   90 IF(NW.EQ.0) EN(1)=0
+      RETURN
+      END

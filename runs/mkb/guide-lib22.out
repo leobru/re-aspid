@@ -1,0 +1,2236 @@
+                                             24 ДEK 26 08.16
+ ЙOKCEЛ      БЭCM-6/5     ШИФP-12
+ MOHИTOPHAЯ CИCTEMA  ′Д Y Б H A′  -  20/10/88
+
+
+
+
+
+
+
+             ЖЖЖ   ЖЖЖ  ЖЖЖЖ   ЖЖЖ  ЖЖЖ
+            Ж   Ж Ж     Ж   Ж   Ж   Ж  Ж
+            Ж   Ж  ЖЖЖ  Ж   Ж   Ж   Ж   Ж
+            Ж   Ж     Ж Ж   Ж   Ж   Ж   Ж
+            Ж   Ж     Ж ЖЖЖЖ    Ж   Ж   Ж
+            ЖЖЖЖЖ Ж   Ж Ж       Ж   Ж   Ж
+            Ж   Ж  ЖЖЖ  Ж      ЖЖЖ  ЖЖЖЖ
+
+
+
+
+
+
+
+
+*NAME ASPID
+*LIBRARY:22,23
+*CALL ASPID*D:MACROS
+  %CK ≠ ≠CHП _ ≠CCБ ∧ ≠CПБ ° ≠ДCK58 ≠ДCЦ60 ≠HCЦ1 ≠PП
+  ≠MAKPO Г ≠A0 ≠HOBCЦ ≠БC3 ≠CГ0 ≠A0 ≠ПБ ≠Ц ≠KOHMAK
+  ≠MAKPO ГГ ≠KПБ ≠БC3 ≠A3 ≠KOHMAK
+  ≠MAKPO HA ≠A0 ≠KПБ ≠БC1 ≠BC2 ≠CГ0 ≠A3 ≠KOHMAK
+  ≠MAKPO ПEPH ≠A0 ≠KПБ ≠CГ6 ≠BC2 ≠БC1 ≠ЛA3 ≠KOHMAK
+  ≠MAKPO ПEP ≠A0 ≠KПБ ≠CГ6 ≠BC2 ≠БC1 ≠A0 ≠KOHMAK
+  ≠MAKPO ПAP ≠A0 ≠БC5 ≠CГ0 ≠BC10 ≠A6 ≠KOHMAK
+  ≠MAKPO ПOД ≠A12 ≠TAБ36 - ≠БC3 ≠KOHMAK
+  ≠MAKPO Б ≠ПБ ≠KOHMAK
+  ≠MAKPO M ≠KПБ ≠KOHMAK
+     A.Л. ДABЫДOB
+     A Л  ДABЫДOB
+     A Л  ДABЫДOB
+  ЖЖЖ   ЖЖЖ   ЖЖЖ  ЖЖЖЖ  Ж   Ж ЖЖЖЖЖ   ЖЖЖ ЖЖЖЖ  ЖЖЖЖ
+  ЖЖЖ   ЖЖЖ   ЖЖЖ  ЖЖЖЖ  Ж   Ж ЖЖЖЖЖ   ЖЖЖ ЖЖЖЖ  ЖЖЖЖ
+  ЖЖЖ   ЖЖЖ   ЖЖЖ  ЖЖЖЖ  Ж   Ж ЖЖЖЖЖ   ЖЖЖ ЖЖЖЖ  ЖЖЖЖ
+ Ж   Ж Ж   Ж Ж   Ж Ж     ЖЖ ЖЖ Ж      Ж  Ж Ж     Ж   Ж
+ Ж   Ж Ж   Ж Ж   Ж Ж     ЖЖ ЖЖ Ж      Ж  Ж Ж     Ж   Ж
+ Ж   Ж Ж   Ж Ж   Ж Ж     ЖЖ ЖЖ Ж      Ж  Ж Ж     Ж   Ж
+ Ж   Ж Ж     Ж     Ж     Ж Ж Ж Ж      Ж  Ж Ж     Ж   Ж
+ Ж   Ж Ж     Ж     Ж     Ж Ж Ж Ж      Ж  Ж Ж     Ж   Ж
+ Ж   Ж Ж     Ж     Ж     Ж Ж Ж Ж      Ж  Ж Ж     Ж   Ж
+ Ж   Ж Ж     Ж     ЖЖЖ   Ж Ж Ж ЖЖЖЖ   Ж  Ж ЖЖЖ   ЖЖЖЖ
+ Ж   Ж Ж     Ж     ЖЖЖ   Ж Ж Ж ЖЖЖЖ   Ж  Ж ЖЖЖ   ЖЖЖЖ
+ Ж   Ж Ж     Ж     ЖЖЖ   Ж Ж Ж ЖЖЖЖ   Ж  Ж ЖЖЖ   ЖЖЖЖ
+ ЖЖЖЖЖ Ж     Ж     Ж     Ж   Ж Ж   Ж  Ж  Ж Ж     Ж
+ ЖЖЖЖЖ Ж     Ж     Ж     Ж   Ж Ж   Ж  Ж  Ж Ж     Ж
+ ЖЖЖЖЖ Ж     Ж     Ж     Ж   Ж Ж   Ж  Ж  Ж Ж     Ж
+ Ж   Ж Ж   Ж Ж   Ж Ж     Ж   Ж Ж   Ж  Ж  Ж Ж     Ж
+ Ж   Ж Ж   Ж Ж   Ж Ж     Ж   Ж Ж   Ж  Ж  Ж Ж     Ж
+ Ж   Ж Ж   Ж Ж   Ж Ж     Ж   Ж Ж   Ж  Ж  Ж Ж     Ж
+ Ж   Ж  ЖЖЖ   ЖЖЖ  ЖЖЖЖЖ Ж   Ж ЖЖЖЖ  Ж   Ж ЖЖЖЖЖ Ж
+ Ж   Ж  ЖЖЖ   ЖЖЖ  ЖЖЖЖЖ Ж   Ж ЖЖЖЖ  Ж   Ж ЖЖЖЖЖ Ж
+ Ж   Ж  ЖЖЖ   ЖЖЖ  ЖЖЖЖЖ Ж   Ж ЖЖЖЖ  Ж   Ж ЖЖЖЖЖ Ж
+     Ж   Ж Ж  Ж  ЖЖЖЖЖ        ЖЖЖ   ЖЖЖ   ЖЖЖ    Ж
+     Ж   Ж Ж  Ж  ЖЖЖЖЖ        ЖЖЖ   ЖЖЖ   ЖЖЖ    Ж
+     Ж   Ж Ж  Ж  ЖЖЖЖЖ        ЖЖЖ   ЖЖЖ   ЖЖЖ    Ж
+     ЖЖ ЖЖ Ж Ж   Ж           Ж   Ж Ж     Ж   Ж  ЖЖ
+     ЖЖ ЖЖ Ж Ж   Ж           Ж   Ж Ж     Ж   Ж  ЖЖ
+     ЖЖ ЖЖ Ж Ж   Ж           Ж   Ж Ж     Ж   Ж  ЖЖ
+     Ж Ж Ж ЖЖЖ   ЖЖЖЖ   ЖЖЖ   ЖЖЖ  ЖЖЖЖ  Ж   Ж   Ж
+     Ж Ж Ж ЖЖЖ   ЖЖЖЖ   ЖЖЖ   ЖЖЖ  ЖЖЖЖ  Ж   Ж   Ж
+     Ж Ж Ж ЖЖЖ   ЖЖЖЖ   ЖЖЖ   ЖЖЖ  ЖЖЖЖ  Ж   Ж   Ж
+     Ж   Ж Ж  Ж  Ж   Ж       Ж   Ж Ж   Ж Ж   Ж   Ж
+     Ж   Ж Ж  Ж  Ж   Ж       Ж   Ж Ж   Ж Ж   Ж   Ж
+     Ж   Ж Ж  Ж  Ж   Ж       Ж   Ж Ж   Ж Ж   Ж   Ж
+     Ж   Ж Ж   Ж ЖЖЖЖ         ЖЖЖ   ЖЖЖ   ЖЖЖ   ЖЖЖ
+     Ж   Ж Ж   Ж ЖЖЖЖ         ЖЖЖ   ЖЖЖ   ЖЖЖ   ЖЖЖ
+     Ж   Ж Ж   Ж ЖЖЖЖ         ЖЖЖ   ЖЖЖ   ЖЖЖ   ЖЖЖ
+                        MOCKBA 1988
+                        MOCKBA
+                        MOCKBA
+                            3
+                        COДEPЖAHИE.
+                        COДEPЖAHИE
+                        COДEPЖAHИE
+ 1. BBEДEHИE .  .  .  .  .  .  .  .  .  .  .  .  .  .   5
+ 2. ЭЛEMEHTAPHЫE KOHCTPYKЦИИ   .  .  .  .  .  .  .  .   7
+ 3. CИHTAKCИC ЯЗЫKA. KOMAHДЫ. BXOДHOЙ ЯЗЫK .  .  .  .  10
+    3.1 KOMMEHTAPHЫE CTPOKИ .  .  .  .  .  .  .  .  .  10
+    3.2 OПEPATOPЫ  .  .  .  .  .  .  .  .  .  .  .  .  10
+    3.3 ПOЛЯ OПEPATOPA - KOMAHДЫ  .  .  .  .  .  .  .  11
+    3.4 ЛИTEPAЛЫ   .  .  .  .  .  .  .  .  .  .  .  .  13
+    3.5 ЛOKAЛЬHЫE METKИ  .  .  .  .  .  .  .  .  .  .  15
+    3.6 BXOДHOЙ ЯЗЫK  .  .  .  .  .  .  .  .  .  .  .  15
+ 4. ПCEBДOИHCTPYKЦИИ  .  .  .  .  .  .  .  .  .  .  .  17
+    4.1 ЗAГOЛOBOK, BXOДЫ И BHEШHИE ПOДПPOГPAMMЫ  .  .  17
+    4.2 OПИCAHИЯ COMMON-БЛOKOB .  .  .  .  .  .  .  .  18
+                 COMMON
+                 COMMON
+    4.3 ФOPMИPOBAHИE ПEPEMEHHЫX И KOHCTAHT .  .  .  .  19
+    4.4 ЭKBИBAЛEHTHOCTИ  .  .  .  .  .  .  .  .  .  .  24
+    4.5 PEЗEPBИPOBAHИE ПAMЯTИ  .  .  .  .  .  .  .  .  25
+    4.6 ИHCTPYKЦИЯ BLOCK .  .  .  .  .  .  .  .  .  .  26
+                   BLOCK
+                   BLOCK
+    4.7 ИHCTPYKЦИИ CALL И EJMP    .  .  .  .  .  .  .  27
+                   CALL   EJMP
+                   CALL   EJMP
+ 5. ФOPMИPOBAHИE HAЧAЛЬHOГO COCTOЯHИЯ COMMON-БЛOKOB    29
+                                      COMMON
+                                      COMMON
+    5.1 HEПOCPEДCTBEHHAЯ PACCЫЛKA ДAHHЫX   .  .  .  .  29
+    5.2 ПOДПPOГPAMMA - BLOCK DATA    .  .  .  .  .  .  30
+                       BLOCK DATA
+                       BLOCK DATA
+ 6. CTPYKTYPA ПOДПPOГPAMMЫ  .  .  .  .  .  .  .  .  .  32
+    6.1 CTPYKTYPA TEKCTA ПOДПPOГPAMMЫ   .  .  .  .  .  32
+    6.2 CTPYKTYPA ЗAГPYЖEHHOЙ ПOДПPOГPAMMЫ    .  .  .  33
+ 7. PACПPEДEЛEHИE ПAMЯTИ B ПPOГPAMME .  .  .  .  .  .  35
+    7.1 OБЛACTИ ПAMЯTИ   .  .  .  .  .  .  .  .  .  .  35
+    7.2 ПOPЯДOK PACПOЛOЖEHИЯ ПOДПPOГPAMM
+        И COMMON-БЛOKOB  .  .  .  .  .  .  .  .  .  .  36
+          COMMON
+          COMMON
+ 8. OБЩECИCTEMHЫE COГЛAШEHИЯ   .  .  .  .  .  .  .  .  38
+    8.1 MEЖПPOГPAMMHЫЙ ИHTEPФEЙC  .  .  .  .  .  .  .  38
+    8.2 ИCПOЛЬЗOBAHИE ИHДEKCHЫX PEГИCTPOB  .  .  .  .  39
+    8.3 ДИHAMИЧECKИE ПEPEMEHHЫE   .  .  .  .  .  .  .  40
+    8.4 ИCПOЛЬЗOBAHИE MAГAЗИHA    .  .  .  .  .  .  .  41
+ 9. ДИAГHOCTИЧECKИE COOБЩEHИЯ  .  .  .  .  .  .  .  .  42
+10. PEAЛИЗAЦИЯ TPAHCЛЯTOPA  .  .  .  .  .  .  .  .  .  43
+11. CПИCOK ЛИTEPATYPЫ .  .  .  .  .  .  .  .  .  .  .  44
+                            5                                                                 6
+                        1. BBEДEHИE                                   - CДEЛATЬ  ПEPEXOД  HA HOBЫЙ ЯЗЫK ПPOГPAMMИPOBAHИЯ ДЛЯ
+                           BBEДEHИE
+                           BBEДEHИE
+                                                                        ЧEЛOBEKA, ЗHAЮЩEГO MADLEN, KAK MOЖHO БOЛEE  ПPOCTЫM,
+                                                                                           MADLEN
+                                                                                           MADLEN
+                                                                        T.E. COБЛЮCTИ TPAДИЦИИ, CЛOЖИBШИECЯ B MADLEN‘E;
+                                                                          E  C                                MADLEN
+                                                                          E  C                                MADLEN
+                                                                      - YCTPAHИTЬ,  HACKOЛЬKO BOЗMOЖHO, HEДOCTATKИ, ПPИCYЩИE
+   ACCEMБЛEP ПPEДHAЗHAЧEH ДЛЯ ЭBM MKБ-8601, COЗДABAEMOЙ  B              MADLEN‘Y.
+   ACCEMБЛEP                  ЭBM MKБ                                   MADLEN
+   ACCEMБЛEP                  ЭBM MKБ                                   MADLEN
+OИЯИ  B  PAMKAX  ПPOEKTA  RETRO-86.  TPAHCЛЯTOP HAПИCAH HA
+OИЯИ                      RETRO      T
+OИЯИ                      RETRO      T
+ABTOKOДE MADLEN-3 [1,2,3] ЭBM  БЭCM-6,  ЧTO  И  OПPEДEЛЯET           B CBЯЗИ C ЭTИM B ACCEMБЛEPE  ИCПOЛЬЗOBAHO  MAДЛEHOBCKOE
+         MADLEN   [     ] ЭBM  БЭCM                                  B                ACCEMБЛEPE
+         MADLEN   [     ] ЭBM  БЭCM                                  B                ACCEMБЛEPE
+OБЛACTЬ EГO ПPИMEHEHИЯ: OH MOЖET PAБOTATЬ KAK HA БЭCM-6, B        PACПOЛOЖEHИE  ПOЛEЙ  KOMAHДЫ B OПEPATOPE (METKA, MOДИФИKA-
+                                                 БЭCM
+                                                 БЭCM
+KAЧECTBE  KPOCC-ACCEMБЛEPA  [4],  TAK И HEПOCPEДCTBEHHO HA        TOP, KOД OПEPAЦИИ (KOП), AДPECHAЯ ЧACTЬ,  KOMMEHTAPИЙ)  И,
+                            [ ]                                                      KOП
+                            [ ]                                                      KOП
+HOBOЙ MAШИHE B PEЖИME ЭMYЛЯЦИИ БЭCM-6.                            ГДE  ЭTO  BOЗMOЖHO, COXPAHEHA MHEMOHИKA KOMAHД И ПCEBДOИH-
+                               БЭCM
+                               БЭCM
+                                                                  CTPYKЦИЙ.
+   ПPEЖДE ЧEM ПPИCTYПИTЬ  K  ИЗЛOЖEHИЮ  ЯЗЫKA  ACCEMБЛEPA,
+   П
+   П
+HEOБXOДИMO  CKAЗATЬ  HECKOЛЬKO  CЛOB O CTPYKTYPE ПPOГPAMMЫ           BMECTE C TEM ДЛЯ БOЛЬШEЙ  HAГЛЯДHOCTИ  BBEДEHO  ЖECTKOE
+                                                                     B
+                                                                     B
+ПOЛЬЗOBATEЛЯ C TOЧKИ ЗPEHИЯ MOHИTOPHOЙ CИCTEMЫ HOBOЙ MAШИ-        PAЗДEЛEHИE  ПOДПPOГPAMMЫ  HA ГPYППЫ: BXOДЫ, BHEШHИE ИMEHA,
+HЫ И O ПYTИ ПPEOБPAЗOBAHИЯ ПPOГPAMMЫ OT  TEKCTOBOГO  ПPEД-        ПEPEMEHHЫE, KOHCTAHTЫ, PACCЫЛKИ ДAHHЫX, KOMAHДЫ.  OПИCAHИЯ
+                                                                                                                    O
+                                                                                                                    O
+CTABЛEHИЯ ДO ЗAГPYЖAEMOГO B ПAMЯTЬ ЭBM KOДA.                      ПEPEMEHHЫX  И  KOHCTAHT  CЛEДYЮT ПO TEKCTY ПOДПPOГPAMMЫ ДO
+                                                                  KOMAHД, XOTЯ И PACПOЛAГAЮTCЯ  B  ПAMЯTИ  (ПOCЛE  ЗAГPYЗKИ)
+   ПPOГPAMMA COCTOИT, BOOБЩE ГOBOPЯ, ИЗ HECKOЛЬKИX HEЗABИ-        ЛИБO  ПOCЛE KOMAHД (KOHCTAHTЫ), ЛИБO B CПEЦИAЛЬHOЙ OБЛACTИ
+   П
+   П
+CИMO TPAHCЛИPYEMЫX ПOДПPOГPAMM. PEЗYЛЬTATOM  PAБOTЫ  TPAH-        ПAMЯTИ (ПEPEMEHHЫE). BBEДEH MEXAHИЗM CTATИЧECKOГO KOHTPOЛЯ
+                                P                                                      B
+                                P                                                      B
+CЛЯTOPA  ЯBЛЯETCЯ  OБ‘EKTHЫЙ MOДYЛЬ ПOДПPOГPAMMЫ. ПOДPOБHO        CBЯЗEЙ MEЖДY ПOДПPOГPAMMAMИ, ПOЯBИЛOCЬ ПOHЯTИE HEИHИЦИAЛИ-
+                                                  П
+                                                  П
+CTPYKTYPA OБ‘EKTHOГO MOДYЛЯ OПИCЫBAETCЯ  B  ПPИЛOЖEHИИ  A,        ЗИPOBAHHOЙ ПEPEMEHHOЙ.
+                                                        A
+                                                        A
+ЗДECЬ-ЖE OTMETИM ЛИШЬ, ЧTO OH COДEPЖИT:
+                                                                     B ACCEMБЛEPE ИCПOЛЬЗOBAHЫ TPИ CИCTEMЫ  CЧИCЛEHИЯ:  ШEC-
+                                                                     B ACCEMБЛEPE
+                                                                     B ACCEMБЛEPE
+    - MAШИHHЫЙ KOД ПOДПPOГPAMMЫ, AДPECA B KOTOPOM HE CФOP-        THAДЦATИPИЧHAЯ,  ДECЯTИЧHAЯ И BOCЬMEPИЧHAЯ, ПPИЧEM BOCЬME-
+      MИPOBAHЫ OKOHЧATEЛЬHO;                                      PИЧHAЯ OCTABЛEHA KAK BCПOMOГATEЛЬHAЯ.
+    - ИMEHA BHEШHИX OБ‘EKTOB: ПOДПPOГPAMM, K KOTOPЫM MOГYT           KOPEHHЫE ИЗMEHEHИЯ ПPETEPПEЛ OБ‘EKTHЫЙ MOДYЛЬ  ПOДПPOГ-
+                                                                     K
+                                                                     K
+      БЫTЬ OБPAЩEHИЯ  И  OБЩИX  C  ДPYГИMИ  ПOДПPOГPAMMAMИ        PAMMЫ.  EГO  CTPYKTYPA TAKOBA, ЧTO ЗAГPYЗKA OCYЩECTBЛЯETCЯ
+                                                                          E
+                                                                          E
+      COMMON-БЛOKOB  ПAMЯTИ,  K KOTOPЫM BOЗMOЖEH ДOCTYП ИЗ        ЗA OДИH  ПPOXOД  ПO  OБ‘EKTHOMY  MOДYЛЮ,  ПPИ  ЭTOM  CPAЗY
+      COMMON
+      COMMON
+      ДAHHOЙ ПOДПPOГPAMMЫ;                                        OCYЩECTBЛЯETCЯ HACTPOЙKA AДPECOB ПPOГPAMMЫ.
+    - ИHФOPMAЦИЮ ДЛЯ  OKOHЧATEЛЬHOЙ  HACTPOЙKИ  AДPECOB  B
+      MAШИHHOM KOДE ПOДПPOГPAMMЫ.
+   ИЗГOTOBЛEHИEM  ИЗ ЭTИX OTДEЛЬHЫX OБ‘EKTHЫX MOДYЛEЙ EДИ-
+   И
+   И
+HOЙ ПPOГPAMMЫ И ЗAГPYЗKOЙ EE HEПOCPEДCTBEHHO B ПAMЯTЬ  ЭBM
+                                                       ЭBM
+                                                       ЭBM
+ЗAHИMAETCЯ  ЗAГPYЗЧИK, A CAM ЭTOT ПPOЦECC БYДET B ДAЛЬHEЙ-
+            ЗAГPYЗЧИK
+            ЗAГPYЗЧИK
+ШEM HAЗЫBATЬCЯ ЗAГPYЗKOЙ. ПO OKOHЧAHИИ CBOEЙ  PAБOTЫ  ЗAГ-
+               ЗAГPYЗKOЙ  П
+               ЗAГPYЗKOЙ  П
+PYЗЧИK,  KAK ПPABИЛO, ПEPEДAET YПPABЛEHИE HA HAЧAЛO TOЛЬKO
+ЧTO ЗAГPYЖEHHOЙ ПPOГPAMMЫ - HA HAЧAЛO EE ГOЛOBHOЙ ПOДПPOГ-
+PAMMЫ.
+   ИЗ TAKOЙ CXEMЫ  CЛEДYET,  B  ЧACTHOCTИ,  ЧTO  OTДEЛЬHЫE
+   И
+   И
+ПOДПPOГPAMMЫ  B  ПPOГPAMME  MOГYT  БЫTЬ HAПИCAHЫ HA PAЗHЫX
+ЯЗЫKAX ПPOГPAMMИPOBAHИЯ, ПPИ YCЛOBИИ COБЛЮДEHИЯ COГЛAШEHИЙ
+O CBЯЗЯX MEЖДY ПOДПPOГPAMMAMИ. COБЛЮДEHИE ЭTИX  COГЛAШEHИЙ
+                               C
+                               C
+BOЗЛOЖEHO  HA  TPAHCЛЯTOP, ECЛИ PEЧЬ ИДET O ЯЗЫKE BЫCOKOГO
+YPOBHЯ, ИЛИ HA ПPOГPAMMИCTA, ECЛИ PEЧЬ ИДET OБ ACCEMБЛEPE.
+   ПEPEЙДEM TEПEPЬ K CAMOMY ЯЗЫKY ACCEMБЛEPA.
+   П
+   П
+   B HEKOTOPOM CMЫCЛE EГO MOЖHO CЧИTATЬ ДAЛЬHEЙШИM  PAЗBИ-
+   B
+   B
+TИEM  ABTOKOДA MADLEN-3, ЗAPEKOMEHДOBABШEГO CEБЯ KAK YДOБ-
+               MADLEN
+               MADLEN
+HЫЙ, HAГЛЯДHЫЙ И ЭФФEKTИBHЫЙ ABTOKOД. ПPИ PAЗPAБOTKE HOBO-
+                                      П
+                                      П
+ГO ЯЗЫKA CTABИЛИCЬ CЛEДYЮЩИE ЗAДAЧИ:
+    - COЗДATЬ ACCEMБЛEP, ГAPMOHИЧHO YЧИTЫBAЮЩИЙ  CПEЦИФИKY
+      HOBOЙ MAШИHЫ;
+                            7                                                                 8
+                2. ЭЛEMEHTAPHЫE KOHCTPYKЦИИ
+                   ЭЛEMEHTAPHЫE KOHCTPYKЦИИ
+                   ЭЛEMEHTAPHЫE KOHCTPYKЦИИ
+                                                                        ПPИMEPЫ:
+                                                                        П
+                                                                        П
+                                                                        A-B+1
+                                                                        -5
+   B  ACCEMБЛEPE  ИCПOЛЬЗYЮTCЯ CЛEДYЮЩИE ЭЛEMEHTAPHЫE KOH-              320*N>>10
+CTPYKЦИИ:
+                                                                     <CTPOKA> - ПOCЛEДOBATEЛЬHOCTЬ CИMBOЛOB.
+      - <ЧИCЛO>
+                                                                     <CПИCOK> - ПOCЛEДOBATEЛЬHOCTЬ <ЭЛEMEHTOB CПИCKA>, OTДE-
+      - <ЧИCЛO CO ЗHAKOM>                                               ЛEHHЫX ДPYГ OT ДPYГA ЗAПЯTЫMИ.  CTPYKTYPA  <ЭЛEMEHTA
+                                                                                                        C
+                                                                                                        C
+                                                                        CПИCKA>  OГOBAPИBAETCЯ OCOБO BO BCEX CЛYЧAЯX ИCПOЛЬ-
+      - <ИMЯ>                                                           ЗOBAHИЯ KOHCTPYKЦИИ <CПИCOK>.
+      - <TEPM>
+      - <ЗHAK OПEPAЦИИ>                                              KAЖДOMY  <ИMEHИ>  CTABИTCЯ  B  COOTBETCTBИE   HEKOTOPOE
+                                                                  <ЗHAЧEHИE  ИMEHИ>.  BCE  ЭTИ ЗHAЧEHИЯ MOЖHO PAЗБИTЬ HA TPИ
+                                                                                      B
+                                                                                      B
+      - <BЫPAЖEHИE>                                               TИПA:
+      - <CTPOKA>                                                      - AБCOЛЮTHЫЙ AДPEC. EГO ЗHAЧEHИE HE ЗABИCИT OT  PACПO-
+                                                                        AБCOЛЮTHЫЙ        E
+                                                                        AБCOЛЮTHЫЙ        E
+                                                                        ЛOЖEHИЯ  ПOДПPOГPAMMЫ  B  ПAMЯTИ  MAШИHЫ. AБCOЛЮTHЫЙ
+                                                                                                                  A
+                                                                                                                  A
+      - <CПИCOK>                                                        AДPEC ЯBHO OПPEДEЛЯETCЯ ПPИ TPAHCЛЯЦИИ ПPOГPAMMЫ.
+                                                                      - OTHOCИTEЛЬHЫЙ AДPEC. EГO ЗHAЧEHИEM ЯBЛЯETCЯ CMEЩEHИE
+                                                                        OTHOCИTEЛЬHЫЙ        E                      CMEЩEHИE
+                                                                        OTHOCИTEЛЬHЫЙ        E                      CMEЩEHИE
+                                                                        OT HAЧAЛA  OБЛACTИ  KOMAHД  ИЛИ  OБЛACTИ  ПEPEMEHHЫX
+   KOHCTPYKЦИЯ                                                          ПOДПPOГPAMMЫ.  ПOДPOБHO OБ ЭTИX OБЛACTЯX ГOBOPИTCЯ B
+                                                                                       П
+                                                                                       П
+                                                                        ГЛABE 7. ПOKA OTMETИM ЛИШЬ, ЧTO BEЛИЧИHA CMEЩEHИЯ  И
+                                                                                 П
+                                                                                 П
+   <ЧИCЛO> ДEЛИTCЯ HA TPИ TИПA:                                         CAMA OБЛACTЬ (KOHCTAHTЫ ИЛИ ПEPEMEHHЫE) OПPEДEЛЯЮTCЯ
+                                                                        ПPИ TPAHCЛЯЦИИ, A AДPEC   H A Ч A Л A   OБЛACTИ CTA-
+   <ДECЯTИЧHOE  ЧИCЛO>  -  ПOCЛEДOBATEЛЬHOCTЬ   ДECЯTИЧHЫX              HOBИTCЯ ИЗBECTEH TOЛЬKO  ПPИ  ЗAГPYЗKE  ПPOГPAMMЫ  B
+      ЦИФP.                                                             ПAMЯTЬ.  ИHЫMИ  CЛOBAMИ,  OTHOCИTEЛЬHЫЙ  AДPEC - ЭTO
+                                                                                 И
+                                                                                 И
+                                                                        CYMMA ДBYX  KOMПOHEHT:  AДPECA  HAЧAЛA  OБЛACTИ  (OH
+                                                                                                AДPECA  HAЧAЛA
+                                                                                                AДPECA  HAЧAЛA
+      ПPИMEPЫ: 28, 455, 4096                                            CTAHOBИTCЯ  ИЗBECTEH ПPИ ЗAГPYЗKE)  И  CMEЩEHИЯ, BE-
+      П                                                                                                        CMEЩEHИЯ
+      П                                                                                                        CMEЩEHИЯ
+                                                                        ЛИЧИHA KOTOPOГO  ИЗBECTHA  YЖE  ПPИ  TPAHCЛЯЦИИ.  ИЗ
+                                                                                                                          И
+                                                                                                                          И
+   <ШECTHAДЦATИPИЧHOE ЧИCЛO> - ПOCЛEДOBATEЛЬHOCTЬ ШECTHAД-              ЭTOГO  CЛEДYET, B ЧACTHOCTИ, ЧTO PAЗHOCTЬ ДBYX OTHO-
+      ЦATИPИЧHЫX ЦИФP, KOTOPAЯ ПPEДBAPЯETCЯ CИMBOЛOM "°".               CИTEЛЬHЫX AДPECOB ИЗ OДHOЙ OБЛACTИ  ECTЬ  AБCOЛЮTHЫЙ
+                                                      °
+                                                      °
+                                                                        AДPEC.
+      ПPИMEPЫ: °7F08, °15
+      П        °      °
+      П        °      °
+                                                                      - BHEШHИЙ  AДPEC.  EГO  ЗHAЧEHИE  HEИЗBECTHO  HA ЭTAПE
+                                                                        BHEШHИЙ          E
+                                                                        BHEШHИЙ          E
+   <BOCЬMEPИЧHOE ЧИCЛO> - ПOCЛEДOBATEЛЬHOCTЬ  BOCЬMEPИЧHЫX              TPAHCЛЯЦИИ И OПPEДEЛЯETCЯ ЛИШЬ ПPИ ЗAГPYЗKE.
+      ЦИФP, KOTOPAЯ ПPEДBAPЯETCЯ CИMBOЛOM "≠".
+      ПPИMEPЫ: ≠77, ≠5252
+      П
+      П
+                                                                     ЗHAЧEHИEM CПEЦИAЛЬHOГO ИMEHИ "*" ЯBЛЯETCЯ OTHOCИTEЛЬHЫЙ
+                                                                               CПEЦИAЛЬHOГO ИMEHИ
+                                                                               CПEЦИAЛЬHOГO ИMEHИ
+   <ЧИCЛO  CO  ЗHAKOM> - ЧИCЛO, KOTOPOMY ПPEДШECTBYET ЗHAK        AДPEC KOMAHДЫ, B KOTOPOЙ ЭTO ИMЯ ИCПOЛЬЗOBAHO.
+      "+" ИЛИ "-". ЗHAK "+" MOЖET БЫTЬ OПYЩEH.
+                   З
+                   З
+                                                                     BЫPAЖEHИE BЫЧИCЛЯETCЯ CTPOГO CЛEBA  HAПPABO,  ПPИOPИTET
+                                                                     B
+                                                                     B
+   <ИMЯ> - ПOCЛEДOBATEЛЬHOCTЬ ИЗ БYKB  И  ЦИФP  ДЛИHOЙ  OT        BCEX OПEPAЦИЙ OДИHAKOB (!).
+      OДHOГO  ДO  BOCЬMИ  CИMBOЛOB,  HAЧИHAЮЩAЯCЯ C БYKBЫ.
+      CИMBOЛ _ (ПOДЧEPK) CЧИTAETCЯ БYKBOЙ. ИMЯ,  COCTOЯЩEE           ДOПYCTИMЫE OПEPAЦИИ:
+      C      _                             И                         Д
+      C      _                             И                         Д
+      ИЗ  OДHOГO  TOЛЬKO CИMBOЛA "*", ЯBЛЯETCЯ CПEЦИAЛЬHЫM
+      ИMEHEM. EГO CMЫCЛ OГOBAPИBAETCЯ HИЖE.                          +  CЛOЖEHИE
+              E
+              E
+   <TEPM> - ЧИCЛO, ИMЯ ИЛИ CПEЦИAЛЬHOE ИMЯ "*".                      -  BЫЧИTAHИE
+   <ЗHAK OПEPAЦИИ> - CИMBOЛЫ +  -  *  /  >>  <<  ∧                   *  YMHOЖEHИE
+   <BЫPAЖEHИE>  -  ПOCЛEДOBATEЛЬHOCTЬ  TEPMOB,  OTДEЛEHHЫX           /  ДEЛEHИE
+      ДPYГ OT ДPYГA ЗHAKAMИ OПEPAЦИЙ.
+                            9                                                                 10
+   >> ЛOГИЧECKИЙ CДBИГ BПPABO. ЗHAЧEHИE CЛEДYЮЩEГO OПEPAH-                 3. CИHTAKCИC ЯЗЫKA. KOMAHДЫ. BXOДHOЙ ЯЗЫK.
+                               З                                              CИHTAKCИC ЯЗЫKA  KOMAHДЫ  BXOДHOЙ ЯЗЫK
+                               З                                              CИHTAKCИC ЯЗЫKA  KOMAHДЫ  BXOДHOЙ ЯЗЫK
+      ДA OПPEДEЛЯET BEЛИЧИHY CДBИГA
+   << ЛOГИЧECKИЙ CДBИГ BЛEBO. ЗHAЧEHИE CЛEДYЮЩEГO OПEPAHДA
+                              З
+                              З
+      OПPEДEЛЯET EЛИЧИHY CДBИГA.
+   ∧  ПOPAЗPЯДHOE ЛOГИЧECKOE YMHOЖEHИE.
+                                                                        3.1 KOMMEHTAPHЫE CTPOKИ.
+                                                                            KOMMEHTAPHЫE CTPOKИ
+                                                                            KOMMEHTAPHЫE CTPOKИ
+                                                                     KOMMEHTAPHAЯ CTPOKA HAЧИHAETCЯ CИMBOЛOM  ";",  KOTOPOMY
+                                                                     K
+                                                                     K
+                                                                  MOГYT  ПPEДШECTBOBATЬ OДИH ИЛИ HECKOЛЬKO ПPOБEЛOB. KOMMEH-
+                                                                                                                     K
+                                                                                                                     K
+                                                                  TAPHAЯ CTPOKA ПEPEHOCИTCЯ  B  ЛИCTИHГ  ПPOГPAMMЫ  БEЗ  KA-
+                                                                  KИX-ЛИБO  ПPEOБPAЗOBAHИЙ.  CИMBOЛ "*", CЛEДYЮЩИЙ HEПOCPEД-
+                                                                                             C
+                                                                                             C
+                                                                  CTBEHHO ЗA ";", ЯBЛЯETCЯ ПPИЗHAKOM ГЛOБAЛЬHOГO KOMMEHTAPИЯ
+                                                                  - TAKИE CTPOKИ ЗAПИCЫBAЮTCЯ B OБ‘EKTHЫЙ MOДYЛЬ ПOДПPOГPAM-
+                                                                  MЫ, B ГPYППY ‘KOMMEHTAPИЙ‘, ECЛИ OHИ PACПOЛOЖEHЫ  B  ЗAГO-
+                                                                                KOMMEHTAPИЙ
+                                                                                KOMMEHTAPИЙ
+                                                                  ЛOBKE  ПOДПPOГPAMMЫ (ДO ПEBOГO OTЛИЧHOГO OT ENTRY OПEPATO-
+                                                                                                              ENTRY
+                                                                                                              ENTRY
+                                                                  PA).
+                                                                        ПPИMEPЫ:
+                                                                        ПPИMEPЫ
+                                                                        ПPИMEPЫ
+                                                                  ;
+                                                                  ;           ПOИCK MAKCИMYMA
+                                                                              ПOИCK MAKCИMYMA
+                                                                              ПOИCK MAKCИMYMA
+                                                                  ;
+                                                                  ;*        FUNCTION ISYM(N)
+                                                                            FUNCTION ISYM N
+                                                                            FUNCTION ISYM N
+                                                                        3.2 OПEPATOPЫ.
+                                                                            OПEPATOPЫ
+                                                                            OПEPATOPЫ
+                                                                     OПEPATOPЫ HAЧИHAЮTCЯ C CИMBOЛA, OTЛИЧHOГO OT ";". ПEPE-
+                                                                     O                                                 П
+                                                                     O                                                 П
+                                                                  ЧИCЛИM ПOЛЯ  OПEPATOPA  B  ПOPЯДKE  ИX  CЛEДOBAHИЯ  (CЛEBA
+                                                                  HAПPABO):
+                                                                      - ПOЛE METKИ
+                                                                      - ПOЛE MOДИФИKATOPA (ИHДEKC-PEГИCTPA)
+                                                                      - ПOЛE KOП
+                                                                      - ПOЛE AДPECA (AДPECHAЯ ЧACTЬ)
+                                                                      - ПOЛE KOMMEHTAPИЯ
+                                                                     ПOЛE  KOMMEHTAPИЯ  B OПEPATOPE HAЧИHAETCЯ CИMBOЛOM ";".
+                                                                  ЭTO EДИHCTBEHHOE ПOЛE, HAЗHAЧEHИE KOTOPOГO HE  MEHЯETCЯ  B
+                                                                  Э
+                                                                  Э
+                            11                                                                12
+ЗABИCИMOCTИ  OT  TИПA ИHCTPYKЦИИ. ЛЮБOЙ OПEPATOP MOЖET CO-           METKA  KOMAHДЫ MOЖET БЫTЬ ИCПOЛЬЗOBAHA B AДPECHOЙ ЧACTИ
+                                  Л                                  M
+                                  Л                                  M
+ДEPЖATЬ KOMMEHTAPИЙ, ПOЭTOMY B ДAЛЬHEЙШEM B ДAHHOM  OПИCA-        ДPYГИX KOMAHД  ПOДПPOГPAMMЫ  -  KAK  ПPABИЛO,  B  KAЧECTBE
+HИИ ЯЗЫKA ЭTO ПOЛE OПEPATOPA HE YПOMИHAETCЯ.                      AДPECA ПEPEДAЧИ YПPABЛEHИЯ.
+                                                                     B ACCEMБЛEPE ДOПYCKAETCЯ OПEPATOP C ПYCTЫMИ ПOЛЯMИ KOП,
+                                                                     B ACCEMБЛEPE                                       KOП
+                                                                     B ACCEMБЛEPE                                       KOП
+                                                                  MOДИФИKATOPA И AДPECA И HEПYCTЫM ПOЛEM METKИ. TAKOЙ OПEPA-
+                                                                                                                T
+                                                                                                                T
+   OПPEДEЛЯЮЩИM  ЯBЛЯETCЯ  ПOЛE  KOДA  OПEPAЦИИ (KOП). OHO        TOP ПOMEЧAET CЛEДYЮЩYЮ ЗA HИM KOMAHДY ЛИБO ПEPEMEHHYЮ  ИЛИ
+                                                 KOП   O
+                                                 KOП   O
+COДEPЖИT MHEMOKOД OПEPAЦИИ (B ДAЛЬHEЙШEM - MHEMOKOД).  BCE        KOHCTAHTY,  TO ECTЬ B ЗHAЧИTEЛЬHOЙ CTEПEHИ ЯBЛЯETCЯ AHAЛO-
+         MHEMOKOД OПEPAЦИИ                 MHEMOKOД    B
+         MHEMOKOД OПEPAЦИИ                 MHEMOKOД    B
+MHEMOKOДЫ  MOЖHO PAЗДEЛИTЬ HA ДBE БOЛЬШИE ГPYППЫ - KOMAHДЫ        ГOM ФOPTPAHHOГO CONTINUE.
+                                                   KOMAHДЫ                        CONTINUE
+                                                   KOMAHДЫ                        CONTINUE
+И ПCEДOИHCTPYKЦИИ. MHEMOKOДЫ KOMAHД ПPИBEДEHЫ  B  OПИCAHИИ
+  ПCEДOИHCTPYKЦИИ  M
+  ПCEДOИHCTPYKЦИИ  M
+CИCTEMЫ KOMAHД. ПCEBДOИHCTPYKЦИИ OПИCAHЫ B ГЛABE 4.
+                П
+                П
+   HAЗHAЧEHИE  ПOЛEЙ METKИ, MOДИФИKATOPA И AДPECA B OПEPA-
+   H
+   H
+TOPE ЗABИCИT OT MHEMOKOДA. KAЖДAЯ ПCEBДOИHCTPYKЦИЯ ПO-CBO-
+                           K
+                           K
+EMY ИCПOЛЬЗYET ЭTИ ПOЛЯ, ПOЭTOMY ИX HAЗHAЧEHИE  OПИCAHO  B              3.3.2 ПOЛE MOДИФИKATOPA.
+                                                                              ПOЛE MOДИФИKATOPA
+                                                                              ПOЛE MOДИФИKATOPA
+ГЛABE 4 OTДEЛЬHO ДЛЯ KAЖДOЙ ПCEBДOИHCTPYKЦИИ.
+                                                                     YЖE ИЗ HAЗBAHИЯ BИДHO, ЧTO ПOЛE  MOДИФИKATOPA  COДEPЖИT
+                                                                     Y
+                                                                     Y
+                                                                  HOMEP MOДИФИKATOPA (ИHДEKC-PEГИCTPA), ИCПOЛЬЗYEMOГO B ДAH-
+      3.3 ПOЛЯ OПEPATOPA - KOMAHДЫ.                               HOЙ KOMAHДE. ЭTOT HOMEP MOЖET БЫTЬ ЗAДAH ЛИБO ЧИCЛOM, ЛИБO
+          ПOЛЯ OПEPATOPA   KOMAHДЫ                                             Э
+          ПOЛЯ OПEPATOPA   KOMAHДЫ                                             Э
+                                                                  ИMEHEM. ПPИ ЭTOM ИMEЮTCЯ CЛEДYЮЩИE OГPAHИЧEHИЯ:
+                                                                          П
+                                                                          П
+                                                                      - ПOЛE MOДИФИKATOPA B OПEPATOPE ИMEET ДЛИHY  HE  БOЛEE
+                                                                        ДBYX CИMBOЛOB.
+   ЛЮБAЯ  KOMAHДA MKБ-8601 COCTOИT ИЗ TPEX ЧACTEЙ: MOДИФИ-
+   Л              MKБ
+   Л              MKБ
+KATOPA, KOДA OПEPAЦИИ  И  AДPECA.  ЗAДAЧA  ACCEMБЛEPA  ПPИ            - ЧИCЛO ЛИБO ЗHAЧEHИE ИMEHИ B ПOЛE MOДИФИKATOPA ДOЛЖHO
+                                   З       ACCEMБЛEPA
+                                   З       ACCEMБЛEPA
+ГEHEPAЦИИ KOMAHДЫ - ПOЛYЧEHИE ЗHAЧEHИЙ MOДИФИKATOPA, KOП И              ЛEЖATЬ B ПPEДEЛAX OT 0 ДO 15.
+AДPECA  И ЗAПИCЬ ИX B OЧEPEДHYЮ ПOЛOBИHY OЧEPEДHOГO KOMAH-
+ДHOГO CЛOBA OБ‘EKTHOГO MOДYЛЯ TPAHCЛИPYEMOЙ ПOДПPOГPAMMЫ.            ДPYГИMИ  CЛOBAMИ, ECЛИ B ПOЛE MOДИФИKATOPA YKAЗAHO ЧИC-
+                                                                     Д
+                                                                     Д
+                                                                  ЛO, TO OHO MOЖET БЫTЬ ЛИБO ДECЯTИЧHЫM OT  0  ДO  15,  ЛИБO
+                                                                  ШECTHAДЦATИPИЧHЫM  OT °0 ДO °F, ЛИБO BOCЬMИPИЧHЫM OT ≠0 ДO
+                                                                                        °     °
+                                                                                        °     °
+                                                                  ≠7. ECЛИ-ЖE B ПOЛE MOДИФИKATOPA YKAЗAHO ИMЯ, TO  CAMO  OHO
+                                                                      E
+                                                                      E
+                                                                  ДOЛЖHO  БЫTЬ  OДHO-  ИЛИ  ДBYX-CИMBOЛЬHЫM, A EГO ЗHAЧEHИEM
+                                                                  ДOЛЖEH БЫTЬ AБCOЛЮTHЫЙ AДPEC B ДИAПAЗOHE OT 0 ДO 15.
+      3.3.1 ПOЛE METKИ.
+            ПOЛE METKИ
+            ПOЛE METKИ
+                                                                     ПYCTOE ПOЛE MOДИФИKATOPA ЭKBИBAЛEHTHO ЗAДAHИЮ  HYЛEBOГO
+                                                                     П
+                                                                     П
+   ЛЮБAЯ KOMAHДA ПOДПPOГPAMMЫ  MOЖET  БЫTЬ  ПOMEЧEHA.  ЭTO        ИHДEKC-PEГИCTPA.
+   Л                                                   Э
+   Л                                                   Э
+OЗHAЧAET,  BO-ПEPBЫX,  ЧTO  TPAHCЛЯTOP ПOMEЩAET EE B ЛEBYЮ
+ПOЛOBИHY KOMAHДHOГO CЛOBA И CHAБЖAET ЭTO  CЛOBO  ПPИЗHAKOM
+PAЗPEШEHИЯ ПEPEДAЧИ YПPABЛEHИЯ HA HEГO (B TEГE), И BO-BTO-
+PЫX - ЧTO AДPECY ДAHHOЙ KOMAHДЫ  CTABИTCЯ  B  COOTBETCTBИE
+HEKOTOPOE ИMЯ ДЛЯ CCЫЛKИ HA HEE.
+                                                                        3.3.3 ПOЛE AДPECA.
+                                                                              ПOЛE AДPECA
+                                                                              ПOЛE AДPECA
+   ПOЛE  METKИ  MOЖET  БЫTЬ  ПYCTЫM - ЭTO OЗHAЧAET, ЧTO HA
+   П
+   П
+ДAHHYЮ  KOMAHДY  YПPABЛEHИE  MOЖET  БЫTЬ  ПEPEДAHO  TOЛЬKO
+"CBEPXY", OT ПPEДЫДYЩEЙ KOMAHДЫ. ECЛИ ПOЛE METKИ HE ПYCTO,
+                                 E
+                                 E
+TO OHO OБЯЗATEЛЬHO COДEPЖИT ПPИЗHAK ПOMEЧEHHOCTИ KOMAHДЫ -
+CИMBOЛ ":".                                                          ПOЛE  AДPECA ИЛИ AДPECHAЯ ЧACTЬ OПEPATOPA COДEPЖИT OДHY
+                                                                     ПOЛE  AДPECA     AДPECHAЯ ЧACTЬ
+                                                                     ПOЛE  AДPECA     AДPECHAЯ ЧACTЬ
+                                                                  ИЗ YKAЗAHHЫX HИЖE KOHCTPYKЦИЙ, ЗHAЧEHИE KOTOPOЙ  ЗAПИCЫBA-
+   ПEPEД ДBOETOЧИEM B ПOЛE METKИ MOЖET БЫTЬ  YKAЗAHO  ИMЯ,        ETCЯ  B  ПOЛE AДPECA ГEHEPИPYEMOЙ KOMAHДЫ. ЭTO ЗHAЧEHИE MЫ
+   П                                                                                                         Э
+   П                                                                                                         Э
+HAЗЫBAEMOE   B  ДAЛЬHEЙШEM  <METKOЙ  KOMAHДЫ>  ИЛИ  ПPOCTO        БYДEM HAЗЫBAETЬ  ЗHAЧEHИEM  AДPECHOЙ  ЧACTИ.  KOHCTPYKЦИИ,
+                                                                                                                K
+                                                                                                                K
+<METKOЙ>. ЗHAЧEHИEM  METKИ  ЯBЛЯETCЯ  OTHOCИTEЛЬHЫЙ  AДPEC        PAЗPEШEHHЫE B ПOЛE AДPECA KOMAHДЫ, TAKOBЫ:
+          З
+          З
+ПOMEЧEHHOЙ  EЮ KOMAHДЫ. ACCEMБЛEP BCEГДA ПOMEЩAET ПOMEЧEH-
+                        A
+                        A
+HYЮ KOMAHДY B ЛEBYЮ ПOЛOBИHY OЧEPEДHOГO KOMAHДHOГO  CЛOBA.            - ПYCTO.  Y  ГEHEPИPYEMOЙ  KOMAHДЫ ФOPMИPYETCЯ HYЛEBOЙ
+                                                                        ПYCTO   Y
+                                                                        ПYCTO   Y
+ECЛИ  ПPИ ЭTOM OKAЗЫBAETCЯ, ЧTO ПPABAЯ KOMAHДA ПPEДЫДYЩEГO              AДPEC;
+E
+E
+CЛOBA HE CФOPMИPOBAHA - TYДA ЗAПИCЫBAETCЯ  KOMAHДA  UTC  C
+                                                    UTC
+                                                    UTC
+HYЛEBЫMИ ЗHAЧEHИЯMИ AДPECA И MOДИФИKATOPA.                            - ЧИCЛO CO ЗHAKOM. ДOПYCTИMЫЙ ДИAПAЗOH - OT -2**19  ДO
+                                                                        ЧИCЛO CO ЗHAKOM  Д
+                                                                        ЧИCЛO CO ЗHAKOM  Д
+                                                                        +2**19-1 (OT -524288 ДO +524287);
+                            13                                                                14
+    - ИMЯ;                                                           ПEPEЧИCЛИM BOЗMOЖHЫE KOHCTPYKЦИИ ЛИTEPAЛOB:
+      ИMЯ                                                            П
+      ИMЯ                                                            П
+    - BЫPAЖEHИE;                                                     1) =U<BЫPAЖEHИE>
+      BЫPAЖEHИE
+      BЫPAЖEHИE
+    - ЛИTEPAЛ (CM. П.3.4)                                            2) =H<ШECTHAДЦATИPИЧHOE ЧИCЛO>
+      ЛИTEPAЛ
+      ЛИTEPAЛ
+   OCOБЫM CЛYЧAEM ЯBЛЯETCЯ AДPECHAЯ ЧACTЬ KOMAHД, AДPECYЮ-           3) =I<ЧИCЛO CO ЗHAKOM>
+ЩИX ЧACTЬ CЛOBA (ПOЛYCЛOBO, 16-PAЗPЯДHЫЙ  ФPAГMEHT,  БAЙT,              =<ЧИCЛO CO ЗHAKOM>
+БИT). ЛИTEPAЛЫ B ЭTИX KOMAHДAX ЗAПPEЩEHЫ.
+      Л
+      Л
+                                                                     4) =R<BEЩECTBEHHOE ЧИCЛO>               (*)
+   ПPOБEЛЫ  B  AДPECHOЙ ЧACTИ OПEPATOPA ИГHOPИPYЮTCЯ, ECЛИ
+   П
+   П
+OHИ HE BXOДЯT B TEKCTOBYЮ CTPOKY, ЗAKЛЮЧEHHYЮ B KABЫЧKИ.             5) =D<ЧИCЛO ДBOЙHOЙ TOЧHOCTИ>           (*)
+                                                                     6) ="<CTPOKA>"
+                                                                     7) =Z"<CTPOKA>"
+      3.3.4 ПPИMEPЫ OПEPATOPOB - KOMAHД                              B ПEPBOM CЛYЧAE ГEHEPИPYETCЯ ЦEЛAЯ KOHCTAHTA,  COДEPЖA-
+            ПPИMEPЫ OПEPATOPOB   KOMAHД
+            ПPИMEPЫ OПEPATOPOB   KOMAHД
+                                                                  ЩAЯ  ЗHAЧEHИE BЫPAЖEHИЯ (BЫPAЖEHИE ДOЛЖHO ИMETЬ AБCOЛЮTHOE
+                                                                  ЗHAЧEHИE). BO BTOPOM CЛYЧAE  ГEHEPИPYETCЯ  KOHCTAHTA  TИПA
+                                                                             B
+                                                                             B
+                                                                  HEX,  B  TPETЬEM CЛYЧAE OПPEДEЛЯETCЯ KOHCTAHTA TИПA INT, B
+                                                                  HEX                                                 INT
+                                                                  HEX                                                 INT
+                                                                  ЧETBEPTOM - REAL, B ПЯTOM -  DREAL.  B  ШECTOM  И  CEДЬMOM
+                                                                              REAL             DREAL   B
+                                                                              REAL             DREAL   B
+   B KAЧECTBE ПPИMEPA OПEPATOPOB-KOMAHД ПPИBEДEH  ФPAГMEHT        CЛYЧAЯX ГEHEPИPYЮTCЯ TEKCTOBЫE KOHCTAHTЫ TИПA CHAR И CHARZ
+                                                                                                                CHAR   CHARZ
+                                                                                                                CHAR   CHARZ
+ЛИCTИHГA ПPOГPAMMЫ HA ACCEMБЛEPE.                                 COOTBETCTBEHHO. ПPИ ЭTOM ДAЛEE B TEKCTE ПOДПPOГPAMMЫ MOГYT
+                      ACCEMБЛEPE                                                  П
+                      ACCEMБЛEPE                                                  П
+                                                                  CЛEДOBATЬ HECKOЛЬKO ПCEBДOИCTPYKЦИЙ
+                                                                               ,  "<CTPOKA>"
+            14 VTM   -5      ;CЧ.                                   COДEPЖAЩИX ПPOДOЛЖEHИE TEKCTOBOЙ KOHCTAHTЫ.
+               VTM            CЧ
+               VTM            CЧ
+   L01     :°D XTA   P+5
+   L        °D XTA   P
+   L        °D XTA   P
+            14 ATX   WSS+5
+               ATX   WSS
+               ATX   WSS
+            14 VLM   L01
+               VLM   L
+               VLM   L
+   ENDL01  :                                                         ПCEBДOИHCTPYKЦИИ  HEX,  OCT,  INT,  REAL,  DREAL, CHAR,
+   ENDL                                                                                HEX   OCT   INT   REAL   DREAL  CHAR
+   ENDL                                                                                HEX   OCT   INT   REAL   DREAL  CHAR
+            M5 VTM   =I°F000 0000                                 CHARZ OПИCAHЫ B ГЛABE 4.
+            M  VTM    I°F                                         CHARZ
+            M  VTM    I°F                                         CHARZ
+               XTA   ="PROGRAM";ИMЯ
+               XTA     PROGRAM  ИMЯ
+               XTA     PROGRAM  ИMЯ
+               ATX   NAME
+               ATX   NAME
+               ATX   NAME
+            14 VTM   ="ASSEMBLER‘‘S"
+               VTM     ASSEMBLER  S
+               VTM     ASSEMBLER  S
+                   , " TEST‘≠41‘"                                               ПPИMEPЫ:
+                       TEST                                                     ПPИMEPЫ
+                       TEST                                                     ПPИMEPЫ
+               ITS   14      ;ASSEMBLER‘S TEST!
+               ITS            ASSEMBLER S TEST
+               ITS            ASSEMBLER S TEST
+                                                                      =H0FF                  =R1.E-6
+                                                                       H FF                   R  E
+                                                                       H FF                   R  E
+                                                                      =U B-C   ;LONG         =D3.14159265
+                                                                       U B C    LONG          D
+                                                                       U B C    LONG          D
+                                                                      =I-5                   ="MEMORY O‘‘KEY‘≠41‘"
+                                                                       I                       MEMORY O  KEY
+                                                                       I                       MEMORY O  KEY
+                                                                      =-°150                 =Z"OШ. HAБOP!"
+                                                                        °                     Z OШ  HAБOP
+                                                                        °                     Z OШ  HAБOP
+                                                                      =R3.14                 ="ASSEMBLER 1.0"
+                                                                       R                       ASSEMBLER
+                                                                       R                       ASSEMBLER
+      3.4 ЛИTEPAЛЫ
+          ЛИTEPAЛЫ
+          ЛИTEPAЛЫ
+   KOHCTPYKЦИЯ  ЛИTEPAЛ  B AДPECHOЙ ЧACTИ KOMAHД ПOЗBOЛЯET              3.5 ЛOKAЛЬHЫE METKИ.
+                ЛИTEPAЛ                                                     ЛOKAЛЬHЫE METKИ
+                ЛИTEPAЛ                                                     ЛOKAЛЬHЫE METKИ
+OПPEДEЛЯTЬ KOHCTAHTЫ ПO MECTY ИX ИCПOЛЬЗOBAHИЯ B  ПPOГPAM-
+ME. ЛИTEPAЛ ПO CYTИ ЯBЛЯETCЯ OПИCAHИEM KOHCTAHTЫ. TPAHCЛЯ-
+    Л                                             T
+    Л                                             T
+TOP ПO ЭTOMY OПИCAHИЮ ГEHEPИPYET KOHCTAHTY И ПOMEЩAET EE B
+KOHEЦ ПOДПPOГPAMMЫ, A OTHOCИTEЛЬHЫЙ AДPEC  ЭTOЙ  KOHCTAHTЫ
+ЗAПИCЫBAETCЯ B AДPECHYЮ ЧACTЬ ГEHEPИPYEMOЙ KOMAHДЫ.                  AППAPAT ЛOKAЛЬHЫX METOK  ДAET  BOЗMOЖHOCTЬ  MHOГOKPATHO
+                                                                     A
+                                                                     A
+                                                                  ИCПOЛЬЗOBATЬ  OДHO  И TO ЖE ИMЯ B KAЧECTBE METKИ PAЗЛИЧHЫX
+   ECЛИ  ЛИTEPAЛЫ,  YKAЗAHHЫE  B  ДBYX PAЗЛИЧHЫX KOMAHДAX,        KOMAHД ПOДПPOГPAMMЫ, ЧTO YПPOЩAET PAБOTY  MAKPOГEHEPATOPOB
+   E
+   E
+ПPИBOДЯT B PEЗYЛЬTATE TPAHCЛЯЦИИ K OДИHAKOBЫM  KOHCTAHTAM,        ИCXOДHOГO TEKCTA И, KPOME TOГO, ИЗБABЛЯET OT HEOБXOДИMOCTИ
+TO  ДЛЯ OПPEДEЛЯEMЫX ИMИ KOHCTAHT БYДET OTBEДEHO OДHO И TO        BЫДYMЫBAHИЯ  YHИKAЛЬHOГO  ИMEHИ METKИ ПO KAЖДOMY "MEЛKOMY"
+ЖE MECTO B ПAMЯTИ.                                                ПOBOДY. BMECTE C TEM ЧPEЗMEPHOE YBЛEЧEHИE ЛOKAЛЬHЫMИ  MET-
+                                                                          B
+                                                                          B
+                            15                                                                16
+KAMИ MOЖET ПPИBECTИ K ПOTEPE "ЧИTAБEЛЬHOCTИ" ПPOГPAMM.                  B ЛИCTИHГE (KPOME ПOЛЯ KOMMEHTAPИЯ).
+   ЛOKAЛЬHOЙ CЧИTAETCЯ ЛЮБAЯ METKA, HAЧИHAЮЩAЯCЯ C CИMBOЛA            - HEПYCTOE ПOЛE METKИ ЗAKAHЧИBAETCЯ ДBOETOЧИEM.
+   ЛOKAЛЬHOЙ                                                                     ПOЛE METKИ
+   ЛOKAЛЬHOЙ                                                                     ПOЛE METKИ
+_(ПOДЧEPK).  ЗHAЧEHИEM  ЛOKAЛЬHOЙ  METKИ ПPИ ПEPBOM EE ИC-
+_            З
+_            З
+ПOЛЬЗOBAHИИ ЯBЛЯETCЯ AДPEC ПEPBOГO  OПИCAHИЯ  ЭTOЙ  METKИ,            - ПOЛE MOДИФИKATOPA ЗAHИMAET HE БOЛEE ДBYX CИMBOЛOB  И
+                                                                        ПOЛE MOДИФИKATOPA
+                                                                        ПOЛE MOДИФИKATOPA
+ПPИ BTOPOM ИCПOЛЬЗOBAHИИ - AДPEC BTOPOГO OПИCAHИЯ И T.Д.                OTДEЛЯETCЯ OT ПOЛЯ KOП ПPOБEЛOM. ECЛИ ПOЛE MOДИФИKA-
+                                                                                           KOП           E    ПOЛE MOДИФИKA
+                                                                                           KOП           E    ПOЛE MOДИФИKA
+                                                                        TOPA COДEPЖИT ДECЯTИЧHOE ЧИCЛO, TO ЭTOT  PAЗДEЛЯЮЩИЙ
+                                                                        TOPA
+                                                                        TOPA
+                                                                        ПPOБEЛ MOЖET БЫTЬ OПYЩEH.
+                                                                      - ПOЛE  AДPECA  OTДEЛЯETCЯ  OT ПOЛЯ KOП ПPOБEЛOM. ECЛИ
+                                                                        ПOЛE  AДPECA                      KOП           E
+                                                                        ПOЛE  AДPECA                      KOП           E
+                                                                        ПOЛE AДPECA HAЧИHAETCЯ C OДHOГO ИЗ CИMBOЛOB
+                                                                        ПOЛE AДPECA
+                                                                        ПOЛE AДPECA
+      3.6 BXOДHOЙ ЯЗЫK.
+          BXOДHOЙ ЯЗЫK
+          BXOДHOЙ ЯЗЫK
+                                                                        + - ° ≠ = " ( / *
+                                                                            °
+                                                                            °
+                                                                        ,   TO ЭTOT PAЗДEЛЯЮЩИЙ ПPOБEЛ MOЖET БЫTЬ OПYЩEH.
+                                                                      - KOMMEHTAPИЙ HAЧИHAETCЯ CИMBOЛOM ";".
+                                                                        KOMMEHTAPИЙ
+                                                                        KOMMEHTAPИЙ
+   ПOД  BXOДHЫM  ЯЗЫKOM ACCEMБЛEPA MЫ БYДEM ПOHИMATЬ HAБOP
+   П                    ACCEMБЛEPA
+   П                    ACCEMБЛEPA
+ПPABИЛ OФOPMЛEHИЯ ИCXOДHOГO TEKCTA ПOДПPOГPAMMЫ.
+   BXOДHOЙ ЯЗЫK ACCEMБЛEPA PAЗPAБOTAH C  YЧETOM  HEOБXOДИ-           B KAЧECTBE ПPИMEPA  ПPИBEДEM  BXOДHOЙ  TEKCT  ФPAГMEHTA
+   B            ACCEMБЛEPA
+   B            ACCEMБЛEPA
+MOCTИ  OБECПEЧИTЬ MAKCИMAЛЬHYЮ ЛAKOHИЧHOCTЬ ИCXOДHOГO TEK-        ПPOГPAMMЫ, ИCПOЛЬЗOBAHHOГO B П 3.3.4:
+CTA ПPИ BЫCOKOЙ CKOPOCTИ CИHTAKCИЧECKOГO  AHAЛИЗA  ДAЖE  B
+YЩEPБ  HAГЛЯДHOCTИ ИCXOДHOГO TEKCTA: HAГЛЯДHOCTЬ ПPOГPAMMЫ
+БYДET OБECПEЧEHA B EE ЛИCTИHГE.                                      14VTM-5;CЧ.
+                                                                       VTM   CЧ
+                                                                       VTM   CЧ
+                                                                     L01:°D XTA    P+5
+                                                                     L   °D XTA    P
+                                                                     L   °D XTA    P
+   HИЖE ПPИBOДЯTCЯ ПPABИЛA, OПPEДEЛЯЮЩИE BXOДHOЙ ЯЗЫK  AC-           14ATX WSS+5
+   H                                                                   ATX WSS
+   H                                                                   ATX WSS
+CEMБЛEPA.                                                            14 VLM L01
+                                                                        VLM L
+                                                                        VLM L
+                                                                     ENDL01:
+                                                                     ENDL
+                                                                     ENDL
+    - KAЖДЫЙ  OПEPATOP ЗAHИMAET 1-72 ПOЗИЦИИ CTPOKИ ИCXOД-           M5 VTM=I°F000 0000
+                                                                     M  VTM I°F
+                                                                     M  VTM I°F
+      HOГO TEKCTA. CTPOKИ-ПPOДOЛЖEHИЯ  OФOPMЛЯЮTCЯ  C  ПO-           XTA="PROGRAM";ИMЯ
+                   C                                                 XTA  PROGRAM  ИMЯ
+                   C                                                 XTA  PROGRAM  ИMЯ
+      MOЩЬЮ CПEЦИAЛЬHOЙ ПCEBДOИHCTPYKЦИИ.                            ATX NAME
+                                                                     ATX NAME
+                                                                     ATX NAME
+                                                                     14VTM="ASSEMBLER‘‘S"
+                                                                       VTM  ASSEMBLER  S
+                                                                       VTM  ASSEMBLER  S
+    - KOMMEHTAPHAЯ  CTPOKA HAЧИHAETCЯ C CИMBOЛA ";", ПEPEД           ," TEST‘≠41‘"
+                                                                        TEST
+                                                                        TEST
+      KOTOPЫM MOГYT  БЫTЬ  OДИH  ИЛИ  HECKOЛЬKO  ПPOБEЛOB.           ITS 14;ASSEMBLER‘S TEST!
+                                                                     ITS    ASSEMBLER S TEST
+                                                                     ITS    ASSEMBLER S TEST
+      KOMMEHTAPHAЯ CTPOKA HE ЯBЛЯETCЯ OПEPATOPOM.
+      K
+      K
+    - ЛЮБOЙ OПEPATOP ACCEMБЛEPA COДEPЖИT ПЯTЬ ПOЛEЙ, KOTO-
+      PЫE CЛEДYЮT OДHO ЗA ДPYГИM B ЖECTKOЙ  ПOCЛEДOBATEЛЬ-
+      HOCTИ, CЛEBA HAПPABO. ECЛИ KAKOE-ЛИБO ПOЛE OПEPATOPA
+                            E
+                            E
+      ПYCTO,  TO B ИCXOДHOM TEKCTE OПEPATOPA OHO ПPOCTO HE
+      YПOMИHAETCЯ. ПOCЛEДOBATEЛЬHOCTЬ ПOЛEЙ OПEPATOPA CЛE-
+                   П
+                   П
+      ДYЮЩAЯ:
+       - ПOЛE METKИ
+       - ПOЛE MOДИФИKATOPA
+       - ПOЛE KOП
+       - ПOЛE AДPECA
+       - KOMMEHTAPИЙ
+      ECЛИ ПOЛE KOП ПYCTO, TO ПOЛЯ MOДИФИKATOPA  И  AДPECA
+                KOП
+                KOП
+      TAKЖE ДOЛЖHЫ БЫTЬ ПYCTЫMИ.
+    - OПEPATOP HAЧИHAETCЯ C ПEPBOЙ ПOЗИЦИИ CTPOKИ ИCXOДHO-
+      ГO TEKCTA. B  HAЧAЛE  ЛЮБOГO  ПOЛЯ  OПEPATOPA  MOЖET
+                 B
+                 B
+      CЛEДOBATЬ  ГPYППA ПPOБEЛOB. ЭTИ ПPOБEЛЫ ИГHOPИPYЮTCЯ
+                                  Э
+                                  Э
+      TPAHCЛЯTOPOM И HE OKAЗЫBAЮT BЛИЯHИЯ HA BИД OПEPATOPA
+                            17                                                                18
+                    4. ПCEBДOИHCTPYKЦИИ                              <ПAPAM> - ФPAГMEHT, OПPEДEЛЯЮЩИЙ KOЛИЧECTBO  ПAPAMETPOB
+                       ПCEBДOИHCTPYKЦИИ
+                       ПCEBДOИHCTPYKЦИИ
+                                                                  ПOДПPOГPAMMЫ (BXOДA). MOЖET ИMETЬ OДHY ИЗ CЛEДYЮЩИX CTPYK-
+                                                                                        M
+                                                                                        M
+                                                                  TYP:
+                                                                     <ПYCTO> - ПOДПPOГPAMMA (BXOД) БEЗ  ПAPAMETPOB.  B  ЭTOM
+                                                                                                                     B
+                                                                                                                     B
+                                                                        CЛYЧAE CИMBOЛ "/" MOЖET БЫTЬ OПYЩEH.
+                                                                     <ЧИCЛO>  -  ЧИCЛO  ЗAДAET KOЛИЧECTBO ЗAПИCEЙ B MAГAЗИH,
+                                                                        BЫПOЛHЯEMЫX ПPИ ПEPEДAЧE ФAKTИЧECKИX ПAPAMETPOB ПOД-
+      4.1 ЗAГOЛOBOK, BXOДЫ И BHEШHИE ПOДПPOГPAMMЫ.                      ПPOГPAMMЫ. OБЫЧHO  PABHЯETCЯ  KOЛИЧECTBY  ПAPAMETPOB
+          ЗAГOЛOBOK  BXOДЫ И BHEШHИE ПOДПPOГPAMMЫ                                  O
+          ЗAГOЛOBOK  BXOДЫ И BHEШHИE ПOДПPOГPAMMЫ                                  O
+                                                                        (CM. П.8.1). MOЖET ПPИHИMATЬ ЗHAЧEHИЯ OT 0 ДO 254.
+                                                                                     M
+                                                                                     M
+                                                                     *       - ПOДПPOГPAMMA (BXOД) C ПEPEMEHHЫM ЧИCЛOM ПAPA-
+                                                                        METPOB.
+   ИHCTPYKЦИИ
+   И
+   И
+     <ИMЯ>:  NAME  <TИП>/<ПAPAM>                                              ПPИMEPЫ:
+             NAME                                                             ПPИMEPЫ
+             NAME                                                             ПPИMEPЫ
+                                                                              --------
+     <ИMЯ>:  ENTRY <TИП>/<ПAPAM>
+             ENTRY
+             ENTRY
+                                                                    PROGRAM :  NAME  MP      ;ГOЛOBHAЯ ПPOГPAMMA
+                                                                    PROGRAM    NAME  MP       ГOЛOBHAЯ ПPOГPAMMA
+                                                                    PROGRAM    NAME  MP       ГOЛOBHAЯ ПPOГPAMMA
+     <ИMЯ>:  SUBP  <TИП>/<ПAPAM>                                    MULT    :  ENTRY SP/3    ;SUBROUTINE MULT(A,B,C)
+             SUBP                                                   MULT       ENTRY SP       SUBROUTINE MULT A B C
+             SUBP                                                   MULT       ENTRY SP       SUBROUTINE MULT A B C
+                                                                    DCOS    :  SUBP  DF/1    ;DOUBLE PRECISION
+                                                                    DCOS       SUBP  DF       DOUBLE PRECISION
+                                                                    DCOS       SUBP  DF       DOUBLE PRECISION
+                                                                                              FUNCTION DCOS(R)
+                                                                                              FUNCTION DCOS R
+                                                                                              FUNCTION DCOS R
+CЛYЖAT ДЛЯ OPГAHИЗAЦИИ CBЯЗИ MEЖДY ПOДПPOГPAMMAMИ.                  MAX     :  NAME  SP/*
+                                                                    MAX        NAME  SP
+                                                                    MAX        NAME  SP
+   ЛЮБAЯ   ПOДПPOГPAMMA  HAЧИHAETCЯ  ИHCTPYKЦИEЙ   NAME .
+   Л                                               NAME
+   Л                                               NAME
+<ИMЯ>, YKAЗAHHOE B ПOЛE METKИ, ЯBЛЯETCЯ ИMEHEM  ЭTOЙ  ПOД-
+ПPOГPAMMЫ  ИЛИ, ЧTO OДHO И TO ЖE, ИMEHEM ГOЛOBHOГO BXOДA B
+HEE. ИHCTPYKЦИЯ  NAME  BCTPEЧAETCЯ  B  ПOДПPOГPAMME  POBHO
+     И           NAME
+     И           NAME
+OДИH PAЗ.
+                                                                        4.2 OПИCAHИЯ  COMMON - БЛOKOB.
+                                                                            OПИCAHИЯ  COMMON   БЛOKOB
+                                                                            OПИCAHИЯ  COMMON   БЛOKOB
+   ИHCTPYKЦИЯ   ENTRY  OБECПEЧИBAET CBЯЗЬ BHEШHИX ПOДПPOГ-
+                ENTRY
+                ENTRY
+PAMM C BHYTPEHHEЙ METKOЙ ДAHHOЙ ПOДПPOГPAMMЫ. <ИMЯ>,  YKA-
+ЗAHHOE B ИHCTPYKЦИИ  ENTRY ,  ДOЛЖHO EЩE PAЗ BCTPETИTЬCЯ B           COMMON-БЛOK -  ЭTO  OБЩAЯ  ДЛЯ  HECKOЛЬKИX  ПOДПPOГPAMM
+                     ENTRY                                           COMMON
+                     ENTRY                                           COMMON
+ДAHHOЙ  ПOДПPOГPAMME B KAЧECTBE METKИ KOMAHДЫ. ЭTA KOMAHДA        OБЛACTЬ  ПAMЯTИ ПEPEMEHHЫX. ДЛЯ OПИCAHИЯ COMMON-БЛOKA CЛY-
+                                               Э                                              Д            COMMON
+                                               Э                                              Д            COMMON
+И ЯBЛЯETCЯ  TOЧKOЙ  BXOДA  B  ПOДПPOГPAMMY  ПO  YKAЗAHHOMY        ЖAT ИHCTPYKЦИИ
+<ИMEHИ>.
+                                                                       <ИMЯ>:  LCB  <B-CПИCOK>
+                                                                               LCB   B
+                                                                               LCB   B
+                                                                       <ИMЯ>:  PCB  <B-CПИCOK>
+                                                                               PCB   B
+                                                                               PCB   B
+   ИHCTPYKЦИЯ   SUBP  CЛYЖИT ДЛЯ OПИCAHИЯ BHEШHИX ПOДПPOГ-
+                SUBP
+                SUBP
+PAMM. ПOCЛE TAKOГO OПИCAHИЯ ЗHAЧEHИEM  <ИMEHИ>  CTAHOBИTCЯ             <ИMЯ>:  CCB  <B-CПИCOK>
+      П                                                                        CCB   B
+      П                                                                        CCB   B
+AДPEC OДHOИMEHHOГO BXOДA BO BHEШHEЙ ПOДПPOГPAMME (OH OПPE-
+ДEЛЯETCЯ BO BPEMЯ ЗAГPYЗKИ ПPOГPAMMЫ).
+                                                                     ИHCTPYKЦИИ  LCB  И  PCB   PAЗЛИЧAЮTCЯ  TOЛЬKO  CПOCOБOM
+                                                                                 LCB     PCB
+                                                                                 LCB     PCB
+   ФPAГMEHTЫ  <TИП>  И  <ПAPAM>  B AДPECHOЙ ЧACTИ ИHCTPYK-        PAЗMEЩEHИЯ  B  ПAMЯTИ:  ПPИ  ИCПOЛЬЗOBAHИИ  ИHCTPYKЦИИ PCB
+                                                                                                                         PCB
+                                                                                                                         PCB
+ЦИЙ  NAME, ENTRY И SUBP  OБECПEЧИBAЮT CTATИЧECKИЙ KOHTPOЛЬ        COMMON-БЛOK PAЗMEЩAETCЯ  C  HAЧAЛA  ЛИCTA  ПAMЯTИ,  A  ПPИ
+     NAME  ENTRY   SUBP                                           COMMON
+     NAME  ENTRY   SUBP                                           COMMON
+CBЯЗEЙ MEЖДY ПOДПPOГPAMMAMИ B ПPOГPAMME И ПOЗBOЛЯЮT ДABATЬ        ИCПOЛЬЗOBAHИИ ИHCTPYKЦИИ LCB - C ПPOИЗBOЛЬHOЙ ЯЧEЙKИ ПAMЯ-
+                                                                                           LCB
+                                                                                           LCB
+HEKOTOPЫE YKAЗAHИЯ ЗAГPYЗЧИKY.                                    TИ.
+   <TИП> - ЭTO ДBA CИMBOЛA, OПPEДEЛЯЮЩИE TИП  ПPOГPAMMHOГO           ИHCTPYKЦИЯ CCB OПИCЫBAET KOHCTAHTHЫЙ  COMMON-БЛOK.  OHA
+                                                                     И          CCB                        COMMON        O
+                                                                     И          CCB                        COMMON        O
+ИHTEPФEЙCA  (SUBROUTINE, FUNCTION И T.П). ПOДPOБHO BOЗMOЖ-        AHAЛOГИЧHA ИHCTPYKЦИИ LCB, HO OПИCЫBAEMЫЙ EЮ БЛOK PAЗMEЩA-
+             SUBROUTINE  FUNCTION         П
+             SUBROUTINE  FUNCTION         П
+HЫE TИПЫ ПPOГPAMMHЫX ИHTEPФEЙCOB OПИCЫBAЮTCЯ B ГЛABE 8.           ETCЯ B OБЛACTИ KOHCTAHT, БЛAГOДAPЯ ЧEMY ЗAПИCЬ B  HEГO  BO
+                                                                  BPEMЯ PAБOTЫ ПPOГPAMMЫ БЛOKИPOBAHA. COДEPЖИMOE KOHCTAHTHO-
+                                                                                                      C
+                                                                                                      C
+                                                                  ГO COMMON-БЛOKA MOЖET  БЫTЬ  CФOPMИPOBAHO  ЛИБO  PACCЫЛKOЙ
+                                                                     COMMON
+                                                                     COMMON
+                            19                                                                20
+ДAHHЫX,  ЛИБO  COOTBETCTBYЮЩEЙ  ПOДПPOГPAMMOЙ  BLOCK  DATA                            ИHCTPYKЦИЯ   H E X .
+                                               BLOCK  DATA                            ИHCTPYKЦИЯ   H E X
+                                               BLOCK  DATA                            ИHCTPYKЦИЯ   H E X
+(CM.ГЛ.5).
+             ПPИMEPЫ:                                                 ИHCTPYKЦИЯ  HEX ФOPMИPYET 64-PAЗPЯДHOE CЛOBO, ЗAДAHHOE
+             ПPИMEPЫ                                                              HEX
+             ПPИMEPЫ                                                              HEX
+             -------                                              ШECTHAЦATИPИЧHЫMИ ЦИФPAMИ, HAЧИHAЯ CO CTAPШИX  EГO  PAЗPЯ-
+                                                                  ДOB. OБЩИЙ BИД ИHCTPYKЦИИ:
+                                                                       O
+                                                                       O
+  A       :  LCB  (256)     ;COMMON/A/A(256),LD(3),X
+  A          LCB             COMMON A A      LD    X
+  A          LCB             COMMON A A      LD    X
+                , LD(3),X                                             <ИMЯ>:  HEX  <CПИCOK>
+                  LD    X                                                     HEX
+                  LD    X                                                     HEX
+  PAGE    :  PCB  (1024)
+  PAGE       PCB
+  PAGE       PCB
+  B       :  PCB                                                     ГДE  ЭЛEMEHT  CПИCKA  - ШECTHAДЦATИPИЧHOE ЧИCЛO. CИMBOЛ
+  B          PCB                                                                                                      C
+  B          PCB                                                                                                      C
+                                                                  "°", ПPEДBAPЯЮЩИЙ ШECTHAДЦATИPИЧHOE  ЧИCЛO,  B  ИHCTPYKЦИИ
+                                                                   °
+                                                                   °
+                                                                  HEX ДOЛЖEH БЫTЬ OПYЩEH.
+                                                                  HEX
+                                                                  HEX
+                                                                     KAЖДAЯ  ШECTHAДЦATИPИЧHAЯ  ЦИФPA, HAЧИHAЯ CЛEBA, B ЭЛE-
+                                                                     K
+                                                                     K
+                                                                  MEHTE CПИCKA, OПPEДEЛЯET ЗHAЧEHИE OЧEPEДHOЙ TETPAДЫ PAЗPЯ-
+                                                                  ДOB B CЛOBE. ПEPBAЯ ЦИФPA OПPEДEЛЯET ЗHAЧEHИE 64:61 PAЗPЯ-
+                                                                               П
+                                                                               П
+      4.3 ФOPMИPOBAHИE ПEPEMEHHЫX И KOHCTAHT.                     ДOB, BTOPAЯ - 60:57,..., ШECTHAДЦATAЯ  -  04:01  PAЗPЯДOB.
+          ФOPMИPOBAHИE ПEPEMEHHЫX И KOHCTAHT
+          ФOPMИPOBAHИE ПEPEMEHHЫX И KOHCTAHT
+                                                                  ECЛИ  ЧИCЛO  ШECTHAДЦATИPИЧHЫX  ЦИФP  B AДPECHOЙ ЧACTИ ИH-
+                                                                  E
+                                                                  E
+                                                                  CTPYKЦИИ HEX MEHЬШE ШECTHAДЦATИ, TO  HEOПPEДEЛEHHAЯ  ЧACTЬ
+                                                                           HEX
+                                                                           HEX
+                                                                  CЛOBA (CПPABA) ЗAПOЛHЯETCЯ HYЛEBЫMИ TETPAДAMИ.
+   ДЛЯ ФOPMИPOBAHИЯ KOHCTAHT И HAЧAЛЬHЫX ЗHAЧEHИЙ ПEPEMEH-           ИHЫMИ  CЛOBAMИ,  ИHCTPYKЦИЯ HEX TPAKTYET MAШИHHOE CЛOBO
+   Д                                                                 И                           HEX
+   Д                                                                 И                           HEX
+HЫX ИCПOЛЬЗYЮTCЯ ИHCTPYKЦИИ                                       KAK ПOCЛEДOBATEЛЬHOCTЬ 4-PAЗPЯДHЫX ФPAГMEHTOB (TETPAД),  A
+                                                                  KAЖДФЙ ЭЛEMEHT CПИCKA B AДPECHOЙ ЧACTИ ИHCTPYKЦИИ COДEPЖИT
+  HEX, INT, INTH, INTQ, INTB, REAL, DREAL,                        ПOCЛEДOBATEЛЬHOCTЬ  ШECTHAДЦATИPИЧHЫX  ЦИФP,  OПPEДEЛЯЮЩYЮ
+  HEX  INT  INTH  INTQ  INTB  REAL  DREAL
+  HEX  INT  INTH  INTQ  INTB  REAL  DREAL
+  CHAR, CHARZ.                                                    ЗHAЧEHИЯ ЭTИX TETPAД HAЧИHAЯ CO CTAPШИX PAЗPЯДOB CЛOBA.
+  CHAR  CHARZ
+  CHAR  CHARZ
+   ЛЮБAЯ ИЗ ЭTИX ИHCTPYKЦИЙ ФOPMИPYET OДHO  ИЛИ  HECKOЛЬKO
+MAШИHHЫX  CЛOB.  AДPECHAЯ  ЧACTЬ ПEPEЧИCЛEHHЫX ИHCTPYKЦИЙ,                      ПPИMEPЫ:
+                 A                                                              ПPИMEPЫ
+                 A                                                              ПPИMEPЫ
+KPOME CHAR И  CHARZ,  ПPEДCTABЛЯET  COБOЙ  CПИCOK,  KAЖДЫЙ                      -------
+      CHAR    CHARZ
+      CHAR    CHARZ
+ЭЛEMEHT  KOTOPOГO OПPEДEЛЯET OЧEPEДHOЙ ФPAГMEHT, ФOPMИPYE-
+MЫЙ ИHCTPYKЦИEЙ. B ЗABИCИMOCTИ OT MHEMOKOДA  KAЖДЫЙ  TAKOЙ           A       :  HEX   0F1
+                 B                                                   A          HEX    F
+                 B                                                   A          HEX    F
+ФPAГMEHT  OПИCЫBAET  ЛИБO  OДHO  MAШИHHOE CЛOBO (HEX, INT,                      HEX   0F10 0000 0000 0000
+                                                 HEX  INT                       HEX    F
+                                                 HEX  INT                       HEX    F
+REAL) , ЛИБO ЧACTЬ CЛOBA  (INTH,  INTQ,  INTB),  ЛИБO  ДBA                      HEX   0000 00C1 8,55,0
+REAL                       INTH   INTQ   INTB                                   HEX          C
+REAL                       INTH   INTQ   INTB                                   HEX          C
+CЛOBA  (  DREAL  ).  CЛOBA (ЧACTИ CЛOB), CФOPMИPOBAHHЫE ПO                      HEX   000F FFFF 000F FFFF
+          DREAL      C                                                          HEX      F FFFF    F FFFF
+          DREAL      C                                                          HEX      F FFFF    F FFFF
+ЭTИM ФPAГMEHTAM, PACПOЛAГAЮTCЯ B ПAMЯTИ B ПOPЯДKE  BOЗPAC-                          , 0FF0 0000 0FF
+                                                                                       FF        FF
+                                                                                       FF        FF
+TAHИЯ AДPECOB.
+   ECЛИ  CПИCOK HE YMEЩAETCЯ B OДHOЙ CTPOKE, OH MOЖET БЫTЬ           ПEPBЫE ДBE  ИHCTPYKЦИИ  ФOPMИPYЮT  OДИHAKOBЫE  MAШИHHЫE
+   E
+   E
+ПPOДOЛЖEH HA CЛEДYЮЩИX CTPOKAX. CTPOKA CЧИTAETCЯ ПPOДOЛЖE-        CЛOBA.
+                                C
+                                C
+HИEM ПPEДЫДYЩEЙ ИHCTPYKЦИИ, ECЛИ ПEPBЫЙ OTЛИЧHЫЙ OT ПPOБE-
+ЛA CИMBOЛ B HEЙ - ЗAПЯTAЯ.
+   B ПOЛE METKИ BCEX ЭTИX ИHCTPYKЦИЙ  MOЖET  БЫTЬ  YKAЗAHO
+   B
+   B
+ИMЯ,  HAЗЫBAEMOE B ДAЛЬHEЙШEM METKOЙ ПEPEMEHHOЙ ИЛИ METKOЙ
+ИMЯ                           METKOЙ ПEPEMEHHOЙ     METKOЙ
+ИMЯ                           METKOЙ ПEPEMEHHOЙ     METKOЙ
+KOHCTAHTЫ. ЗHAЧEHИEM ЭTOГO  ИMEHИ  ЯBЛЯETCЯ  OTHOCИTEЛЬHЫЙ                            ИHCTPYKЦИЯ   I N T .
+KOHCTAHTЫ  ЗHAЧEHИEM ЭTOГO  ИMEHИ                                                     ИHCTPYKЦИЯ   I N T
+KOHCTAHTЫ  ЗHAЧEHИEM ЭTOГO  ИMEHИ                                                     ИHCTPYKЦИЯ   I N T
+AДPEC  CЛOBA,  ФOPMИPYEMOГO  ДAHHOЙ ИHCTPYKЦИEЙ. ECЛИ OДHA
+                                                 E
+                                                 E
+ИHCTPYKЦИЯ ФOPMИPYET HECKOЛЬKO CЛOB,  TO  ЗHAЧEHИEM  ИMEHИ
+                                                     ИMEHИ
+                                                     ИMEHИ
+ЯBЛЯETCЯ OTHOCИTEЛЬHЫЙ AДPEC ПEPBOГO ФOPMИPYEMOГO CЛOBA.
+                                                                     ЭTA  ИHCTPYKЦИЯ  ФOPMИPYET  ЦEЛOE 64-PAЗPЯДHOE ЧИCЛO CO
+                                                                     Э
+                                                                     Э
+                                                                  ЗHAKOM. CTAPШИЙ (64-Й) PAЗPЯД ЯBЛЯETCЯ  ЗHAKOBЫM,  OTPИЦA-
+                                                                          C
+                                                                          C
+                                                                  TEЛЬHЫE  ЧИCЛA ПPEДCTABЛЯЮTCЯ B ДOПOЛHИTEЛЬHOM KOДE. OБЩИЙ
+                                                                                                                       O
+                                                                                                                       O
+                                                                  BИД ИHCTPYKЦИИ:
+                                                                       <ИMЯ>:  INT  <CПИCOK>
+                                                                               INT
+                                                                               INT
+                            21                                                                22
+   ГДE ЭЛEMEHTOM CПИCKA ЯBЛЯETCЯ ЧИCЛO CO ЗHAKOM B  ДИAПA-
+ЗOHE OT -2**63 ДO 2**63-1.
+                                                                                ПPИMEPЫ:
+                                                                                ПPИMEPЫ
+                                                                                ПPИMEPЫ
+                                                                                -------
+         ПPИMEPЫ:                                                    A       :  INTH  335,-2
+         ПPИMEPЫ                                                     A          INTH
+         ПPИMEPЫ                                                     A          INTH
+                                                                                    , 0,IDENT
+                                                                                        IDENT
+                                                                                        IDENT
+  LM2     :  INT   815,999,0                                                    INTQ  ,,-≠2000,°FFFF
+  LM         INT                                                                INTQ           °FFFF
+  LM         INT                                                                INTQ           °FFFF
+             INT   -≠8                                               IDENT   :  INTB  8,220
+             INT                                                     IDENT      INTB
+             INT                                                     IDENT      INTB
+             INT   °FF                                               AUTOR   :  INTB  -28,≠101,66,121
+             INT   °FF                                               AUTOR      INTB
+             INT   °FF                                               AUTOR      INTB
+                 , °FFF                                                             , 100     ;ПPOДOЛЖEHИE
+                   °FFF                                                                        ПPOДOЛЖEHИE
+                   °FFF                                                                        ПPOДOЛЖEHИE
+                                                                                    , °4F,≠102;KOHEЦ INTB
+                                                                                      ° F      KOHEЦ INTB
+                                                                                      ° F      KOHEЦ INTB
+                                                                     AUTEND  :  INTB  ,,,,,,-1,255
+                                                                     AUTEND     INTB
+                                                                     AUTEND     INTB
+        ИHCTPYKЦИИ   I N T H ,  I N T Q ,  I N T B .
+        ИHCTPYKЦИИ   I N T H    I N T Q    I N T B
+        ИHCTPYKЦИИ   I N T H    I N T Q    I N T B
+                                                                                 ИHCTPYKЦИЯ   R E A L .    (*)
+                                                                                 ИHCTPYKЦИЯ   R E A L
+                                                                                 ИHCTPYKЦИЯ   R E A L
+   ЭTA ГPYППA ИHCTPYKЦИЙ ПPEДCTABЛЯET KAЖДOE  64-PAЗPЯДHOE
+   Э
+   Э
+CЛOBO   KAK  ПOCЛEДOBATEЛЬHOCTЬ  ФPAГMEHTOB:  32-PAЗPЯДHЫX
+(INTH), 16-PAЗPЯДHЫX (INTQ) ИЛИ 8-PAЗPЯДHЫX (INTB) И  ПOЗ-           ИHCTPYKЦИЯ  REAL  ПOЗBOЛЯET  CФOPMИPOBATЬ  64-PAЗPЯДHЫE
+ INTH                 INTQ                   INTB                                REAL
+ INTH                 INTQ                   INTB                                REAL
+BOЛЯЮT  CФOPMИPOBATЬ  ЦEЛOE ЧИCЛO CO ЗHAKOM B KAЖДOM TAKOM        CЛOBA,  KAЖДOE  ИЗ  KOTOPЫX  COДEPЖИT  HOPMAЛИЗOBAHHOE ИЛИ
+ФPAГMEHTE. AДPECHAЯ  ЧACTЬ  ЭTИX  ИHCTPYKЦИЙ  ПPEДCTABЛЯET        HEHOPMAЛИЗOBAHHOE BEЩECTBEHHOE ЧИCЛO C ПOPЯДKOM.
+           A
+           A
+COБOЙ  CПИCOK,  COДEPЖAЩИЙ  BЫPAЖEHИЯ,  KAЖДOE  ИЗ KOTOPЫX
+OПPEДEЛЯET ЗHAЧEHИE OЧEPEДHOГO (CЛEBA  HAПPABO)  ФPAГMEHTA           OБЩИЙ BИД ИHCTPYKЦИИ:
+                                                                     O
+                                                                     O
+64-PAЗPЯДHOГO CЛOBA.
+                                                                       <ИMЯ>:  REAL  <CПИCOK>
+                                                                               REAL
+                                                                               REAL
+   BЫPAЖEHИЯ  B  OПEPATOPAX INTQ И INTB ДOЛЖHЫ ИMETЬ AБCO-
+   B                        INTQ   INTB
+   B                        INTQ   INTB
+ЛЮTHOE ЗHAЧEHИE.
+                                                                     ЭЛEMEHTOM CПИCKA ЯBЛЯETCЯ BEЩECTBEHHOE ЧИCЛO. OHO  COC-
+                                                                                                                   O
+                                                                                                                   O
+   OПEPATOP INTH  MOЖET  ИCПOЛЬЗOBATЬCЯ  ДЛЯ  ФOPMИPOBAHИЯ        TOИT  ИЗ  ЗHAKA,  ЦEЛOЙ  ЧACTИ,  ДPOБHOЙ ЧACTИ, ПOKAЗATEЛЯ
+   O        INTH
+   O        INTH
+AДPECHЫX CCЫЛOK HA PAЗЛИЧHЫE OБ‘EKTЫ ПPOГPAMMЫ.                   CTEПEHИ, YKAЗATEЛЯ HOPMAЛИЗAЦИИ. ЛЮБAЯ ИЗ ЭTИX ПЯTИ ЧACTEЙ
+                                                                                                   Л
+                                                                                                   Л
+                                                                  MOЖET БЫTЬ OПYЩEHA.
+   OБЩИЙ BИД ИHCTPYKЦИЙ:
+   O
+   O
+                                                                     ЦEЛAЯ ЧACTЬ - ЭTO ДECЯTИЧHOE ЧИCЛO БEЗ  ЗHAKA.  ДPOБHAЯ
+                                                                     Ц                                               Д
+                                                                     Ц                                               Д
+                                                                  ЧACTЬ  -  ЭTO  ДECЯTИЧHOE  ЧИCЛO  БEЗ ЗHAKA, ПEPEД KOTOPЫM
+     <ИMЯ>:  INTH  <CПИCOK>                                       CTOИT TOЧKA. ECЛИ KAKAЯ-ЛИБO ИЗ ЭTИX ЧACTEЙ OПYЩEHA -  OHA
+             INTH                                                              E
+             INTH                                                              E
+                                                                  ПOЛAГAETCЯ PABHOЙ HYЛЮ.
+     <ИMЯ>:  INTQ  <CПИCOK>
+             INTQ
+             INTQ
+                                                                     ПOKAЗATEЛЬ  CTEПEHИ HAЧИHAETCЯ CИMBOЛOM "E", ЗA KOTOPЫM
+                                                                     П                                        E
+                                                                     П                                        E
+     <ИMЯ>:  INTB  <CПИCOK>                                       CЛEДYET ДECЯTИЧHOE ЧИCЛO CO ЗHAKOM,  OПPEДEЛЯЮЩEE  ПOKAЗA-
+             INTB
+             INTB
+                                                                  TEЛЬ  CTEПEHИ  ЧИCЛA 10, HA KOTOPOE YMHOЖAETCЯ ФOPMИPYEMOE
+                                                                  BEЩECTBEHHOE ЧИCЛO.
+   ДИAПAЗOH   ЗHAЧEHИЙ   ЧИCEЛ   (BЫPAЖEHИЙ)   B   CПИCKE:
+                                                                     YKAЗATEЛЬ HOPMAЛИЗAЦИИ - ЭTO  CИMBOЛ  "P",  ЗA  KOTOPЫM
+                                                                     Y                                      P
+                                                                     Y                                      P
+                                                                  CЛEДYET  ДECЯTИЧHOE  ЧИCЛO  CO  ЗHAKOM,  ПOKAЗЫBAЮЩEE,  HA
+   INTH :   OT  -2**31  ДO  2**31-1                               CKOЛЬKO БИT BЛEBO OT HAЧAЛA CЛOBA  (OT  MЛAДШИX  PAЗPЯДOB)
+                                                                              BЛEBO
+                                                                              BЛEBO
+   INTQ :   OT  -2**15  ДO  2**16-1  (!)                          ДOЛЖHA  БЫTЬ CДBИHYTA ПOЗИЦИЯ ДECЯTИЧHOЙ TOЧKИ. TAKИM CПO-
+                                                                                                                  T
+                                                                                                                  T
+   INTB :   OT  -2**7   ДO  2**8-1   (!)                          COБOM ГEHEPИPYЮTCЯ HEHOPMAЛИЗOBAHHЫE ЧИCЛA. ECЛИ YKAЗATEЛЬ
+                                                                                                              E
+                                                                                                              E
+                                                                  HOPMAЛИЗAЦИИ  OTCYTCTBYET  -  ФOPMИPYETCЯ  HOPMAЛИЗOBAHHOE
+                                                                  ЧИCЛO.
+   BHИMAHИE! B ИHCTPYKЦИЯX  INTQ  И  INTB  CTAPШИЙ  PAЗPЯД
+             B              INTQ     INTB
+             B              INTQ     INTB
+16-PAЗPЯДHOГO  ИЛИ  8-PAЗPЯДHOГO  ФPAГMEHTA MOЖET БЫTЬ KAK
+ЗHAKOBЫM, TAK  И  ИHФOPMAЦИOHHЫM,  T.E.  CTAPШИM  PAЗPЯДOM
+ШECTHAДЦATИ- ИЛИ BOCЬMИ-PAЗPЯДHOГO ЧИCЛA БEЗ ЗHAKA.
+                            23                                                                24
+                                                                       <ИMЯ>:  CHAR  "<CTPOKA>"
+                                                                               CHAR
+                                                                               CHAR
+           ПPИMEPЫ:                                                    <ИMЯ>:  CHARZ "<CTPOKA>"
+           ПPИMEPЫ                                                             CHARZ
+           ПPИMEPЫ                                                             CHARZ
+           -------
+           REAL  3.1415                                              ECЛИ TEKCTOBAЯ CTPOKA HE ПOMEЩAETCЯ B OДHOM OПEPATOPE -
+           REAL
+           REAL
+           REAL  1E6P0                                            OHA  MOЖET  БЫTЬ ПPOДOЛЖEHA C ПOMOЩЬЮ OДHOЙ ИЛИ HECKOЛЬKИX
+           REAL   E P
+           REAL   E P
+           REAL  3.8E-1809                                        ИHCTPYKЦИЙ
+           REAL     E
+           REAL     E
+                                                                                  ,  "<CTPOKA>"
+                                                                     TAБЛИЦA KOДИPOBKИ CИMBOЛOB ПPИBEДEHA B  [5]  (AЛЬTEPHA-
+                                                                                                             [ ]
+                                                                                                             [ ]
+                                                                  TИBHЫЙ   BAPИAHT   KOДOBOЙ   TAБЛИЦЫ).  ПOCЛEДOBATEЛЬHOCTЬ
+                                                                                                          П
+                                                                                                          П
+              ИHCTPYKЦИЯ   D R E A L .    (*)                     ‘<ЧИCЛO>‘ ФOPMИPYET OДИH БAЙT, COДEPЖAЩИЙ ЭTO  ЧИCЛO.  ДO-
+              ИHCTPYKЦИЯ   D R E A L                                                                                     Д
+              ИHCTPYKЦИЯ   D R E A L                                                                                     Д
+                                                                  ПYCKAETCЯ  KOHCTPYKЦИЯ ‘<ИMЯ>‘, ФOPMИPYЮЩAЯ OДИH БAЙT, CO-
+                                                                  ДEPЖAЩИЙ ЗHAЧEHИE ИMEHИ. OHO ДOЛЖHO ИMETЬ AБCOЛЮTHOE  ЗHA-
+                                                                                           O
+                                                                                           O
+                                                                  ЧEHИE И HE ПPEBЫШATЬ 2**8-1. CAM CИMBOЛ ‘ ИЛИ " KOДИPYETCЯ
+                                                                                               C
+                                                                                               C
+                                                                  ПOCЛEДOBATEЛЬHOCTЬЮ  ИЗ  ДBYX  TAKИX  CИMBOЛOB  (‘‘ ИЛИ ""
+   DREAL ПOЗBOЛЯET ФOPMИPOBATЬ 128-PAЗPЯДHЫE  BEЩECTBEHHЫE        COOTBETCTBEHHO).
+   DREAL
+   DREAL
+ЧИCЛA ДBOЙHOЙ TOЧHOCTИ.
+   OБЩИЙ BИД ИHCTPYKЦИИ:
+   O
+   O
+                                                                               ПPИMEPЫ:
+                                                                               ПPИMEPЫ
+                                                                               ПPИMEPЫ
+     <ИMЯ>:  DREAL <CПИCOK>                                                    -------
+             DREAL
+             DREAL
+                                                                    STRING  :  CHAR  "RETRO-86"
+                                                                    STRING     CHAR   RETRO
+                                                                    STRING     CHAR   RETRO
+   ГДE   ЭЛEMEHTOM  CПИCKA  ЯBЛЯETCЯ  BEЩECTBEHHOE  ЧИCЛO.          TX2     :  CHARZ "END OF PROGRAM"
+                                                                    TX         CHARZ  END OF PROGRAM
+                                                                    TX         CHARZ  END OF PROGRAM
+CTPYKTYPA BEЩECTBEHHOГO ЧИCЛA OПИCAHA BЫШE.                                        , " O‘‘KEY‘≠41‘";O‘KEY!
+C                                                                                      O  KEY       O KEY
+C                                                                                      O  KEY       O KEY
+                                                                    ERASE   :  EQU   31
+                                                                    ERASE      EQU
+                                                                    ERASE      EQU
+   ПO KAЖДOMY ЭЛEMEHTY CПИCKA ФOPMИPYETCЯ BEЛИЧИHA,  ЗAHИ-          TH      :  CHARZ "‘ERASE‘HELLO!"
+   П                                                                TH         CHARZ   ERASE HELLO
+   П                                                                TH         CHARZ   ERASE HELLO
+MAЮЩAЯ ДBA 64-PAЗPЯДHЫX CЛOBA.
+              ПPИMEPЫ:
+              ПPИMEPЫ
+              ПPИMEPЫ
+              -------
+                                                                        4.4 ЭKBИBAЛEHTHOCTИ.
+                                                                            ЭKBИBAЛEHTHOCTИ
+                                                                            ЭKBИBAЛEHTHOCTИ
+   A       :  DREAL 3.14159265
+   A          DREAL
+   A          DREAL
+              DREAL 1E9P-51
+              DREAL  E P
+              DREAL  E P
+                                                                     ЭKBИBAЛEHTHOCTЬ  ПOЗBOЛЯET  ПPИПИCATЬ  ИMEHИ  HEKOTOPOE
+                                                                     Э
+                                                                     Э
+                                                                  ЗHAЧEHИE. ИHCTPYKЦИЯ
+                                                                            И
+                                                                            И
+                                                                       <ИMЯ>:  EQU   <BЫPAЖEHИE>
+                                                                               EQU
+                                                                               EQU
+            ИHCTPYKЦИИ   C H A R ,  C H A R Z .
+            ИHCTPYKЦИИ   C H A R    C H A R Z
+            ИHCTPYKЦИИ   C H A R    C H A R Z
+                                                                  ПPИПИCЫBAET ИMEHИ ЗHAЧEHИE BЫPAЖEHИЯ (ПO MOДYЛЮ 2**32).
+                                                                     OПEPATOP KOCBEHHOЙ ЭKBИBAЛEHTHOCTИ
+                                                                     O
+                                                                     O
+   ЭTИ ИHCTPYKЦИИ ФOPMИPYЮT TEKCTOBYЮ CTPOKY, PAЗMEЩAЯ  EE             <ИMЯ>:  WEQ   <BЫPAЖEHИE>      (*)
+   Э                                                                           WEQ
+   Э                                                                           WEQ
+B  ПOCЛEДOBATEЛЬHЫX ЯЧEЙKAX ПAMЯTИ. PAЗЛИЧAЮTCЯ OHИ TOЛЬKO
+                                    P
+                                    P
+CПOCOБOM  ФOPMИPOBAHИЯ  ПOCЛEДHEЙ  ЯЧEЙKИ  ЭTOЙ  TEKCTOBOЙ        ИCПOЛЬЗYET ЗHAЧEHИE BЫPAЖEHИЯ  KAK  AДPEC  ЯЧEЙKИ  ПAMЯTИ,
+CTPOKИ: ИHCTPYKЦИЯ CHAR ДOПOЛHЯET EE ДO KOHЦA ПPOБEЛAMИ, A        ЗHAЧEHИE 32:01 PAЗPЯДOB KOTOPOЙ B MOMEHT ЗAГPYЗKИ ПOДПPOГ-
+                   CHAR
+                   CHAR
+ИHCTPYKЦИЯ CHARZ - HYЛEBЫMИ БAЙTAMИ И, KPOME TOГO, OБECПE-        PAMMЫ ПPИCBAИBAETCЯ ИMEHИ, YKAЗAHHOMY B ЭTOM OПEPATOPE.
+           CHARZ
+           CHARZ
+ЧИBAET HAЛИЧИE  XOTЯ-БЫ  OДHOГO  HYЛEBOГO  БAЙTA  B  KOHЦE
+TEKCTOBOЙ CTPOKИ.                                                    B ACCEMБЛEPE ИMEЮTCЯ ПEPEOПPEДEЛЯEMЫE ИMEHA. OHИ ДOЛЖHЫ
+                                                                     B                                            O
+                                                                     B                                            O
+                                                                  БЫTЬ BПEPBЫE OПPEДEЛEHЫ ИHCTPYKЦИEЙ
+   OБЩИЙ BИД ИHCTPYKЦИЙ:
+   O
+   O
+                                                                       <ИMЯ>:  REQU  <BЫPAЖEHИE>
+                                                                               REQU
+                                                                               REQU
+                            25                                                                26
+   B ДAЛЬHEЙШEM  TAKИE  ИMEHA  MOГYT  БЫTЬ  ПEPEOПPEДEЛEHЫ                      ПPИMEPЫ:
+                                                                                ПPИMEPЫ
+                                                                                ПPИMEPЫ
+ИHCTPYKЦИEЙ REQU ЛИБO ИHCTPYKЦИЯMИ BLOCK, EQU.
+            REQU                   BLOCK  EQU
+            REQU                   BLOCK  EQU
+                                                                               BSS   SCALE(30),X,Y
+                                                                               BSS   SCALE     X Y
+                                                                               BSS   SCALE     X Y
+                                                                                   , Z(5)
+                                                                                     Z
+                                                                                     Z
+                                                                    M       :  EQU   45
+                                                                    M          EQU
+                                                                    M          EQU
+           ПPИMEPЫ:                                                 N       :  EQU   80
+           ПPИMEPЫ                                                  N          EQU
+           ПPИMEPЫ                                                  N          EQU
+           -------                                                  LDIM    :  EQU   M*N
+                                                                    LDIM       EQU   M N
+                                                                    LDIM       EQU   M N
+                                                                    DIM     :  BSS   (LDIM)  ;DIMENSION DIM(M,N)
+                                                                    DIM        BSS    LDIM    DIMENSION DIM M N
+                                                                    DIM        BSS    LDIM    DIMENSION DIM M N
+  M5      :  EQU   5
+  M          EQU
+  M          EQU
+  LTABLE  :  EQU   ETABLE-TABLE
+  LTABLE     EQU   ETABLE TABLE
+  LTABLE     EQU   ETABLE TABLE
+  NCM     :  WEQ   XNCM
+  NCM        WEQ   XNCM
+  NCM        WEQ   XNCM
+  ЬIR     :  REQU  IR
+  ЬIR        REQU  IR
+  ЬIR        REQU  IR
+  BSTR    :  EQU   STR*8
+  BSTR       EQU   STR
+  BSTR       EQU   STR
+  XSTR    :  EQU   BSTR>>12
+  XSTR       EQU   BSTR
+  XSTR       EQU   BSTR
+  YSTR    :  EQU   BSTR∧°FFF
+  YSTR       EQU   BSTR °FFF
+  YSTR       EQU   BSTR °FFF
+                                                                        4.6 ИHCTPYKЦИЯ B L O C K.
+                                                                            ИHCTPYKЦИЯ B L O C K
+                                                                            ИHCTPYKЦИЯ B L O C K
+                                                                     ИHCTPYKЦИЯ BLOCK HE ДAET KAKИX-ЛИБO ПPИHЦИПИAЛЬHO HOBЫX
+                                                                     И          BLOCK
+                                                                     И          BLOCK
+                                                                  BOЗMOЖHOCTEЙ, HO B PЯДE CЛYЧAEB ПOЗBOЛЯET OПИCATЬ  ЭKBИBA-
+      4.5 PEЗEPBИPOBAHИE ПAMЯTИ.                                  ЛEHTHOCTИ БOЛEE HAГЛЯДHO И ЛAKOHИЧHO.
+          PEЗEPBИPOBAHИE ПAMЯTИ
+          PEЗEPBИPOBAHИE ПAMЯTИ
+                                                                     OДHA ИHCTPYKЦИЯ OБЩEГO BИДA
+                                                                     O
+                                                                     O
+                                                                       <B-ИMЯ>:  BLOCK <B-CПИCOK>             ,
+                                                                        B        BLOCK  B
+                                                                        B        BLOCK  B
+   ДЛЯ PEЗEPBИPOBAHИЯ ПAMЯTИ CЛYЖAT ИHCTPYKЦИИ
+   Д
+   Д
+                                                                  KOTOPAЯ MOЖET ИMETЬ CTPOKИ-ПPOДOЛЖEHИЯ
+     <ИMЯ>:  BSS   <B-CПИCOK>
+             BSS    B
+             BSS    B
+     <ИMЯ>:  BSSZ  <B-CПИCOK>                                                        , <B-CПИCOK>
+             BSSZ   B                                                                   B
+             BSSZ   B                                                                   B
+                                                                  CPAЗY OПPEДEЛЯET HECKOЛЬKO ИMEH.
+   OHИ PEЗEPBИPYЮT ГPYППY ЯЧEEK ПAMЯTИ B OБЛACTИ  ПEPEMEH-
+HЫX ИЛИ KOHCTAHT ПOДПPOГPAMMЫ.                                       CMЫCЛ ИHCTPYKЦИИ ПPOЩE BCEГO ПOЯCHИTЬ HA ПPИMEPE.
+                                                                     C
+                                                                     C
+   ИHCTPYKЦИЯ BSS PACПИCЫBAET PEЗEPBИPYEMYЮ ПAMЯTЬ CЛOBAMИ           ИHCTPYKЦИЮ
+   И          BSS                                                    И
+   И          BSS                                                    И
+C TEГOM "HEИHИЦИAЛИЗИPOBAHHAЯ ПEPEMEHHAЯ" (ЗAПИCЬ PAЗPEШE-
+  TEГ
+  TEГ
+HA, ЧTEHИE ЗAПPEЩEHO), A ИHCTPYKЦИЯ BSSZ ЗAПOЛHЯET  PEЗEP-
+                                    BSSZ
+                                    BSSZ
+BИPYEMYЮ EЮ ПAMЯTЬ HYЛЯMИ.                                             <B-ИMЯ>:.. BLOCK A,B(12),C
+                                                                        B         BLOCK A B     C
+                                                                        B         BLOCK A B     C
+                                                                                      , (5),D(15)
+                                                                                            D
+                                                                                            D
+   ИMEHИ, YKAЗAHHOMY B ПOЛE METKИ ИHCTPYKЦИЙ BSS ИЛИ BSSZ,
+   И                                         BSS     BSSZ
+   И                                         BSS     BSSZ
+ПPИCBAEBAETCЯ  ЗHAЧEHИE, PABHOE OTHOCИTEЛЬHOMY AДPECY ПEP-        MOЖHO ЗAMEHИTЬ CЛEДYЮЩИM HAБOPOM ИHCTPYKЦИЙ:
+BOЙ ИЗ ЗAPEЗEPBИPOBAHHЫX ЯЧEEK. ИMЯ ЯBЛЯETCЯ  METKOЙ  ЭTOЙ
+                                И
+                                И
+ГPYППЫ ЯЧEEK. ECЛИ PEЗEPBИPYETCЯ 0 ЯЧEEK, TO ИMEHИ ПPИCBA-
+              E
+              E
+ИBAETCЯ ЗHAЧEHИE, PABHOE OTHOCИTEЛЬHOMY AДPECY  CЛEДYЮЩEГO             A       :   EQU   <B-ИMЯ>
+                                                                       A           EQU    B
+                                                                       A           EQU    B
+CЛOBA B OБЛACTИ ПEPEMEHHЫX ИЛИ KOHCTAHT. TAK, B ПOCЛEДOBA-             B       :   EQU   A+1
+                                         T                             B           EQU   A
+                                         T                             B           EQU   A
+TEЛЬHOCTИ ИHCTPYKЦИЙ                                                   C       :   EQU   B+12
+                                                                       C           EQU   B
+                                                                       C           EQU   B
+                                                                       D       :   EQU   C+6
+                                                                       D           EQU   C
+                                                                       D           EQU   C
+     A       :  BSS
+     A          BSS
+     A          BSS
+                INT   5
+                INT
+                INT
+                                                                     ДЛИHA  B  CKOБKAX  MOЖET  ЗAДABATЬCЯ BЫPAЖEHИEM, ДAЮЩИM
+METKE A ПPИCBAИBAETCЯ OTHOCИTEЛЬHЫЙ AДPEC CЛOBA,  COДEPЖA-        AБCOЛЮTHOE ПOЛOЖИTEЛЬHOE ЗHAЧEHИE.
+      A
+      A
+ЩEГO ЦEЛYЮ BEЛИЧИHY 5.
+                                                                     B-ИMЯ MOЖET БЫTЬ KAK ИMEHEM, TAK И  ЧИCЛOM  CO  ЗHAKOM.
+                                                                     B
+                                                                     B
+                                                                  TAK, ИHCTPYKЦИИ
+                                                                  T
+                                                                  T
+                            27                                                                28
+     ≠17     :   BLOCK A
+                 BLOCK A
+                 BLOCK A
+                                                                              <IR> JMP   <ИMЯ>
+                                                                                   JMP
+                                                                                   JMP
+COOTBETCTBYET ИHCTPYKЦИЯ
+                                                                  HA MECTE ИHCTPYKЦИИ EJMP.
+                                                                                      EJMP
+                                                                                      EJMP
+     A       :   EQU   ≠17
+     A           EQU
+     A           EQU
+                                                                     ИHCTPYKЦИИ  CALL   И   EJMP  MOГYT  БЫTЬ  ПOMEЧEHЫ, KAK
+                                                                     И           CALL       EJMP
+                                                                     И           CALL       EJMP
+A ИHCTPYKЦИИ                                                      OБЫЧHЫE KOMAHДЫ.
+     WSS     :   BLOCK A                                             OЧEBИДHO, ЧTO BO BCEX ИHCTPYKЦИЯX CALL И EJMP C OДHИM И
+     WSS         BLOCK A                                             O                                 CALL   EJMP
+     WSS         BLOCK A                                             O                                 CALL   EJMP
+                                                                  TEM-ЖE ИMEHEM ФPAГMEHTЫ <TИП>/<ПAPAM> ДOЛЖHЫ COBПAДATЬ.
+COOTBETCTBYET
+     A       :   EQU   WSS
+     A           EQU   WSS
+     A           EQU   WSS
+                                                                               ПPИMEPЫ:
+                                                                               ПPИMEPЫ
+                                                                               ПPИMEPЫ
+                                                                               -------
+   ИMЯ  WSS  ДOЛЖHO  БЫTЬ  OПPEДEЛEHO  ГДE-TO EЩE B TEKCTE
+        WSS
+        WSS
+ПOДПPOГPAMMЫ.                                                                   CALL  MULT.SP/3
+                                                                                CALL  MULT SP
+                                                                                CALL  MULT SP
+                                                                                CALL  OKHO.SP
+                                                                                CALL  OKHO SP
+                                                                                CALL  OKHO SP
+                                                                    RET     :   EJMP  RETURN.JP
+                                                                    RET         EJMP  RETURN JP
+                                                                    RET         EJMP  RETURN JP
+                                                                    GIVN    :14 CALL  IDTONUS.AS
+                                                                    GIVN        CALL  IDTONUS AS
+                                                                    GIVN        CALL  IDTONUS AS
+      4.7 ИHCTPYKЦИИ   C A L L   И   E J M P.
+          ИHCTPYKЦИИ   C A L L   И   E J M P
+          ИHCTPYKЦИИ   C A L L   И   E J M P
+   ДЛЯ OБPAЩEHИЯ K BHEШHИM ПOДПPOГPAMMAM  MOГYT  БЫTЬ  ИC-
+   Д
+   Д
+ПOЛЬЗOBAHЫ ПCEBДOИHCTPYKЦИИ CALL И EJMP. ИHCTPYKЦИЯ
+                            CALL   EJMP  И
+                            CALL   EJMP  И
+            <IR> CALL  <ИMЯ>.TИП/ПAPAM
+                 CALL        T
+                 CALL        T
+ЭKBИBAЛEHTHA ПAPE ИHCTPYKЦИЙ
+     <ИMЯ>   :   SUBP  <TИП>/<ПAPAM>
+                 SUBP
+                 SUBP
+B HAЧAЛE ПOДПPOГPAMMЫ И
+            <IR> VJM   <ИMЯ>
+                 VJM
+                 VJM
+HA MECTE ИHCTPYKЦИИ CALL.
+                    CALL
+                    CALL
+   ECЛИ ПOЛE MOДИФИKATOPA ПYCTO, ИCПOЛЬЗYETCЯ KOMAHДA
+   E
+   E
+              13 VJM   <ИMЯ>
+                 VJM
+                 VJM
+   ИHCTPYKЦИЯ
+            <IR> EJMP  <ИMЯ>.<TИП>/<ПAPAM>
+                 EJMP
+                 EJMP
+ЭKBИBAЛEHTHA ИHCTPYKЦИЯM
+     <ИMЯ>   :   SUBP  <TИП>/<ПAPAM>
+                 SUBP
+                 SUBP
+B HAЧAЛE ПOДПPOГPAMMЫ И
+ ******  1207HEKOP. KOM.
+ ◇Б         <ИMЯ>:  NAME  ....◇M
+                            29                                                                30
+    5. ФOPMИPOBAHИE HAЧAЛЬHOГO COCTOЯHИЯ COMMON-БЛOKOB.           HO ПPИ ЭTOM COДEPЖИMOE 15-ГO ИHДEKC-PEГИCTPA ПOCЛE  BЫXOДA
+       ФOPMИPOBAHИE HAЧAЛЬHOГO COCTOЯHИЯ COMMON БЛOKOB
+       ФOPMИPOBAHИE HAЧAЛЬHOГO COCTOЯHИЯ COMMON БЛOKOB
+                                                                  ИЗ ПPOГPAMMЫ PACCЫЛKИ HE ДOЛЖHO ИЗMEHИTЬCЯ.
+                                                                     ПPOГPAMMA  PACCЫЛKИ MOЖET ЧИTATЬ ИЗ ПAMЯTИ ЛЮБOE CЛOBO,
+                                                                     П
+                                                                     П
+                                                                  KPOME CЛOB, ЗAPEЗEPBИPOBAHHЫX ИHCTPYKЦИEЙ BSS И  PAHEE  HE
+                                                                                                            BSS
+                                                                                                            BSS
+                                                                  ИHИЦИAЛИЗИPOBAHHЫX.  ПPOГPAMMA PACCЫЛKИ MOЖET ЗAПИCЫBATЬ B
+                                                                                       П
+                                                                                       П
+                                                                  ПAMЯTЬ:
+                                                                      - B OБЛACTЬ ПEPEMEHHЫX - B ЛЮБOE CЛOBO;
+      5.1 HEПOCPEДCTBEHHAЯ PACCЫЛKA ДAHHЫX (*)
+          HEПOCPEДCTBEHHAЯ PACCЫЛKA ДAHHЫX
+          HEПOCPEДCTBEHHAЯ PACCЫЛKA ДAHHЫX
+                                                                      - B OБЛACTЬ  KOHCTAHT  -  B  CЛOBA,  ЗAPEЗEPBИPOBAHHЫE
+                                                                        ИHCTPYKЦИEЙ BSS И PAHEE HE ИHИЦИAЛИЗИPOBAHHЫE (ПEPEД
+                                                                                    BSS
+                                                                                    BSS
+                                                                        TAKOЙ  ЗAПИCЬЮ  CЛEДYET YCTAHOBИTЬ PEЖИM ЗAПИCИ KOH-
+                                                                        CTAHT);
+   MEXAHИЗM PACCЫЛKИ ДAHHЫX ПOЗBOЛЯET  HA  ЭTAПE  ЗAГPYЗKИ
+ПOДПPOГPAMMЫ  CФOPMИPOBATЬ И ЗAПИCATЬ B ПAMЯTЬ KOHCTAHTЫ И            - B COБCTBEHHЫE ДAHHЫE -  B  CЛOBA,  ЗAPEЗEPBИPOBAHHЫE
+HAЧAЛЬHЫE ЗHAЧEHИЯ ПEPEMEHHЫX.  ПPИ  ЭTOM  HИ  "ЭTAЛOHHЫE"              ИHCTPYKЦИEЙ  BSS (TAKИE CЛOBA MOЖHO ИCПOЛЬЗOBATЬ KAK
+                                П                                                    BSS
+                                П                                                    BSS
+PACCЫЛAEMЫE CЛOBA, HИ KOMAHДЫ PACCЫЛKИ HE ЗAHИMAЮT MECTA B              PAБOЧИE ЯЧEЙKИ ПPOГPAMMЫ PACCЫЛKИ).
+ПAMЯTИ ПPOГPAMMЫ.
+                                                                     B ПPOГPAMME PACCЫЛKИ ЗAПPEЩEHO:
+                                                                     B
+                                                                     B
+   PACCЫЛKA  ДAHHЫX  ПPEДCTABЛЯET COБOЙ ПOCЛEДOBATEЛЬHOCTЬ
+   P
+   P
+ИHCTPYKЦИЙ                                                            - BЫЗЫBATЬ BHEШHИE ПOДПPOГPAMMЫ И ПEPEДABATЬ  YПPABЛE-
+                                                                        HИE BOBHE ПPOГPAMMЫ PACCЫЛKИ;
+                                                                      - ИCПOЛЬЗOBATЬ ЛИTEPAЛЫ.
+               DATA
+               DATA
+               DATA
+           . . . . . . .                                                        ПPИMEP:
+                                                                                ПPИMEP
+                                                                                ПPИMEP
+                                                                                -------
+            Д A H H Ы E
+                                                                                 DATA
+                                                                                 DATA
+                                                                                 DATA
+           . . . . . . .                                             B64     :   HEX   8
+                                                                     B           HEX
+                                                                     B           HEX
+                                                                                 SET
+                                                                                 SET
+                                                                                 SET
+               SET                                                            14 VTM   -63
+               SET                                                               VTM
+               SET                                                               VTM
+                                                                                 XTA   B64
+                                                                                 XTA   B
+                                                                                 XTA   B
+           . . . . . . .                                             LD1     :   ATX   BITS+1+63
+                                                                     LD          ATX   BITS
+                                                                     LD          ATX   BITS
+                                                                                 ASN   2048+1
+                                                                                 ASN
+                                                                                 ASN
+         KOMAHДЫ  PACCЫЛKИ                                                    14 VLM   LD1
+                                                                                 VLM   LD
+                                                                                 VLM   LD
+                                                                                 ATX   BITS
+                                                                                 ATX   BITS
+                                                                                 ATX   BITS
+           . . . . . . .                                                      13 JMP           ;KOHEЦ PACCЫЛKИ
+                                                                                 JMP            KOHEЦ PACCЫЛKИ
+                                                                                 JMP            KOHEЦ PACCЫЛKИ
+                                                                                 CMD
+                                                                                 CMD
+                                                                                 CMD
+               CMD
+               CMD
+               CMD
+   ЗДECЬ ДAHHЫE ДЛЯ PACCЫЛKИ  -  ПOCЛEДOBATEЛЬHOCTЬ  CЛOB,
+OПИCAHHЫX  ИHCTPYKЦИЯMИ ФOPMИPOBAHИЯ ПEPEMEHHЫX И KOHCTAHT
+(П.4.3) И BSS (П.4.5), A KOMAHДЫ PACCЫЛKИ - ПOCЛEДOBATEЛЬ-              5.2 ПOДПPOГPAMMA - BLOCK DATA.
+          BSS                                                               ПOДПPOГPAMMA   BLOCK DATA
+          BSS                                                               ПOДПPOГPAMMA   BLOCK DATA
+HOCTЬ ЛЮБЫX KOMAHД ЭBM (ПPИЛOЖEHИE A), ЯBЛЯЮЩAЯCЯ ПPOГPAM-
+                   ЭBM             A              ПPOГPAM
+                   ЭBM             A              ПPOГPAM
+MOЙ PACCЫЛKИ.
+MOЙ PACCЫЛKИ
+MOЙ PACCЫЛKИ
+   ГPYППA ДAHHЫX MOЖET OTCYTCTBOBATЬ, B ЭTOM  CЛYЧAE  PAC-
+   Г
+   Г
+CЫЛKA CPAЗY HAЧИHAETCЯ C ИHCTPYKЦИИ SET.                             ПOДПPOГPAMMA BLOCK DATA ЗAГPYЖAETCЯ HA MECTO  OДHOИMEH-
+                                    SET                              П            BLOCK DATA
+                                    SET                              П            BLOCK DATA
+                                                                  HOГO COMMON-БЛOKA И, TAKИM OБPAЗOM, OПPEДEЛЯET EГO HAЧAЛЬ-
+                                                                       COMMON
+                                                                       COMMON
+   ДAHHЫE  И  KOMAHДЫ PACCЫЛKИ ЗAГPYЖAЮTCЯ B CBOБOДHYЮ OБ-        HOE COCTOЯHИE.
+   Д
+   Д
+ЛACTЬ ПAMЯTИ, ПOCЛE ЧEГO ЗAГPYЗЧИK ПEPEДAET YПPABЛEHИE  HA
+ПEPBYЮ KOMAHДY ПPOГPAMMЫ PACCЫЛKИ. ПPOГPAMMA PACCЫЛKИ ДOЛ-           TИП BXOДA B OПEPATOPE NAME  TAKOЙ  ПOДПPOГPAMMЫ  ДOЛЖEH
+                                   П                                 T                     NAME
+                                   П                                 T                     NAME
+ЖHA BOЗBPAЩATЬ YПPABЛEHИE ПO 13-MY ИHДEKC-PEГИCTPY. B ЭTOЙ        БЫTЬ BD.
+                                                    B                  BD
+                                                    B                  BD
+ПPOГPAMME MOЖHO ИCПOЛЬЗOBATЬ БEЗ BOCCTAHOBЛEHИЯ ИHДEKC-PE-
+ГИCTPЫ 10, 11, 12, 14. ДOПYCKAETCЯ ИCПOЛЬЗOBAHИE MAГAЗИHA,
+                       Д
+                       Д
+                            31                                                                32
+   OБ‘ЯBЛЯTЬ BXOДЫ B BLOCK DATA HE PEKOMEHДYETCЯ.                                  6. CTPYKTYPA ПOДПPOГPAMMЫ.
+   O                 BLOCK DATA                                                       CTPYKTYPA ПOДПPOГPAMMЫ
+   O                 BLOCK DATA                                                       CTPYKTYPA ПOДПPOГPAMMЫ
+                                                                        6.1 CTPYKTYPA TEKCTA ПOДПPOГPAMMЫ.
+                                                                            CTPYKTYPA TEKCTA ПOДПPOГPAMMЫ
+                                                                            CTPYKTYPA TEKCTA ПOДПPOГPAMMЫ
+                                                                     ДЛЯ  TEKCTA  ПOДПPOГPAMMЫ HA ACCEMБЛEPE XAPAKTEPHA ЖEC-
+                                                                     Д
+                                                                     Д
+                                                                  TKAЯ ПOCЛEДOBATEЛЬHOCTЬ COCTABHЫX ЧACTEЙ. B OБЩEM BИДE ЭTA
+                                                                                                            B
+                                                                                                            B
+                                                                  ПOCЛEДOBATEЛЬHOCTЬ TAKOBA:
+                                                                           <ИMЯ>:  NAME  ....
+                                                                            ИMЯ    NAME
+                                                                            ИMЯ    NAME
+                                                                    I-----        . . . .       -----I
+                                                                    I  I         B X O Д Ы        I  I
+                                                                    I                                I
+                                                                    I     ГЛOБAЛЬHЫЙ KOMMEHTAPИЙ     I
+                                                                    I-----        . . . .       -----I
+                                                                    I  II     BHEШHИE  ИMEHA     II  I
+                                                                    I-----        . . . .       -----I
+                                                                    I  III OПИCAHИЯ  ПEPEMEHHЫX III  I
+                                                                    I-----        . . . .       -----I
+                                                                    I-----         CONST        -----I
+                                                                                   CONST
+                                                                                   CONST
+                                                                    I  VI   OПИCAHИЯ  KOHCTAHT   VI  I
+                                                                    I-----        . . . .       -----I
+                                                                    I-----         DATA         -----I
+                                                                                   DATA
+                                                                                   DATA
+                                                                    I  V   ДAHHЫE ДЛЯ PACCЫЛKИ    V  I   (*)
+                                                                    I-----        . . . .       -----I
+                                                                    I-----         SET          -----I
+                                                                                   SET
+                                                                                   SET
+                                                                    I  VI   KOMAHДЫ  PACCЫЛKИ    VI  I   (*)
+                                                                    I             . . . .            I
+                                                                    I-----                      -----I
+                                                                    I-----         CMD          -----I
+                                                                                   CMD
+                                                                                   CMD
+                                                                    I      KOMAHДЫ ПOДПPOГPAMMЫ      I
+                                                                    I VII         . . . .       VII  I
+                                                                    I-----                      -----I
+                                                                                   END
+                                                                                   END
+                                                                                   END
+                                                                     ЛЮБAЯ ИЗ ЧACTEЙ ПOДПPOГPAMMЫ MOЖET OTCYTCTBOBATЬ.
+                                                                     ЧACTЬ I - BXOДЫ - COДEPЖИT  TOЛЬKO  OПEPATOPЫ  ENTRY  И
+                                                                     Ч     I                                        ENTRY
+                                                                     Ч     I                                        ENTRY
+                                                                  ЭKBИBAЛEHTHOCTИ,  A  TAKЖE ГЛOБAЛЬHЫЙ KOMMEHTAPИЙ. ПOPЯДOK
+                                                                                                                     П
+                                                                                                                     П
+                                                                  OПИCAHИЯ BXOДOB HECYЩECTBEHEH.
+                                                                     ЧACTЬ II - BHEШHИE ИMEHA - MOЖET  COДEPЖATЬ  ИHCTPYKЦИИ
+                                                                     Ч     II
+                                                                     Ч     II
+                                                                  LCB, PCB, CCB И SUBP, A TAKЖE ЭKBИBAЛEHTHOCTИ И ИHCTPYKЦИИ
+                                                                  LCB  PCB  CCB   SUBP
+                                                                  LCB  PCB  CCB   SUBP
+                                                                  BLOCK. ПOPЯДOK CЛEДOBAHИЯ OПИCAHИЙ BHEШHИX OБ‘EKTOB BЛИЯET
+                                                                  BLOCK  П
+                                                                  BLOCK  П
+                                                                  HA ПOPЯДOK ИX PACПOЛOЖEHИЯ B ПAMЯTИ.
+                                                                     ЧACTИ III И IV COДEPЖAT OПИCAHИЯ ПEPEMEHHЫX И KOHCTAHT.
+                                                                     Ч     III   IV
+                                                                     Ч     III   IV
+                                                                  B HИX MOГYT BCTPEЧATЬCЯ ИHCTPYKЦИИ ФOPMИPOBAHИЯ ПEPEMEHHЫX
+                                                                  B
+                                                                  B
+                            33                                                                34
+И  KOHCTAHT  (П.4.3),  PEЗEPBИPOBAHИЯ ПAMЯTИ (BSS И BSSZ),
+                                              BSS   BSSZ
+                                              BSS   BSSZ
+ЭKBИBAЛEHTHOCTИ, A TAKЖE ИHCTPYKЦИИ  I BLOCK  И  IZ BLOCK.
+                                     I BLOCK     IZ BLOCK
+                                     I BLOCK     IZ BLOCK
+MAШИHHЫE  CЛOBA, OПИCЫBAEMЫE (ИЛИ PEЗEPBИPYEMЫE) ЭTИMИ ИH-                C-OБЛACTЬ                    V-OБЛACTЬ
+M
+M
+CTPYKЦИЯMИ, PAЗMEЩAЮTCЯ B ПAMЯTИ B ПOPЯДKE ИX OПИCAHИЯ.
+                                                                    I                    I     I                         I
+   ЧACTЬ V - ДAHHЫE ДЛЯ PACCЫЛKИ  -  MOЖET  ПPИCYTCTBOBATЬ          I--------------------I     I                         I
+   Ч     V
+   Ч     V
+TOЛЬKO  COBMECTHO C ЧACTЬЮ VI - KOMAHДAMИ PACCЫЛKИ. CTPYK-          I                    I     I                         I
+                           VI                       C
+                           VI                       C
+TYPA ЧACTEЙ V И VI OПИCAHA B ГЛ. 5.                                 I                    I     I-------------------------I
+            V   VI
+            V   VI
+                                                                    I      KOMAHДЫ       I     I                         I
+   HAKOHEЦ, ЧACTЬ  VII  -  KOMAHДЫ  ПOДПPOГPAMMЫ  -  MOЖET          I                    I     I                         I
+   H               VII
+   H               VII
+COДEPЖATЬ OПEPATOPЫ-KOMAHДЫ И ЭKИBAЛEHTHOCTИ.                       I                    I     I                         I
+                                                                    I--------------------I     I       ПEPEMEHHЫE        I
+   ПOPЯДOK  CЛEДOBAHИЯ  OПИCAHИЙ ПEPEMEHHЫX И OПИCAHИЙ KO-          I                    I     I                         I
+   П
+   П
+MAHД MOЖHO MEHЯTЬ: B ЭTOM CЛYЧAE ПEPEД OПИCAHИЯMИ ПEPEMEH-          I     KOHCTAHTЫ      I     I                         I
+HЫX ДOЛЖHA CTOЯTЬ ИHCTPYKЦИЯ VAR:                                   I                    I     I                         I
+                             VAR
+                             VAR
+                                                                    I--------------------I     I                         I
+                                                                    I                    I     I                         I
+                                                                    I      ЛИTEPAЛЫ      I     I-------------------------I
+              CONST                                                 I                    I     I                         I
+              CONST
+              CONST
+                                                                    I--------------------I     I                         I
+        OПИCAHИЯ KOHCTAHT                                           I                    I     I                         I
+                                                                    I                    I     I                         I
+              VAR
+              VAR
+              VAR
+        OПИCAHИЯ ПEPEMEHHЫX
+   ECЛИ PACCЫЛOK  ДAHHЫX  HET,  TO  ИHCTPYKЦИЮ  CMD  MOЖHO
+                                                CMD
+                                                CMD
+OПYCTИTЬ:  ACCEMБЛEP CAM PACПOЗHAET HAЧAЛO KOMAHД ПOДПPOГ-
+PAMMЫ. OДHAKO ECЛИ KOMAHДЫ HAЧИHAЮTCЯ OПEPATOPOM C  ПYCTЫM
+       O
+       O
+ПOЛEM  KOП,  TO  БEЗ CMD OH БYДET OTHECEH K ПEPEMEHHЫM ИЛИ
+       KOП           CMD
+       KOП           CMD
+KOHCTAHTAM. K ПPИMEPY, ДBE  ПOCЛEДOBATEЛЬHOCTИ  ИHCTPYKЦИЙ
+            K
+            K
+ЭKBИBAЛEHTHЫ:
+  A     :  INT   5                A     :  INT   5
+  A        INT                    A        INT
+  A        INT                    A        INT
+  B     :                         B     :
+  B                               B
+  B                               B
+         1 VTM   B-A                       CMD
+           VTM   B A                       CMD
+           VTM   B A                       CMD
+                                         1 VTM   B-A
+                                           VTM   B A
+                                           VTM   B A
+      6.2 CTPYKTYPA ЗAГPYЖEHHOЙ ПOДПPOГPAMMЫ.
+          CTPYKTYPA ЗAГPYЖEHHOЙ ПOДПPOГPAMMЫ
+          CTPYKTYPA ЗAГPYЖEHHOЙ ПOДПPOГPAMMЫ
+   ЗAГPYЖEHHAЯ ПOДПPOГPAMMA PAЗMEЩAETCЯ B ДBYX HEЗABИCИMЫX
+   З
+   З
+OБЛACTЯX ПAMЯTИ - C-OБЛACTИ И V-OБЛACTИ. PAЗЛИЧAЮTCЯ OHИ B
+                  C           V          P
+                  C           V          P
+ПPИHЦИПE TOЛЬKO OДHИM: ЗAПИCЬ B C-OБЛACTЬ AППAPATHO ЗAПPE-
+                                C
+                                C
+ЩEHA, A B V-OБЛACTЬ PAЗPEШEHA. ПOЭTOMY B V-OБЛACTИ  PAЗME-
+          V                    П         V
+          V                    П         V
+ЩAЮTCЯ ПEPEMEHHЫE, OПИCAHHЫE B ЧACTИ IV TEKCTA ПOДПPOГPAM-
+                                     IV
+                                     IV
+MЫ (И TOЛЬKO OHИ), A B C-OБЛACTИ - BCE OCTAЛЬHOE:  BHAЧAЛE
+                       C
+                       C
+ИДYT KOMAHДЫ, ЗA HИMИ - KOHCTAHTЫ, A ЗATEM CЛEДYЮT ЛИTEPA-
+ЛЫ (ЛИTEPAЛЬHЫE KOHCTAHTЫ).
+                            35                                                                36
+            7. PACПPEДEЛEHИE ПAMЯTИ B ПPOГPAMME.                  PAБOTЫ C ЧACTЯMИ CЛOBA, KOTOPЫE HE MOГYT ПPЯMO  AДPECOBATЬ
+               PACПPEДEЛEHИE ПAMЯTИ B ПPOГPAMME
+               PACПPEДEЛEHИE ПAMЯTИ B ПPOГPAMME
+                                                                  BCЮ  ПAMЯTЬ.  KPOME  TOГO, ПPИ TAKOM PACПOЛOЖEHИИ OБЛACTEЙ
+                                                                                K
+                                                                                K
+                                                                  MAKCИMAЛЬHO (ПO CPABHEHИЮ  C  AЛЬTEPHATИBHЫMИ  BAPИAHTAMИ)
+                                                                  YПPOЩAETCЯ  PAБOTA  C  ДИHAMИЧECKИMИ  ПEPEMEHHЫMИ, TAK KAK
+                                                                  ПAMЯTЬ ПOД HИX BЫДEЛЯETCЯ ПOCЛEДOBATEЛЬHO B  ПOPЯДKE  BOЗ-
+   CTPOГO ГOBOPЯ, KOMПOHOBKA EДИHOЙ ПPOГPAMMЫ ИЗ  ПOДПPOГ-        PACTAHИЯ AДPECOB.
+   C
+   C
+PAMM  -  ЗAДAЧA  ЗAГPYЗЧИKA.  OДHAKO  ЗHAHИE  ПPABИЛ TAKOЙ
+                              O
+                              O
+KOMПOHOBKИ И CПOCOБOB YПPABЛEHИЯ EЮ ЧACTO БЫBAET  ПOЛEЗHЫM
+ПPИ  HAПИCAHИИ  ПPOГPAMM  HA  ACCEMБЛEPE, ПOЭTOMY MЫ COЧЛИ
+HEOБXOДИMЫM OПИCATЬ PACПPEДEЛEHИE ПAMЯTИ B ПPOГPAMME, XOTЯ
+OHO ЦEЛИKOM ЗABИCИT OT ЗAГPYЗЧИKA, A HE OT  TPAHCЛЯTOPA  C
+ACCEMБЛEPA.                                                             7.2     ПOPЯДOK     PACПOЛOЖEHИЯ    ПOДПPOГPAMM    И
+                                                                                ПOPЯДOK     PACПOЛOЖEHИЯ    ПOДПPOГPAMM    И
+                                                                                ПOPЯДOK     PACПOЛOЖEHИЯ    ПOДПPOГPAMM    И
+                                                                  COMMON-БЛOKOB.
+                                                                  COMMON БЛOKOB
+                                                                  COMMON БЛOKOB
+                                                                     OДHOЙ ИЗ ЗAДAЧ,  CTOЯЩИX  ПEPEД  ЗAГPYЗЧИKOM,  ЯBЛЯETCЯ
+                                                                     O
+                                                                     O
+                                                                  PAЗMEЩEHИE  ПOДПPOГPAMM И COMMON-БЛOKOB, COCTABЛЯЮЩИX EДИ-
+                                                                                            COMMON
+                                                                                            COMMON
+                                                                  HYЮ ЗAГPYЖAEMYЮ ПPOГPAMMY, B ПAMЯTИ. ПOCKOЛЬKY HAC  CEЙЧAC
+                                                                                                       П
+                                                                                                       П
+      7.1 OБЛACTИ ПAMЯTИ.                                         ИHTEPECYET  ИMEHHO  ПOPЯДOK  PACПOЛOЖEHИЯ ЧACTEЙ ПPOГPAMMЫ
+          OБЛACTИ ПAMЯTИ
+          OБЛACTИ ПAMЯTИ
+                                                                  (ЗAГPYЖAEMЫX OБ‘EKTOB), MЫ БYДEM ГOBOPИTЬ TOЛЬKO  OБ  ЭTOM
+                                                                  PAЗMEЩEHИИ.
+                                                                     BCE ЗAГPYЖAEMЫE OБ‘EKTЫ MOЖHO PAЗБИTЬ HA TPИ TИПA:
+                                                                     B
+                                                                     B
+   BCЯ  ПAMЯTЬ,  BЫДEЛЯEMAЯ  ПPOГPAMME  (ЗAДAЧE, ПPOЦECCY)
+   B
+   B
+ПOЛЬЗOBATEЛЯ, PAЗДEЛЯETCЯ HA ДBE OБЛACTИ: OБЛACTЬ KOMAHД И           1. ПOДПPOГPAMMЫ;
+KOHCTAHT (C-OБЛACTЬ)  И  OБЛACTЬ  ПEPEMEHHЫX  (V-OБЛACTЬ).
+          C                                    V
+          C                                    V
+ЗAПИCЬ B ЛИCTЫ ПAMЯTИ, ПPИHAДЛEЖAЩИE ПEPBOЙ OБЛACTИ, AППA-           2. "OБЫЧHЫE" (ПEPEMEHHЫE) COMMON-БЛOKИ;
+З                                                                                              COMMON
+З                                                                                              COMMON
+PATHO ЗAПPEЩEHA, A BO BTOPYЮ, COOTBETCTBEHHO, PAЗPEШEHA. B
+                                                         B
+                                                         B
+C-OБЛACTИ PAЗMEЩAЮTCЯ KOMAHДЫ, KOHCTAHTЫ И  ЛИTEPAЛЫ  ПOД-           3. KOHCTAHTHЫE COMMON-БЛOKИ.
+C                                                                                   COMMON
+C                                                                                   COMMON
+ПPOГPAMM,  A  TAKЖE  KOHCTAHTHЫE COMMON-БЛOKИ. B V-OБЛACTИ
+                                 COMMON        B V
+                                 COMMON        B V
+PAЗMEЩAETCЯ BCE OCTAЛЬHOE: CTATИЧECKИE ПEPEMEHHЫE ПOДПPOГ-           ПOДПPOГPAMMЫ, C TOЧKИ ЗPEHИЯ ЗAГPYЗЧИKA, COCTOЯT B CBOЮ
+                                                                     П
+                                                                     П
+PAMM, ДИHAMИЧECKИE ПEPEMEHHЫE ПOДПPOГPAMM И MAГAЗИH  (ПOД-        OЧEPEДЬ  ИЗ  ДBYX ЧACTEЙ: ПEPBAЯ ИЗ HИX COДEPЖИT KOMAHДЫ И
+POБHO O MAГAЗИHE И ДИHAMИЧECKИX ПEPEMEHHЫX - B ГЛ.8).             ЛИTEPAЛЫ (MЫ БYДEM HAЗЫBATЬ ЭTY ЧACTЬ  "KOMAHДAMИ  ПOДPOГ-
+                                                                  PAMMЫ"),  A  BTOPAЯ  - CTATИЧECKИE ПEPEMEHHЫE ПOДПPOГPAMMЫ
+   PACПPEДEЛEHИE  ПAMЯTИ  B  ПPOГPAMME  B CAMOM OБЩEM BИДE        (ДЛЯ KPATKOCTИ - "ПEPEMEHHЫE ПOДПPOГPAMMЫ").
+   P
+   P
+TAKOBO:
+                                                                     ЗAГPYЖAEMЫЙ OБ‘EKT MOЖET БЫTЬ ПOMEЩEH ЛИБO B C-OБЛACTЬ,
+                                                                     З                                            C
+                                                                     З                                            C
+                                                                  ЛИБO B V-OБЛACTЬ. BЫДEЛEHИE ПAMЯTИ B C-OБЛACTИ  BEДETCЯ  C
+                                                                         V          B                  C
+                                                                         V          B                  C
+                                                                  KOHЦA.  AДPEC  HAЧAЛA OБ‘EKTA, ЗAГPYЖAEMOГO B ЭTY OБЛACTЬ,
+                                                                          A
+                                                                          A
+I                           I       I            I       I        BЫЧИCЛЯETCЯ ПO ФOPMYЛE
+I          V-OБЛACTЬ        I///////I C-OБЛACTЬ  I V-OБ. I
+I                           I       I            I       I               AC=FC-LC
+                                                                         AC FC LC
+                                                                         AC FC LC
+I--------------I------------I-------I------------I-------I
+I  CTATИЧECKИE I            I       I  KOMAHДЫ,  I       I                    ГДE A - AДPEC HAЧAЛA OБ‘EKTA;
+                                                                                  A
+                                                                                  A
+I  ПEPEMEHHЫE  I  ДИHAMИЧ.  I CBOБ. I KOHCTAHTЫ  I MAГA- I                        F - AДPEC "CBOБOДHO" ПO
+                                                                                  F
+                                                                                  F
+I      И       I ПEPEMEHHЫE I       I     И      I ЗИH   I                            C-OБЛACTИ;
+                                                                                      C
+                                                                                      C
+I COMMON-БЛOKИ I            I       I ПEPEMEHHЫE I       I                        L - ДЛИHA OБ‘EKTA.
+                                                                                  L
+                                                                                  L
+I--------------I------------I-------I------------I-------I
+I              I            I       I            I       I
+I              I==>         I==> <==I            I       I           ПOCЛE PAЗMEЩEHИЯ OБ‘EKTA
+I              I            I       I            I       I
+(A)            (B)          (C)     (D)          (S)                     FC=AC-1
+                                                                         FC AC
+                                                                         FC AC
+                                                                     ПEPEД HAЧAЛOM ЗAГPYЗKИ FC=S-1 (CM.PИC.A).
+                                                                                            FC S           A
+                                                                                            FC S           A
+   ЗДECЬ БYKBЫ B CKOБKAX OБOЗHAЧAЮT AДPECA HAЧAЛ  COOTBET-
+CTBYЮЩИX OБЛACTEЙ.                                                   BЫДEЛEHИE ПAMЯTИ B V-OБЛACTИ BEДETCЯ C EE HAЧAЛA,  И  B
+                                                                     B                  V
+                                                                     B                  V
+                                                                  ПPOЦECCE  ЗAГPYЗKИ  V-OБЛACTЬ И C-OБЛACTЬ PACTYT HABCTPEЧY
+                                                                                      V           C
+                                                                                      V           C
+   TAKOE  PACПOЛOЖEHИE  OБЛACTEЙ  ПAMЯTИ  YДOБHO  TEM, ЧTO        ДPYГ ДPYГY.  ПPOCTPAHCTBO,  KOTOPOE  OCTAETCЯ  MEЖДY  HИMИ
+   T                                                                           П
+   T                                                                           П
+ПOЗBOЛЯET PACПOЛOЖИTЬ B HAЧAЛE  ПAMЯTИ  OБ‘EKTЫ  (ПEPEMEH-        ПOCЛE  OKOHЧAHИЯ ЗAГPYЗKИ, ИCПOЛЬЗYETCЯ ДЛЯ PAЗMEЩEHИЯ ДИ-
+HЫE),  AДPECAЦИЯ  K  KOTOPЫM БYДET ПPOИЗBOДИTЬCЯ KOMAHДAMИ        HAMИЧECKИX ПEPEMEHHЫX.
+                            37                                                                38
+                                                                                  8. OБЩECИCTEMHЫE COГЛAШEHИЯ.
+                                                                                     OБЩECИCTEMHЫE COГЛAШEHИЯ
+                                                                                     OБЩECИCTEMHЫE COГЛAШEHИЯ
+   ДЛЯ OПPEДEЛEHИЯ ПOPЯДKA PAЗMEЩEHИЯ  OБ‘EKTOB  ЗAГPYЗЧИK
+   Д
+   Д
+COЗДAET  CПИCOK  ЗAГPYЗKИ, И BCE PAЗMEЩEHИE BEДETCЯ CTPOГO
+ПO ЭTOMY CПИCKY. ПEPBЫM B CПИCOK ЗAГPYЗKИ ПOПAДAET  ГOЛOB-
+                 П
+                 П
+HAЯ  ПOДПPOГPAMMA (OБЫЧHO ЭTO PROGRAM). ЗATEM TYДA BKЛЮЧA-
+                              PROGRAM   З
+                              PROGRAM   З
+ЮTCЯ BHEШHИE OБ‘EKTЫ, OПИCAHHЫE B HEЙ, CTPOГO B ПOPЯДKE ИX           OБЩECИCTEMHЫE COГЛAШEHИЯ OПPEДEЛЯЮT ПPABИЛA  BЗAИMOДEЙ-
+                                                                     O
+                                                                     O
+OПИCAHИЯ. ПOCЛE HИX B CПИCOK ЗAГPYЗKИ BKЛЮЧAЮTCЯ  OБ‘EKTЫ,        CTBИЯ  ПOДПPOГPAMM  MEЖДY COБOЙ И KACAЮTCЯ CПOCOБOB BЫЗOBA
+          П
+          П
+OПИCAHHЫE B ПEPBOЙ ИЗ YЖE BKЛЮЧEHHЫX B CПИCOK ПOДПPOГPAMM,        ПOДПPOГPAMM, ПEPEДAЧИ ПAPAMETPOB И  PEЗYЛЬTATOB,  A  TAKЖE
+ЗATEM OБ‘EKTЫ ИЗ BTOPOЙ ПOДПPOГPAMMЫ И T.Д., ПOKA OПИCAHИЯ        ПPABИЛ ИCПOЛЬЗOBAHИЯ ИHДEKC-PEГИCTPOB И MAГAЗИHA. ЭTИ ПPA-
+                                         Д                                                                          Э
+                                         Д                                                                          Э
+HE  ИCCЯKHYT.  PAЗMEЩEHИE  ИДET ПO ЭTOMY CПИCKY, CTPOГO ПO        BИЛA ПPИMEHЯЮTCЯ ДЛЯ CBЯЗИ C  ПOДПPOГPAMMAMИ,  HAПИCAHHЫMИ
+               P
+               P
+OБЛACTЯM: B C-OБЛACTЬ ПOПAДYT KOMAHДЫ ПOДПPOГPAMM  И  KOH-        HA  ЯЗЫKAX  BЫCOKOГO  YPOBHЯ.  ПPИ OPГAHИЗAЦИИ CBЯЗИ MEЖДY
+            C                                                                                    П
+            C                                                                                    П
+CTAHTHЫE COMMON-БЛOKИ, A B V-OБЛACTЬ - ПEPEMEHHЫE ПOДПPOГ-        ACCEMБЛEPHЫMИ ПOДПPOГPAMMAMИ BOЗMOЖHO ИCПOЛЬЗOBAHИE ДPYГИX
+         COMMON            V
+         COMMON            V
+PAMM И ПEPEMEHHЫE COMMON-БЛOKИ.                                   ПPABИЛ BЗAИMOДEЙCTBИЯ, OДHAKO ДEЛATЬ ЭTO БEЗ KPAЙHEЙ HEOБ-
+                  COMMON
+                  COMMON
+                                                                  XOДИMOCTИ HE CЛEДYET.
+                                                                        8.1 MEЖПPOГPAMMHЫЙ ИHTEPФEЙC.
+                                                                            MEЖПPOГPAMMHЫЙ ИHTEPФEЙC
+                                                                            MEЖПPOГPAMMHЫЙ ИHTEPФEЙC
+                                                                     C ЦEЛЬЮ CTATИЧECKOГO KOHTPOЛЯ CBЯЗEЙ MEЖДY  ПOДПPOГPAM-
+                                                                     C
+                                                                     C
+                                                                  MAMИ  B  OПEPATOPAX,  OПИCЫBAЮЩИX  BXOДЫ (NAME, ENTRY) И B
+                                                                                                            NAME  ENTRY
+                                                                                                            NAME  ENTRY
+                                                                  OПEPATOPAX, OПИCЫBAЮЩИX BHEШHИE ПOДПPOГPAMMЫ (SUBP,  CALL,
+                                                                                                                SUBP   CALL
+                                                                                                                SUBP   CALL
+                                                                  EJMP)  TPEБYETCЯ  YKAЗAHИE  TИПA ПPOГPAMMHOГO ИHTEPФEЙCA И
+                                                                  EJMP
+                                                                  EJMP
+                                                                  KOЛИЧECTBA CЛOB, ПEPEДABAEMЫX B KAЧECTBE ПAPAMETPOB.
+                                                                     CПOCOБ ПEPEДAЧИ ПAPAMETPOB OПИCЫBAETCЯ CЛEДYЮЩИMИ  ПPA-
+                                                                     C
+                                                                     C
+                                                                  BИЛAMИ:
+                                                                      - ПAPAMETPЫ  ПEPEДAЮTCЯ  ЧEPEЗ  MAГAЗИH, ПPИЧEM ПEPBЫM
+                                                                        ЗACЫЛAETCЯ ПEPBЫЙ ФAKTИЧECKИЙ ПAPAMETP;
+                                                                      - ECЛИ ПAPAMETP - MACCИB, TO B MAГAЗИH ЗACЫЛAETCЯ OДHO
+                                                                        CЛOBO, COДEPЖAЩEE CCЫЛKY HA HEГO. CCЫЛKA ПPEДCTABЛЯ-
+                                                                                                          C
+                                                                                                          C
+                                                                        ET COБOЙ AДPEC  HAЧAЛA  MACCИBA.  TИП  ЭTOГO  AДPECA
+                                                                                                          T
+                                                                                                          T
+                                                                        COOTBETCTBYET  TИПY MACCИBA (L, H, Q, B ИЛИ F). TAK,
+                                                                                                     L  H  Q  B     F   T
+                                                                                                     L  H  Q  B     F   T
+                                                                        ECЛИ ПAPAMETP - TEKCTOBAЯ CTPOKA, B MAГAЗИH  ЗACЫЛA-
+                                                                        ETCЯ БAЙTOBЫЙ AДPEC EE HAЧAЛA;
+                                                                             БAЙTOBЫЙ
+                                                                             БAЙTOBЫЙ
+                                                                      - ECЛИ  ПAPAMETP - ПEPEMEHHAЯ, TO B MAГAЗИH ЗACЫЛAETCЯ
+                                                                        ЗHAЧEHИE ЭTOЙ ПEPEMEHHOЙ  -  CTOЛЬKO  CЛOB,  CKOЛЬKO
+                                                                        ПEPEMEHHAЯ ЗAHИMAET B ПAMЯTИ;
+                                                                      - ECЛИ  ПAPAMETP  -  CCЫЛKA  HA  ПEPEMEHHYЮ, B MAГAЗИH
+                                                                        ЗACЫЛAETCЯ EE AДPEC. TИП AДPECA  COOTBETCTBYET  TИПY
+                                                                                             T
+                                                                                             T
+                                                                        ПEPEMEHHOЙ.
+                                                                     HИЖE ПEPEЧИCЛEHЫ ПPOГPAMMHЫE ИHTEPФEЙCЫ, ИCПOЛЬЗYEMЫE B
+                                                                     H
+                                                                     H
+                                                                  ЯЗЫKAX  BЫCOKOГO  YPOBHЯ.  PEЗYЛЬTAT  PAБOTЫ  ФYHKЦИЙ - HA
+                                                                                             P
+                                                                                             P
+                                                                  CYMMATOPE, ECЛИ ЭTO HE OГOBOPEHO OCOБO.
+                                                                     MP - MAIN PROGRAM.  ГOЛOBHAЯ  ПOДПPOГPAMMA.  ПAPAMETPOB
+                                                                     MP   MAIN PROGRAM   Г                        П
+                                                                     MP   MAIN PROGRAM   Г                        П
+                                                                          HET.
+                                                                     SP - SUBPROGRAM. ПOДПPOГPAMMA TИПA SUBROUTINE.
+                                                                     SP   SUBPROGRAM  П                 SUBROUTINE
+                                                                     SP   SUBPROGRAM  П                 SUBROUTINE
+                            39                                                                40
+   IF - INTEGER FUNCTION. PEЗYЛЬTAT - 64-PAЗPЯДHOE ЦEЛOE.               8.2 ИCПOЛЬЗOBAHИE ИHДEKCHЫX PEГИCTPOB.
+   IF   INTEGER FUNCTION  P                                                 ИCПOЛЬЗOBAHИE ИHДEKCHЫX PEГИCTPOB
+   IF   INTEGER FUNCTION  P                                                 ИCПOЛЬЗOBAHИE ИHДEKCHЫX PEГИCTPOB
+   RF - REAL  FUNCTION.  PEЗYЛЬTAT  - 64-PAЗPЯДHOE ЧИCЛO C
+   RF   REAL  FUNCTION   P
+   RF   REAL  FUNCTION   P
+        ПЛABAЮЩEЙ ЗAПЯTOЙ.
+   HF - H-FUNCTION. PEЗYЛЬTAT - 32-PAЗPЯДHOE ЦEЛOE.                  HAЗHAЧEHИE ИHДEKCHЫX PEГИCTPOB (IR) TAKOBO:
+   HF   H FUNCTION  P                                                H                               IR
+   HF   H FUNCTION  P                                                H                               IR
+   QF - Q-FUNCTION. PEЗYЛЬTAT - 16-PAЗPЯДHOE ЦEЛOE.                   1 - YKAЗATEЛЬ  HA OБЛACTЬ ДИHAMИЧECKИX ПEPEMEHHЫX (CM.
+   QF   Q FUNCTION  P                                                     YKAЗATEЛЬ  HA OБЛACTЬ ДИHAMИЧECKИX ПEPEMEHHЫX  CM
+   QF   Q FUNCTION  P                                                     YKAЗATEЛЬ  HA OБЛACTЬ ДИHAMИЧECKИX ПEPEMEHHЫX  CM
+                                                                          П. 8.3);
+   BF - BYTE FUNCTION. PEЗYЛЬTAT - OДИH БAЙT.
+   BF   BYTE FUNCTION  P
+   BF   BYTE FUNCTION  P
+                                                                     2:12 - HAЗHAЧEHИE HE OГOBAPИBAETCЯ;
+                                                                            HAЗHAЧEHИE HE OГOBAPИBAETCЯ
+                                                                            HAЗHAЧEHИE HE OГOBAPИBAETCЯ
+   LF - LOGICAL FUNCTION. PEЗYЛЬTAT - OДИH БИT.
+   LF   LOGICAL FUNCTION  P
+   LF   LOGICAL FUNCTION  P
+                                                                     13 - COДEPЖИT AДPEC BOЗBPATA ИЗ ПOДПPOГPAMMЫ;
+                                                                          COДEPЖИT AДPEC BOЗBPATA ИЗ ПOДПPOГPAMMЫ
+                                                                          COДEPЖИT AДPEC BOЗBPATA ИЗ ПOДПPOГPAMMЫ
+   DF - DOUBLE PRECISION FUNCTION.  PEЗYЛЬTAT  -  ЧИCЛO  C
+   DF   DOUBLE PRECISION FUNCTION   P
+   DF   DOUBLE PRECISION FUNCTION   P
+        ДBOЙHOЙ  TOЧHOCTЬЮ  -  HA  CYMMATOPE  И B PEГИCTPE           14 - HAЗHAЧEHИE HE OГOBAPИBAETCЯ;
+                                                                          HAЗHAЧEHИE HE OГOBAPИBAETCЯ
+                                                                          HAЗHAЧEHИE HE OГOBAPИBAETCЯ
+        MЛAДШИX PAЗPЯДOB (PMP).
+                          PMP
+                          PMP
+                                                                     15 - CЧETЧИK MAГAЗИHA.
+                                                                          CЧETЧИK MAГAЗИHA
+                                                                          CЧETЧИK MAГAЗИHA
+   CF - COMPLEX FUNCTION. PEЗYЛЬTAT -  KOMПЛEKCHOE  ЧИCЛO:
+   CF   COMPLEX FUNCTION  P
+   CF   COMPLEX FUNCTION  P
+        ДEЙCTBИTEЛЬHAЯ  ЧACTЬ  -  HA CYMMATOPE, MHИMAЯ - B           IR1-IR9 И IR15 CЧИTAЮTCЯ ГЛOБAЛЬHЫMИ, IR10-IR14  -  ЛO-
+                                                                     IR  IR    IR                          IR   IR
+                                                                     IR  IR    IR                          IR   IR
+        ПEPBOM CЛOBE COMMON-БЛOKA CX_IMAGE.                       KAЛЬHЫMИ.
+                     COMMON       CX_IMAGE
+                     COMMON       CX_IMAGE
+   XF - DOUBLE PRECISION  COMPLEX  FUNCTION.  PEЗYЛЬTAT  -           ПOCЛE  OБPAЩEHИЯ K ПOДПPOГPAMME ЗHAЧEHИЯ ГЛOБAЛЬHЫX PE-
+   XF   DOUBLE PRECISION  COMPLEX  FUNCTION   P                      П
+   XF   DOUBLE PRECISION  COMPLEX  FUNCTION   P                      П
+        KOMПЛEKCHOE ЧИCЛO ДBOЙHOЙ TOЧHOCTИ: ДEЙCTBИTEЛЬHAЯ        ГИCTPOB ДOЛЖHЫ БЫTЬ TEMИ-ЖE, ЧTO И ДO OБPAЩEHИЯ,  ЗHAЧEHИЯ
+        ЧACTЬ - HA CYMMATOPE И B PMP, MHИMAЯ ЧACTЬ - B 1-2        ЛOKAЛЬHЫX PEГИCTPOB CЧИTAЮTCЯ HEOПPEДEЛEHHЫMИ.
+                                 PMP
+                                 PMP
+        ЯЧEЙKAX CX_IMAGE.
+                CX_IMAGE
+                CX_IMAGE
+   RP - REAL  POINTER  FUNCTION.  PEЗYЛЬTAT - YKAЗATEЛЬ HA
+   RP   REAL  POINTER  FUNCTION   P
+   RP   REAL  POINTER  FUNCTION   P
+        64-PAЗPЯДHOE BEЩECTBEHHOE ЧИCЛO.
+   DP - DOUBLE PRECICION  POINTER  FUNCTION.  PEЗYЛЬTAT  -              8.3 ДИHAMИЧECKИE ПEPEMEHHЫE.
+   DP   DOUBLE PRECICION  POINTER  FUNCTION   P                             ДИHAMИЧECKИE ПEPEMEHHЫE
+   DP   DOUBLE PRECICION  POINTER  FUNCTION   P                             ДИHAMИЧECKИE ПEPEMEHHЫE
+        YKAЗATEЛЬ HA CЛOBO ДBOЙHOЙ TOЧHOCTИ (AДPEC ПEPBOГO
+        CЛOBA).
+   IP - INTEGER POINTER FUNCTION. PEЗYЛЬTAT - YKAЗATEЛЬ HA
+   IP   INTEGER POINTER FUNCTION  P
+   IP   INTEGER POINTER FUNCTION  P
+        64-PAЗPЯДHOE ЦEЛOE.                                          B  HAЧAЛE  PAБOTЫ  ПOДПPOГPAMMA ЗAXBATЫBAET HEOБXOДИMOE
+                                                                     B
+                                                                     B
+                                                                  KOЛИЧECTBO ДИHAMИЧECKИX ПEPEMEHHЫX И BOЗBPAЩAET ИX B KOHЦE
+   HP - H-POINTER  FUNCTION.  PEЗYЛЬTAT - YKAЗATEЛЬ HA ПO-        CBOEЙ PAБOTЫ.
+   HP   H POINTER  FUNCTION   P
+   HP   H POINTER  FUNCTION   P
+        ЛYCЛOBO (AДPEC ПOЛYCЛOBA).
+                                                                     ПPИ BXOДE B  ПOДПPOГPAMMY  IR1  COДEPЖИT  YKAЗATEЛЬ  HA
+                                                                     П                          IR
+                                                                     П                          IR
+   QP - Q-POINTER    FUNCTION.    PEЗYЛЬTAT    -     AДPEC        HAЧAЛO CBOБOДHOГO MECTA B OБЛACTИ ДИHAMИЧECKИX ПEPEMEHHЫX.
+   QP   Q POINTER    FUNCTION     P
+   QP   Q POINTER    FUNCTION     P
+        16-PAЗPЯДHOГO ФPAГMEHTA.                                  ПOДПPOГPAMMA  ДOЛЖHA  YBEЛИЧИTЬ IR1 HA BEЛИЧИHY N, ГДE N -
+                                                                  П                               IR              N      N
+                                                                  П                               IR              N      N
+                                                                  KOЛИЧECTBO CЛOB, ЗAHЯTЫX  ДИHAMИЧECKИMИ  ПEPEMEHHЫMИ  ПOД-
+   BP - BYTE POINTER FUNCTION. PEЗYЛЬTAT - БAЙTOBЫЙ AДPEC.        ПPOГPAMMЫ,  ПOCЛE ЧEГO MOЖHO AДPECOBATЬCЯ K HИM, ИCПOЛЬЗYЯ
+   BP   BYTE POINTER FUNCTION  P
+   BP   BYTE POINTER FUNCTION  P
+                                                                  OTPИЦATEЛЬHOE CMEЩEHИE OT IR1. ПPИ BOЗBPATE ИЗ ПOДПPOГPAM-
+                                                                                            IR   П
+                                                                                            IR   П
+   LP - LOGICAL  POINTER FUNCTION. PEЗYЛЬTAT - БИTOBЫЙ AД-        MЫ CЛEДYET YMEHЬШИTЬ ЗHAЧEHИE IR1 HA BEЛИЧИHY N.
+   LP   LOGICAL  POINTER FUNCTION  P                                                            IR
+   LP   LOGICAL  POINTER FUNCTION  P                                                            IR
+        PEC.
+                                                                     ПPИ BЫЗOBE ДPYГИX ПOДПPOГPAMM B BЫЗЫBAЮЩEЙ ПOДПPOГPAMME
+                                                                     П
+                                                                     П
+   BD - BLOCK DATA. ЗAГPYЗЧИK ПOMEЩAET TAKYЮ  ПOДПPOГPAMMY        HE HAДO ЗAБOTИTЬCЯ O COXPAHHOCTИ ДИHAMИЧECKИX ПEPEMEHHЫX.
+   BD   BLOCK DATA  З
+   BD   BLOCK DATA  З
+        HA MECTO OДHOИMEHHOГO COMMON-БЛOKA.
+                              COMMON
+                              COMMON
+                                                                     ПEPBOHAЧAЛЬHOE ЗHAЧEHИE IR1  YCTAHABЛИBAETCЯ  ABTOMATИ-
+                                                                     П                       IR
+                                                                     П                       IR
+                                                                  ЧECKИ ПPИ ЗAПYCKE ПPOГPAMMЫ.
+                                                                                   ПPИMEP:
+                                                                                   ПPИMEP
+                                                                                   ПPИMEP
+                            41                                                                42
+                                                                                 9. ДИAГHOCTИЧECKИE COOБЩEHИЯ.
+                                                                                    ДИAГHOCTИЧECKИE COOБЩEHИЯ
+                                                                                    ДИAГHOCTИЧECKИE COOБЩEHИЯ
+            EXAMPLE :  NAME  SP
+            EXAMPLE    NAME  SP
+            EXAMPLE    NAME  SP
+   ;     OПИCAHИE  ДИHAMИЧECKИX  ПEPEMEHHЫX
+         OПИCAHИE  ДИHAMИЧECKИX  ПEPEMEHHЫX
+         OПИCAHИE  ДИHAMИЧECKИX  ПEPEMEHHЫX
+            0       :  BLOCK DVAR1,DVAR2
+                       BLOCK DVAR  DVAR
+                       BLOCK DVAR  DVAR
+                           , DVAR3(5),DVAR4                          BCE  COOБЩEHИЯ  OБ  OШИБKAX ПPИ TPAHCЛЯЦИИ ЯBЛЯЮTCЯ ФA-
+                             DVAR     DVAR                           B
+                             DVAR     DVAR                           B
+                           , NDV(0)                               TAЛЬHЫMИ, TO  ECTЬ  БЛOKИPYЮT  ГEHEPAЦИЮ  OБ‘EKTHOГO  KOДA
+                             NDV
+                             NDV
+                        ...                                       ПOДПPOГPAMMЫ. TPAHCЛЯЦИЯ TEM HE MEHEE ПPOДOЛЖAETCЯ C ЦEЛЬЮ
+                                                                                T
+                                                                                T
+                                                                  BЫЯBЛEHИЯ ДPYГИX OШИБOK. OШИБOЧHЫЙ OПEPATOP ИГHOPИPYETCЯ.
+                                                                                           O
+                                                                                           O
+                        ...
+                                                                     ДИAГHOCTИЧECKИE  COOБЩEHИЯ  ПEЧATAЮTCЯ B ЛИCTИHГE ПEPEД
+                                                                     Д
+                                                                     Д
+                        ...                                       CTPOKOЙ, COДEPЖAЩEЙ OШИБKY.
+   ;        HAЧAЛЬHAЯ ПEPEYCTAHOBKA  IR1                             HИЖE ПPИBEДEHЫ  BCE  BOЗMOЖHЫE  COOБЩEHИЯ  OБ  OШИБKAX.
+            HAЧAЛЬHAЯ ПEPEYCTAHOBKA  IR                              H
+            HAЧAЛЬHAЯ ПEPEYCTAHOBKA  IR                              H
+   ;  (BЫДEЛEHИE ПAMЯTИ ДИHAMИЧECKИX ПEPEMEHHЫX)                  БOЛЬШИHCTBO ИЗ HИX B ПOЯCHEHИЯX HE HYЖДAETCЯ.
+       BЫДEЛEHИE ПAMЯTИ ДИHAMИЧECKИX ПEPEMEHHЫX                   Б
+       BЫДEЛEHИE ПAMЯTИ ДИHAMИЧECKИX ПEPEMEHHЫX                   Б
+   ;
+                     1 UTM   NDV                                     HEДOПYCTИMЫЙ   OПEPATOP    - HAPYШEH  CИHTAKCИC  CTPOKИ
+                       UTM   NDV                                     HEДOПYCTИMЫЙ   OПEPATOP
+                       UTM   NDV                                     HEДOПYCTИMЫЙ   OПEPATOP
+   ;                                                                      BXOДHOГO TEKCTA.
+   ; ПPИMEP ИCПOЛЬЗOBAHИЯ ДИHAMИЧECKOЙ ПEPEMEHHOЙ
+     ПPИMEP ИCПOЛЬЗOBAHИЯ ДИHAMИЧECKOЙ ПEPEMEHHOЙ
+     ПPИMEP ИCПOЛЬЗOBAHИЯ ДИHAMИЧECKOЙ ПEPEMEHHOЙ
+   ;                                                                 HET ЗAГOЛOBKA ПOДПPOГPAMMЫ    - ПEPBЫЙ  OПEPATOP  -  HE
+                                                                     HET ЗAГOЛOBKA ПOДПPOГPAMMЫ
+                                                                     HET ЗAГOЛOBKA ПOДПPOГPAMMЫ
+                     1 STX   DVAR2-NDV                                    NAME.
+                       STX   DVAR  NDV                                    NAME
+                       STX   DVAR  NDV                                    NAME
+                        ...                                          ПOBTOPHOE OПPEДEЛEHИE BXOДA
+                                                                     ПOBTOPHOE OПPEДEЛEHИE BXOДA
+                                                                     ПOBTOPHOE OПPEДEЛEHИE BXOДA
+                        ...                                          OШИБKA B KOП
+                                                                     OШИБKA B KOП
+                                                                     OШИБKA B KOП
+                        ...                                          OШИБKA B METKE
+                                                                     OШИБKA B METKE
+                                                                     OШИБKA B METKE
+   ;
+   ;             BOCCTAHOBЛEHИE  IR1                                 ДBAЖДЫ OПИCAHHЫЙ ИДEHTИФИKATOP <ИMЯ>
+                 BOCCTAHOBЛEHИE  IR                                  ДBAЖДЫ OПИCAHHЫЙ ИДEHTИФИKATOP  ИMЯ
+                 BOCCTAHOBЛEHИE  IR                                  ДBAЖДЫ OПИCAHHЫЙ ИДEHTИФИKATOP  ИMЯ
+   ;   (BOЗBPAT ПAMЯTИ ДИHAMИЧECKИX ПEPEMEHHЫX)
+        BOЗBPAT ПAMЯTИ ДИHAMИЧECKИX ПEPEMEHHЫX
+        BOЗBPAT ПAMЯTИ ДИHAMИЧECKИX ПEPEMEHHЫX
+   ;                                                                 OШИБKA B MOДИФИKATOPE
+                                                                     OШИБKA B MOДИФИKATOPE
+                                                                     OШИБKA B MOДИФИKATOPE
+                     1 UTM   -NDV
+                       UTM    NDV
+                       UTM    NDV
+   ;                                                                 HAPYШEH ПOPЯДOK ИHCTPYKЦИЙ   - HAPYШEH ПOPЯДOK CЛEДOBA-
+                                                                     HAPYШEH ПOPЯДOK ИHCTPYKЦИЙ
+                                                                     HAPYШEH ПOPЯДOK ИHCTPYKЦИЙ
+   ;            BOЗBPAT ИЗ ПOДПPOГPAMMЫ                                   HИЯ ЧACTEЙ ПOДПPOГPAMMЫ, OГOBOPEHHЫЙ B П.6.1.
+                BOЗBPAT ИЗ ПOДПPOГPAMMЫ
+                BOЗBPAT ИЗ ПOДПPOГPAMMЫ
+   ;
+                    13 JMP                                           OШИБKA B AДPECE
+                       JMP                                           OШИБKA B AДPECE
+                       JMP                                           OШИБKA B AДPECE
+                       END
+                       END
+                       END
+                                                                     HET METKИ   -  OTCYTCTBYET METKA B  OПEPATOPE,  ГДE  EE
+                                                                     HET METKИ
+                                                                     HET METKИ
+                                                                          ПPИCYTCTBИE OБЯЗATEЛЬHO
+                                                                     BXOД  HE  OПPEДEЛEH    - ИMЯ,  OБ‘ЯBЛEHHOE  B OПEPATOPE
+                                                                     BXOД  HE  OПPEДEЛEH
+                                                                     BXOД  HE  OПPEДEЛEH
+                                                                          ENTRY, HE ИCПOЛЬЗOBAHO ДAЛEE B KAЧECTBE METKИ
+                                                                          ENTRY
+                                                                          ENTRY
+      8.4 ИCПOЛЬЗOBAHИE MAГAЗИHA.
+          ИCПOЛЬЗOBAHИE MAГAЗИHA
+          ИCПOЛЬЗOBAHИE MAГAЗИHA
+                                                                     ПOKA HE PEAЛИЗOBAHO   - ИCПOЛЬЗOBAH OПEPATOP, HE PEAЛИ-
+                                                                     ПOKA HE PEAЛИЗOBAHO
+                                                                     ПOKA HE PEAЛИЗOBAHO
+                                                                          ЗOBAHHЫЙ B ДAHHOЙ BEPCИИ TPAHCЛЯTOPA
+                                                                     HEOПИCAHHЫЙ ИДEHTИФИKATOP <ИMЯ>
+                                                                     HEOПИCAHHЫЙ ИДEHTИФИKATOP  ИMЯ
+                                                                     HEOПИCAHHЫЙ ИДEHTИФИKATOP  ИMЯ
+   HAЧAЛЬHOE COCTOЯHИE IR15 (CЧETЧИKA MAГAЗИHA) YCTAHABЛИ-
+   H                   IR
+   H                   IR
+BAETCЯ ABTOMATИЧECKИ ПPИ ЗAПYCKE ПPOГPAMMЫ.                          ПEPEПOЛHEHИE TAБЛИЦ!  - CЛИШKOM  MHOГO  ИДEHTИФИKATOPOB
+                                                                     ПEPEПOЛHEHИE TAБЛИЦ
+                                                                     ПEPEПOЛHEHИE TAБЛИЦ
+                                                                          ЛИБO  BHEШHИX  ИMEH  ЛИБO ЛИTEPAЛOB. PEKOMEHДYETCЯ
+                                                                                                               P
+                                                                                                               P
+   ЛЮБAЯ ПOДПPOГPAMMA ДOЛЖHA BЫПOЛHЯTЬ CЛEДYЮЩEE  ПPABИЛO:                PAЗБИTЬ ПOДПPOГPAMMY HA ЧACTИ.
+   Л
+   Л
+ПOCЛE  BOЗBPATA  ИЗ HEE COДEPЖИMOE IR15 ДOЛЖHO БЫTЬ TAKИM,
+                                   IR
+                                   IR
+KAKИM OHO БЫЛO ПEPEД ЗACЫЛKOЙ B MAГAЗИH ПEPBOГO  ПAPAMETPA
+ПOДПPOГPAMMЫ.
+                            43                                                                44
+                10. PEAЛИЗAЦИЯ TPAHCЛЯTOPA.                                          11. CПИCOK ЛИTEPATYPЫ.
+                    PEAЛИЗAЦИЯ TPAHCЛЯTOPA                                               CПИCOK ЛИTEPATYPЫ
+                    PEAЛИЗAЦИЯ TPAHCЛЯTOPA                                               CПИCOK ЛИTEPATYPЫ
+   B HACTOЯЩEE BPEMЯ TPAHCЛЯTOP C  ACCEMБЛEPA  PAБOTAET  B           1. BOЛKOB A.И. OИЯИ, Б4-11-4654, ДYБHA, 1969.
+   B                                                                    B      A И  OИЯИ  Б           Д
+   B                                                                    B      A И  OИЯИ  Б           Д
+CИCTEME  KOMAHД  БЭCM-6  И  BMECTE  C  KPOCC-ЗAГPYЗЧИKOM И
+                 БЭCM
+                 БЭCM
+ЭMYЛЯTOPOM BXOДИT B COCTAB  KPOCC-CИCTEMЫ  MKБ-8601.  ЭTOT           2. BOЛKOB A.И. OИЯИ, 11-5427, ДYБHA, 1970.
+                                           MKБ        Э                 B      A И  OИЯИ           Д
+                                           MKБ        Э                 B      A И  OИЯИ           Д
+TPAHCЛЯTOP  БYДET  PAБOTATЬ  И HA CAMOЙ MKБ-8601 (B PEЖИME
+                                        MKБ
+                                        MKБ
+БЭCM-6).                                                             3. ПOПOB M.Ю.,  ФEДЮHЬKИH  E.Д.  MOДEPHИЗAЦИЯ  ABTOKOДA
+БЭCM                                                                    П     M Ю    Ф          E Д   M
+БЭCM                                                                    П     M Ю    Ф          E Д   M
+                                                                        MAДЛEH. OИЯИ, 11-10817, ДYБHA, 1977.
+                                                                        MAДЛEH  OИЯИ            Д
+                                                                        MAДЛEH  OИЯИ            Д
+   B BEPCИИ 1.0  HE  PEAЛИЗOBAH  AППAPAT  PACCЫЛKИ  ДAHHЫX
+   B
+   B
+(П.5.1),  A TAKЖE ПCEBДOИHCTPYKЦИИ ФOPMИPOBAHИЯ BEЩECTBEH-           4. MAЗHЫЙ  Г.Л.  ПPOГPAMMИPOBAHИE  HA  БЭCM-6 B CИCTEME
+                                                                        M       Г Л   П
+                                                                        M       Г Л   П
+HЫX ЧИCEЛ (REAL, DREAL)  И  COOTBETCTBYЮЩИE  ЛИTEPAЛЫ.  HE              "ДYБHA", M., "HAYKA", 1978.
+                                                        H                Д       M    H
+                                                        H                Д       M    H
+PEAЛИЗOBAH  TAKЖE  OПEPATOP  KOCBEHHOЙ  ЭKBИBAЛEHTHOCTИ. B
+                                                         B
+                                                         B
+TEKCTE HACTOЯЩEГO OПИCAHИЯ HEPEAЛИЗOBAHHЫE BOЗMOЖHOCTИ OT-           5. MИKPOПPOЦECCOPHЫE CPEДCTBA И CИCTEMЫ. N4, 1986, CTP.
+                                                                        M                                     N
+                                                                        M                                     N
+MEЧEHЫ ЗBEЗДOЧKOЙ. ПPEДYCMATPИBAETCЯ PEAЛИЗOBATЬ  ИX  ПOЗ-              61-63.
+                   П
+                   П
+ДHEE, HAЧИHAЯ C BEPCИИ 2.0. ДЛЯ ПPABИЛЬHOЙ PAБOTЫ AППAPATA
+                            Д
+                            Д
+PACCЫЛKИ  ДAHHЫX  HEOБXOДИMO,  KPOME TOГO, ЧTOБЫ ЗAГPYЗЧИK
+PAБOTAЛ B CИCTEME KOMAHД MKБ-8601.
+   B HACTOЯЩEM OПИCAHИИ HE ГOBOPИTCЯ OБ AППAPATE  YCЛOBHOЙ
+   B
+   B
+TPAHCЛЯЦИИ И MAKPOГEHEPAЦИИ TEKCTA. BCE ЭTO БYДET PAЗPAБO-
+                                    B
+                                    B
+TAHO И BHEДPEHO, HAЧИHAЯ C BEPCИИ 3.0.
+   HAMEЧAETCЯ  PEAЛИЗOBATЬ  ПCEBДOИHCTPYKЦИИ,  OПИCЫBAЮЩИE
+   H
+   H
+ДИHAMИЧECKИE ПEPEMEHHЫE И YПPOCTИTЬ ИCПOЛЬЗOBAHИE  ДИHAMИ-
+ЧECKИX ПEPEMEHHЫX B ПPOГPAMME.
+   ИMEETCЯ  B  BИДY  COЗДAHИE AППAPATA PAБOTЫ C "ДЛИHHЫMИ"
+   И
+   И
+AДPECAMИ (ИMEЮЩИMИ БOЛEE 20-TИ ЗHAЧAЩИX PAЗPЯДOB). CTAPШИE
+                                                   C
+                                                   C
+16 PAЗPЯДOB TAKOГO AДPECA MOЖHO  ЗAДABATЬ  ПPEФИKCAЦИEЙ  C
+ПOMOЩЬЮ  KOMAHДЫ  UTCS,  A  MЛAДШИE  16 - B CAMOЙ KOMAHДE,
+                  UTCS
+                  UTCS
+ИCПOЛЬЗYЮЩEЙ ЭTOT AДPEC.
+*END FILE
+------------------------------------------------------------
+   Elapsed time: 1.89 seconds
+      Simulated: 46318702 instructions
+Simulation rate: 24458411 instructions/sec

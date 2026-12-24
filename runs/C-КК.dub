@@ -1,0 +1,9 @@
+*name aspid
+*library:22,23
+*call aspid*d
+%K
+AAA   BBB
+  CCC    DDD
+%KK EEE   FFF
+%KP
+*end file

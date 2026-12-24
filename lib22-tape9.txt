@@ -1,0 +1,184 @@
+word 0 0000175002213200, 183 modules
+PRINT8** zone 0237 rec 13 len 00354  cmd=340 const=14 head=1 desig=36 long=2  
+FOMA***  zone 0235 rec 37 len 02242  cmd=2176 const=44 scat=1 head=1 desig=263 long=10  
+MDL*REF  zone 0235 rec 15 len 00737  cmd=651 const=45 head=1 desig=121 long=6  MDL*6T8W:353 MDL*6T8S:377
+MADLEN*3 zone 0227 rec 15 len 12606  cmd=12606 scat=1 head=1 desig=1110 long=26  
+MADLENI* zone 0223 rec 24 len 06704  cmd=6704 scat=1 head=1 desig=474 long=32  DISCRIPT:0 BUFPER:1000 *PUNCHER:1000 INITLIB:6207 WTOLIB:6214 STOLIB:6234 /MACPAR/:6405 QRESET:6511 GSTEXT*:6525
+MDLCARD* zone 0223 rec 00 len 00743  cmd=674 const=23 scat=1 head=1 desig=212 long=15  
+PASOUT   zone 0222 rec 35 len 00104  cmd=104 head=1 desig=15 long=6  P/PRINT:1 PASTN:37 PASWHT:53
+PRETTYPR zone 0220 rec 27 len 04143  cmd=3614 const=327 head=1 desig=115 long=5  
+FMISGO   zone 0220 rec 26 len 00013  cmd=12 const=1 head=1 desig=10 long=3  
+TOPULT   zone 0220 rec 21 len 00142  cmd=114 const=26 head=1 desig=35 long=6  
+LIBSUB   zone 0220 rec 17 len 00054  cmd=45 const=5 head=1 desig=13 long=3  PAIB:67
+OBPROG   zone 0220 rec 16 len 00014  cmd=13 const=1 head=1 desig=1  
+PULT     zone 0220 rec 15 len 00006  cmd=4 const=2 head=1 desig=2  
+P/RE     zone 0220 rec 14 len 00026  cmd=24 const=2 head=1 desig=3 long=2  
+P/DD     zone 0220 rec 13 len 00017  cmd=17 data=1 scat=1 head=1 desig=7 long=2  
+P/NN     zone 0220 rec 11 len 00046  cmd=36 const=10 head=1 desig=4 long=1  
+P/SYS    zone 0217 rec 27 len 00761  cmd=751 const=10 head=1 desig=42 long=16  P/MOD:14 P/DIV:20 P/IT:32 P/CO:34 P/RE1:42 P/RE2:204 PASCTRP:237 P/GF:312 P/RACPAK:351 PASINBUF:421 PASGIVEP:456 P/PF:537 P/WOLN:570 P/WL:571 P/RF:643 P/TF:726
+P/HT     zone 0217 rec 26 len 00012  cmd=11 const=1 head=1 desig=6 long=2  
+P/CA     zone 0217 rec 25 len 00013  cmd=7 const=4 head=1 desig=2  
+P/RDR    zone 0217 rec 23 len 00041  cmd=41 head=1 desig=12 long=3  
+P/ER     zone 0217 rec 22 len 00007  cmd=6 const=1 head=1 desig=4 long=1  
+P/SC     zone 0217 rec 21 len 00010  cmd=4 const=4 data=1 scat=1 head=1 desig=3 long=1  
+P/PAGES  zone 0217 rec 20 len 00001  cmd=1 data=3 scat=3 head=1 desig=10 long=4  
+PASRED   zone 0217 rec 12 len 00246  cmd=205 const=41 head=1 desig=22 long=4  
+P/WR     zone 0217 rec 04 len 00212  cmd=143 const=47 data=2 scat=2 head=1 desig=24 long=5  PASTENS:166
+P/WX     zone 0217 rec 02 len 00025  cmd=23 const=2 head=1 desig=10 long=1  P/WXD:7
+P/RI     zone 0217 rec 01 len 00002  cmd=2 head=1 desig=1  
+PASSETAR zone 0217 rec 00 len 00006  cmd=6 head=1 desig=2 long=2  
+PASACD   zone 0216 rec 37 len 00016  cmd=14 const=2 head=1 desig=5 long=3  
+PASBDE   zone 0216 rec 36 len 00001  cmd=1 head=1  
+PASBDI   zone 0216 rec 31 len 00123  cmd=116 const=5 data=7 scat=1 head=1 desig=32 long=13  PASBD:62
+P/EQ     zone 0216 rec 30 len 00014  cmd=14 head=1  P/GE:5
+P/LV     zone 0216 rec 27 len 00003  cmd=3 head=1 desig=2  
+PASMON2  zone 0216 rec 26 len 00004  cmd=4 head=1 desig=4 long=3  
+P/MF     zone 0216 rec 25 len 00024  cmd=21 const=3 head=1 desig=1 long=1  P/FM:12
+P/BX     zone 0216 rec 23 len 00026  cmd=25 const=1 data=24 scat=3 head=1 desig=12 long=2  P/EN:12
+P/1      zone 0216 rec 22 len 00004  cmd=4 head=1 desig=3 long=1  
+P/NW     zone 0216 rec 17 len 00062  cmd=62 head=1 desig=12 long=1  P/GD:54
+PASGVNF  zone 0216 rec 13 len 00113  cmd=113 head=1 desig=32 long=7  
+PASISOXT zone 0216 rec 12 len 00032  cmd=10 const=22 head=1  
+PASEOF   zone 0216 rec 11 len 00017  cmd=10 const=7 head=1 desig=1 long=1  
+P/BEXF   zone 0216 rec 10 len 00005  cmd=5 data=13 scat=1 head=1 desig=2 long=1  
+PASHELP  zone 0215 rec 06 len 01463  cmd=1212 const=251 data=144 scat=30 head=1 desig=150 long=15  
+P/RA     zone 0215 rec 05 len 00011  cmd=11 head=1 desig=4 long=2  
+P/WA     zone 0215 rec 04 len 00010  cmd=10 head=1 desig=4 long=2  
+P/CI     zone 0215 rec 02 len 00040  cmd=32 const=6 head=1 desig=11 long=3  P/CE:25
+P/DS     zone 0214 rec 37 len 00071  cmd=65 const=4 head=1 desig=6  
+PASCONTR zone 0214 rec 36 len 00001  cmd=1 head=1  
+P/TR     zone 0214 rec 35 len 00003  cmd=3 head=1  
+PASISOCD zone 0214 rec 33 len 00001  cmd=1 data=44 scat=2 head=1 desig=6 long=4  
+PASENDED zone 0214 rec 32 len 00021  cmd=15 const=4 head=1 desig=7 long=2  
+P/RR     zone 0214 rec 31 len 00011  cmd=11 head=1 desig=1  
+PASPMD   zone 0214 rec 25 len 00141  cmd=112 const=27 head=1 desig=23 long=5  P/PMDSET:33
+P/EA     zone 0214 rec 24 len 00020  cmd=10 const=10 head=1 desig=4 long=1  
+P/PB     zone 0214 rec 21 len 00103  cmd=65 const=16 head=1 desig=12 long=3  P/B7:3 P/B6:7 P/BP:11
+P/RSR    zone 0214 rec 20 len 00016  cmd=16 head=1 desig=1  
+P/RA7    zone 0214 rec 16 len 00026  cmd=26 head=1 desig=10 long=3  
+P/EF     zone 0214 rec 14 len 00006  cmd=6 data=5 scat=6 head=1 desig=13 long=6  P/E:3
+PASDIV   zone 0214 rec 13 len 00014  cmd=13 const=1 head=1 desig=1  
+PASBIND  zone 0214 rec 11 len 00042  cmd=42 head=1 desig=16 long=4  PASADD:25 PASINP:31
+P/A6     zone 0214 rec 10 len 00007  cmd=7 head=1 desig=4  
+PASEVN   zone 0214 rec 07 len 00021  cmd=17 const=2 head=1 desig=3 long=2  
+PASHID   zone 0214 rec 06 len 00007  cmd=7 head=1 desig=1  PASDIH:3
+PASNB8   zone 0214 rec 05 len 00010  cmd=10 head=1  
+PASTPR   zone 0214 rec 04 len 00004  cmd=3 const=1 head=1 desig=1 long=1  
+P/WI     zone 0214 rec 01 len 00061  cmd=52 const=7 head=1 desig=13 long=2  
+PASTIME  zone 0213 rec 36 len 00063  cmd=52 const=11 data=1 scat=1 head=1 desig=21 long=3  TIME:6
+PASCODAD zone 0213 rec 35 len 00005  cmd=5 head=1 desig=1  
+P/D1     zone 0213 rec 34 len 00007  cmd=6 const=1 head=1 desig=5 long=2  
+P/RILN   zone 0213 rec 33 len 00007  cmd=7 head=1 desig=3 long=1  P/RL:1
+P/RDI    zone 0213 rec 31 len 00043  cmd=41 const=2 data=1 scat=1 head=1 desig=13 long=4  
+P/CP     zone 0213 rec 30 len 00020  cmd=20 head=1 desig=4  P/AB:13
+P/EL     zone 0213 rec 27 len 00005  cmd=5 data=1 scat=1 head=1 desig=2 long=1  
+P/PAMPAM zone 0213 rec 26 len 00003  cmd=3 head=1  
+PASLIST  zone 0213 rec 25 len 00011  cmd=6 const=3 head=1 desig=2 long=2  
+P/SETEXF zone 0213 rec 24 len 00011  cmd=11 head=1 desig=2 long=1  
+P/SP     zone 0213 rec 23 len 00006  cmd=6 head=1 desig=2 long=1  
+PASGOST7 zone 0213 rec 11 len 00425  cmd=251 const=154 head=1 desig=26 long=4  
+PASGOST  zone 0213 rec 10 len 00015  cmd=11 const=4 head=1 desig=5 long=5  
+P/07     zone 0213 rec 07 len 00013  cmd=5 const=6 head=1 desig=5  
+P/00     zone 0213 rec 06 len 00016  cmd=5 const=11 head=1 desig=5  
+P/0П     zone 0213 rec 05 len 00021  cmd=5 const=14 head=1 desig=5  
+P/08     zone 0213 rec 04 len 00027  cmd=5 const=22 head=1 desig=5  
+P/06     zone 0213 rec 02 len 00035  cmd=5 const=30 head=1 desig=4  
+P/04     zone 0213 rec 00 len 00051  cmd=5 const=44 head=1 desig=4  
+P/03     zone 0212 rec 36 len 00065  cmd=5 const=60 head=1 desig=4  
+P/02     zone 0212 rec 33 len 00115  cmd=5 const=110 head=1 desig=5  
+P/01     zone 0212 rec 26 len 00225  cmd=5 const=220 head=1 desig=4  
+P/WO     zone 0212 rec 24 len 00031  cmd=30 const=1 head=1 desig=13 long=3  
+P/STAR   zone 0212 rec 23 len 00012  cmd=12 head=1 desig=1  
+P/KC     zone 0212 rec 22 len 00013  cmd=13 head=1 desig=1  
+P/CK     zone 0212 rec 20 len 00044  cmd=43 const=1 head=1 desig=2  
+P/LDARIN zone 0212 rec 17 len 00010  cmd=10 head=1  
+P/LDAR   zone 0212 rec 16 len 00010  cmd=10 head=1  
+P/DA     zone 0212 rec 15 len 00013  cmd=10 const=3 head=1 desig=5 long=1  
+P/LNGPAR zone 0212 rec 14 len 00006  cmd=6 head=1 desig=1  
+P/7A     zone 0212 rec 13 len 00015  cmd=15 head=1 desig=5 long=2  P/7AD:2
+P/TXGOST zone 0212 rec 12 len 00032  cmd=10 const=22 head=1  
+P/A7     zone 0212 rec 11 len 00006  cmd=6 head=1 desig=3 long=2  
+P/SS     zone 0212 rec 10 len 00002  cmd=2 head=1  
+P/MI     zone 0212 rec 07 len 00003  cmd=3 head=1  
+P/MD     zone 0212 rec 06 len 00007  cmd=7 head=1  
+P/TRPAGE zone 0212 rec 04 len 00032  cmd=30 const=2 head=1 desig=5 long=4  
+P/EO     zone 0212 rec 03 len 00001  cmd=1 head=1  
+P/RC     zone 0212 rec 02 len 00024  cmd=21 const=3 head=1  
+P/IN     zone 0212 rec 01 len 00010  cmd=10 head=1 desig=1  
+P/PI     zone 0212 rec 00 len 00007  cmd=7 head=1 desig=1  
+P/DI     zone 0211 rec 37 len 00004  cmd=4 head=1  
+P/IS     zone 0211 rec 36 len 00003  cmd=3 head=1  
+P/UN     zone 0211 rec 35 len 00005  cmd=5 head=1 desig=1  
+P/PA     zone 0211 rec 34 len 00007  cmd=7 head=1 desig=1  
+P/WC     zone 0211 rec 33 len 00005  cmd=5 head=1 desig=4  
+P/6A     zone 0211 rec 32 len 00002  cmd=2 head=1 desig=1  
+P/HIDE   zone 0211 rec 31 len 00006  cmd=6 head=1  P/EDIH:3
+P/CW     zone 0211 rec 30 len 00002  cmd=2 head=1 desig=1  
+P/6      zone 0211 rec 27 len 00004  cmd=4 head=1  
+P/5      zone 0211 rec 26 len 00004  cmd=4 head=1  
+P/4      zone 0211 rec 25 len 00004  cmd=4 head=1  
+P/3      zone 0211 rec 24 len 00004  cmd=4 head=1  
+P/2      zone 0211 rec 23 len 00004  cmd=4 head=1  
+P/64     zone 0211 rec 22 len 00002  cmd=2 head=1  
+P/63     zone 0211 rec 21 len 00003  cmd=3 head=1  
+P/62     zone 0211 rec 20 len 00004  cmd=4 head=1  
+P/61     zone 0211 rec 17 len 00005  cmd=5 head=1  
+P/53     zone 0211 rec 16 len 00002  cmd=2 head=1  
+P/52     zone 0211 rec 15 len 00003  cmd=3 head=1  
+P/51     zone 0211 rec 14 len 00004  cmd=4 head=1  
+P/42     zone 0211 rec 13 len 00002  cmd=2 head=1  
+P/41     zone 0211 rec 12 len 00003  cmd=3 head=1  
+P/31     zone 0211 rec 11 len 00002  cmd=2 head=1  
+FMOPEN   zone 0211 rec 07 len 00025  cmd=25 data=1 scat=1 head=1 desig=15 long=6  FMPUT:21 FMGET:22 FMDEL:23 FMMOD:24
+HIS      zone 0211 rec 06 len 00023  cmd=17 const=4 head=1 desig=3  
+ASPID*W  zone 0211 rec 01 len 00177  cmd=46 const=131 head=1 desig=16 long=6  ASPID*D:2 ASCARD:15
+GETCH    zone 0210 rec 36 len 00065  cmd=53 const=6 data=1 scat=1 head=1 desig=30 long=12  
+ASWRIT   zone 0210 rec 34 len 00042  cmd=31 const=6 head=1 desig=11 long=3  
+PRINT    zone 0210 rec 25 len 03141  cmd=222 const=27 data=1 scat=1 head=1 desig=42 long=12  
+BUFCH    zone 0210 rec 21 len 00130  cmd=122 const=3 head=1 desig=33 long=10  
+ENDPR    zone 0210 rec 05 len 00362  cmd=336 const=20 data=46 scat=1 head=1 desig=103 long=15  
+BEGPR    zone 0210 rec 01 len 00115  cmd=106 const=4 data=1 scat=1 head=1 desig=37 long=16  
+PRIM     zone 0207 rec 37 len 00035  cmd=26 const=3 head=1 desig=23 long=13  
+LSPACE   zone 0207 rec 35 len 00023  cmd=17 const=1 head=1 desig=17 long=12  
+ERROR    zone 0207 rec 31 len 00100  cmd=61 const=15 head=1 desig=50 long=10  
+WORD     zone 0207 rec 23 len 00163  cmd=155 const=4 head=1 desig=45 long=15  
+HYPHEN   zone 0207 rec 13 len 00325  cmd=303 const=12 head=1 desig=30 long=11  
+LINE     zone 0206 rec 36 len 00542  cmd=507 const=12 data=2 scat=2 head=1 desig=63 long=14  
+PAGE     zone 0206 rec 25 len 00322  cmd=300 const=13 head=1 desig=61 long=16  
+TAB      zone 0206 rec 21 len 00116  cmd=106 const=3 head=1 desig=32 long=14  
+MACRO    zone 0206 rec 12 len 00217  cmd=200 const=11 data=4 scat=4 head=1 desig=60 long=16  
+PRENT    zone 0206 rec 07 len 00050  cmd=36 const=5 data=1 scat=1 head=1 desig=32 long=11  
+INIT     zone 0206 rec 04 len 00053  cmd=47 const=2 head=1 desig=31 long=13  
+ASPID    zone 0205 rec 30 len 00100  cmd=64 const=4 data=101 scat=101 head=1 desig=230 long=17  
+SETCH    zone 0205 rec 26 len 00047  cmd=34 const=7 head=1 desig=12 long=5  PROOF:22 SLASH:23 REWCHR:24
+ITC      zone 0205 rec 15 len 00403  cmd=3 const=400 head=1  
+IWA      zone 0205 rec 13 len 00034  cmd=32 const=2 head=1 desig=3  IRA:16 LADR:31
+IDIC     zone 0205 rec 01 len 00441  cmd=25 const=414 head=1 desig=16 long=4  
+BCD      zone 0204 rec 34 len 00212  cmd=117 const=73 head=1  IBCD:1
+READ     zone 0204 rec 33 len 00005  cmd=4 head=1 desig=1 long=1  
+CHTYPE   zone 0204 rec 30 len 00064  cmd=34 const=27 head=1 desig=12 long=1  
+FORIN    zone 0204 rec 25 len 00071  cmd=45 const=24 head=1 desig=11 long=2  OCTDEC:33 FORBEG:26 FORNUM:15
+ASPID*   zone 0204 rec 24 len 00003  cmd=2 const=1 head=1 desig=2 long=1  *ASPID:0
+OUTBEG   zone 0204 rec 14 len 00246  cmd=106 const=5 data=131 scat=26 head=1 desig=74 long=2  OUTPAG:1 OUTEND:2
+POINT    zone 0204 rec 13 len 00031  cmd=24 const=3 head=1 desig=2  
+SERVCM   zone 0204 rec 12 len 00025  cmd=22 const=1 head=1 desig=4 long=4  
+PACK     zone 0204 rec 11 len 00016  cmd=15 const=1 head=1 desig=2  
+UNPACK   zone 0204 rec 10 len 00015  cmd=14 const=1 head=1 desig=2  
+INTSYM   zone 0204 rec 07 len 00005  cmd=4 const=1 head=1  
+SYMINT   zone 0204 rec 06 len 00005  cmd=4 const=1 head=1  
+SKIP     zone 0204 rec 03 len 00065  cmd=56 const=2 head=1 desig=22 long=2  
+COPAGE   zone 0204 rec 01 len 00051  cmd=45 const=1 head=1 desig=23 long=2  
+CENTER   zone 0203 rec 37 len 00074  cmd=60 const=4 head=1 desig=2 long=1  
+CNVRTN   zone 0203 rec 35 len 00050  cmd=42 const=2 head=1 desig=23 long=2  
+GETINT   zone 0203 rec 33 len 00070  cmd=53 const=4 head=1 desig=4 long=2  
+OUTPUT   zone 0203 rec 21 len 01066  cmd=405 const=7 data=1 scat=1 head=1 desig=33 long=6  
+CONSUM   zone 0202 rec 22 len 02263  cmd=1503 const=32 data=53 scat=16 head=1 desig=66 long=13  
+RRR      zone 0202 rec 21 len 00003  cmd=2 const=1 head=1 desig=2 long=1  
+REDTXT   zone 0201 rec 04 len 02403  cmd=2141 const=242 head=1 desig=134 long=67  EXECINST:2005 IDENTIFY:1461 GETSTRIN:161
+FINSIGN  zone 0200 rec 13 len 01233  cmd=1166 const=45 head=1 desig=73 long=51  FINDINST:1021 WORDTOST:537
+PENKTA   zone 0177 rec 12 len 01625  cmd=1555 const=50 head=1 desig=110 long=56  EXTITC:1470 WRICON:1100 MIDDLE:232 TOSTRHEL:210 FRSTRHEL:160 FRINP:136
+KETVIRTA zone 0176 rec 01 len 02215  cmd=2134 const=61 head=1 desig=110 long=61  EXMASE:2000 QUESTION:362
+TRECIA   zone 0175 rec 13 len 01070  cmd=1017 const=51 head=1 desig=77 long=54  EXFILTOM:725 DOUBLE:352 EXNEWTOL:135 NEWSTRIN:17
+ANTRA    zone 0174 rec 13 len 01566  cmd=1502 const=64 head=1 desig=104 long=54  ENDSTRIN:1417 ENDPAGE:1315 BEGPAGE:1154 BEGSTRIN:675 INTTOCHA:261 CLEARSTR:230 PAGECHAN:156 PAGESTAN:51 STRINGTO:17
+PIRMA    zone 0173 rec 02 len 02140  cmd=1564 const=354 head=1 desig=202 long=54  EXVERTOS:1450 WRDOWREC:1314 WRTOPREC:1264 NEWPAGE:1106 CHARTOIN:533 DEBUGING:140 WRISTRPA:70 KLAIDA:17
+IWB      zone 0173 rec 00 len 00034  cmd=32 const=2 head=1 desig=3  IRB:16

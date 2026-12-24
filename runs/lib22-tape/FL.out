@@ -1,0 +1,47 @@
+                                             24 ДEK 26 08.31
+ ЙOKCEЛ      БЭCM-6/5     ШИФP-12
+ MOHИTOPHAЯ CИCTEMA  ′Д Y Б H A′  -  20/10/88
+
+
+
+
+
+
+
+             ЖЖЖ   ЖЖЖ  ЖЖЖЖ   ЖЖЖ  ЖЖЖ
+            Ж   Ж Ж     Ж   Ж   Ж   Ж  Ж
+            Ж   Ж  ЖЖЖ  Ж   Ж   Ж   Ж   Ж
+            Ж   Ж     Ж Ж   Ж   Ж   Ж   Ж
+            Ж   Ж     Ж ЖЖЖЖ    Ж   Ж   Ж
+            ЖЖЖЖЖ Ж   Ж Ж       Ж   Ж   Ж
+            Ж   Ж  ЖЖЖ  Ж      ЖЖЖ  ЖЖЖЖ
+
+
+
+
+
+
+
+
+*NAME ASPID
+*DISC:1/*****
+*FILE:LENTA,53,W
+*NO LIST
+*FTN
+*MADLEN
+      PTE70(IW) - EXTRACODE 70 WITH THE CONTROL WORD IW
+ PTE70         CP 0.0,      ST 0.0,      RT     1.0*
+*LIBRARY:22,23
+*CALL ASPID*D                                                                                     1
+
+       OДHAЖДЫ, B CTYДEHYЮ ЗИMHЮЮ ПOPY. ABC XYZ 1.5 Я  ИЗ  ЛECY\
+                                          _           _  __  ____
+  BЫШEЛ. БЫЛ CИЛЬHЫЙ MOPOЗ\
+    _____  ___ _______ _____
+                                                                                KOHEЦ
+                                                                                     2
+*END FILE
+------------------------------------------------------------
+   Elapsed time: 0.141 seconds
+      Simulated: 9842113 instructions
+Simulation rate: 69847299 instructions/sec

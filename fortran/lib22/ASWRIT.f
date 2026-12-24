@@ -1,0 +1,12 @@
+C     WRITE A PAGE TO MAGNETIC TAPE
+      SUBROUTINE ASWRIT(IA,KB)
+      DIMENSION KB(1452)
+      COMMON /REGIM/ K1(2),NWR
+      IF(NWR.EQ.0) I=MT9(IA,7)
+      NWR=NWR+1
+      I=MT9A(IA,12,KB)
+      I=MT9A(IA,12,KB(1025))
+      I=MT9(IA,9)
+      I=MT9(IA,4)
+      RETURN
+      END

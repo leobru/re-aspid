@@ -1,0 +1,16 @@
+C=======================================================================
+C     READ - read a card through READ* of the monitor. Called with the address
+C     of the buffer in M8, unlike READ*, which wants it in the accumulator.
+C     Used only by the old GETCH (module IDIC).
+C=======================================================================
+ READ:,NAME,
+ READ*:,SUBP,
+ ,ITA,13                  . A = return address
+ 14,VTM,RET
+ 14,ATX,                  . keep it: READ* uses M13
+ ,ITS,8                   . A = M8 = buffer
+ 13,VJM,READ*
+ ,WTC,RET
+ ,UJ,
+ RET:,BSS,1
+ ,END,

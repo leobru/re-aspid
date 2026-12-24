@@ -1,0 +1,64 @@
+C=======================================================================
+C     Access to 8-bit characters, 6 in a word, through a descriptor of two words:
+C     D(1) = address of the word, D(2) = shift of the last character taken
+C     (48, 40, ... 0; -48, -40, ... 0 for writing). Both are kept as integers.
+C     IWA(CH,D)  - write CH at the next position.
+C     IRA(D)     - function: the next character.
+C     LADR(X)    - function: address of X as an integer, for D(1).
+C=======================================================================
+ IWA:,NAME,
+ A/I0:,LC,1             . exponent of an integer zero
+ B:10,BASE,B
+ ,STI,14                  . M14 = address of D
+ ,STI,12                  . M12 = address of CH
+ 12,XTA,
+ 14,XTS,                  . push CH; A = D(1)
+ ,ATI,12
+ 14,XTA,1                 . shift
+ ,ATI,11
+ 11,V1M,WR                . word is not full
+ 11,VTM,-48               . next word
+ 12,UTM,1
+ WR:11,UTM,10B            . next position
+ 15,XTA,
+ 11,ASN,64                . CH in its place
+ ,XTS,BYTE                . mask of the place
+ 11,ASN,64
+ ,AEX,ONES
+ 12,AAX,                  . the word without it
+ 15,AOX,
+ 12,ATX,
+ ,ITA,11                  . put D back as integers
+ ,AOX,A/I0
+ 14,ATX,1
+ ,ITA,12
+ ,AOX,A/I0
+ 14,ATX,
+ 13,UJ,
+ IRA:,ENTRY,
+ 10,BASE,B
+ ,ATI,14
+ 14,XTA,
+ ,ATI,12                  . M12 = address of the word
+ 14,XTA,1
+ ,ATI,11
+ 11,V1M,RD                . not all characters taken
+ 11,VTM,60B
+ 12,UTM,1
+ RD:11,UTM,-8             . next position
+ 12,XTA,
+ 11,ASN,64
+ ,AAX,BYTE
+ ,ITS,11                  . push the character
+ ,AOX,A/I0
+ 14,ATX,1
+ ,ITA,12
+ ,AOX,A/I0
+ 14,STX,                  . store and pop it
+ 13,UJ,
+ LADR:,ENTRY,
+ ,AOX,A/I0
+ 13,UJ,
+ BYTE:,LOG,377
+ ONES:,LOG,7777 7777 7777 7777
+ ,END,

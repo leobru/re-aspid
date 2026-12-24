@@ -1,0 +1,104 @@
+﻿                                                      24.12.26 M1
+
+  M O H И T O P-8 0  (3.7)   25.09.84*       (  MC " Д Y Б H A " ИAЭ  )             ШИФP    419999000000
+*NAME
+           *PERSO:671470
+ LIBRARY OT  10.02.84 M2 *ASPID*
+           *MAIN ASPID
+           *REFUSE:1
+           *DEFINE:53,41
+           *EXECUTE
+  LUN   WORK  MODE   DEVICE
+  50    CR     10      70
+  51    LP     62      71
+  54    TT     52      74
+  52    CP     62      72
+  2     FM     77      42    FIRST=0  LAST=7776
+  3     FM     77      43    FIRST=0  LAST=7776
+  4     FM     77      44    FIRST=0  LAST=7776
+  5     FM     77      45    FIRST=0  LAST=7776
+  6     FM     77      46    FIRST=0  LAST=7776
+  7     FM     77      47    FIRST=0  LAST=7776
+  8     FM     77      50    FIRST=0  LAST=7776
+  9     FM     77      51    FIRST=0  LAST=7776
+  10    FM     77      52    FIRST=0  LAST=7776
+  11    FM     77      53    FIRST=0  LAST=7776
+  12    FM     77      54    FIRST=0  LAST=7776
+  13    FM     77      55    FIRST=0  LAST=7776
+  14    FM     77      56    FIRST=0  LAST=7776
+  15    FM     77      57    FIRST=0  LAST=7776
+  16    FM     77      16    FIRST=0  LAST=37  DIR
+  53    FM     77      41    FIRST=0  LAST=7776
+
+        ASPID      01000        ERROR      30216        IOXXFMR*   34424
+        *ASP1*   C 01100        TAB        30316        IOXXFMW* E 34425
+        *ASP2*   C 01105        MACRO      30434        IOXXER/M   35022
+        *ASP3*   C 02024        MON*ITOR   30653        IOXXER/O E 35023
+        *ASP4*   C 02051        PLBEG    E 30662        IOXXPKRT   35044
+        *ASP5*   C 21631        PLCLO    E 30670        READ*    E 35046
+        *ASP6*   C 21642        ASAVE*   E 30676        IOXXTTRT   35100
+        *ASP7*   C 21664        SAVE*HID E 30703        TTREAD*  E 35104
+        *ASPPAG* C 23152        FOR*ALL  E 30720        TTREAD*D E 35104
+        F/START    23160        OH*      E 30722        ERRIOM     35163
+        F/FSTART E 23160        OH*1     E 30727        ERRLUN   E 35243
+        F/SNOSV  E 23162        ISO/GOST   30736        HID/*      35321
+        F/NOSVR  E 23164        WORD       31005        AHID/*   E 35324
+        F/FNOSV  E 23167        HYPHEN     31170        IOSKIP*  C 35331
+        F/SSTART E 23171        BCDWRIT*   31515        IOXGIVEM   35332
+        F/SAVER  E 23173        FT*621   E 31515        GIVEMASK E 35333
+        F/FRETNR E 23205        BCDENC*  E 31521        IOXXRPCK   35362
+        F/FRET   E 23206        FT*611   E 31521        IOXXUPCK E 35363
+        F/SRET   E 23207        FT*571   E 31523        TABWT/*    35434
+        F/SRETNR E 23213        FT*561   E 31526        IOXXTTWT   35441
+        INIT       23216        NEXTLET* E 31533        TTPRINTD E 35445
+        SETCH      23271        RK*      E 31550        TTPRINT  E 35445
+        PROOF    E 23313        WSY*     E 32020        TTPRIKS  E 35457
+        SLASH    E 23314        IOCONT*    32203        /IP*     E 35525
+        REWCHR   E 23315        IOAC*    E 32235        *ICHECK* C 35541
+        PAGE       23340        FT*002   E 32250        GIVELEXX   35547
+        F/LOOP     23662        FD*642   E 32251        SAVELEXX E 35651
+        PRINT      23663        FD*722   E 32251        RD/BT      35671
+        GETCH      24174        FC*722   E 32251        WR/BT    E 35672
+        PRIM       24272        FC*642   E 32251        MONREAD*   35711
+        ENDPR      24327        FC*002   E 32251        READ*ERR E 35766
+        IWA        24711        IOEND*   E 32256        GOST/ISO   36004
+        IRA      E 24727        FT*003   E 32256        TSTATE*  C 36044
+        LADR     E 24742        IOSVFR   E 32565        SDEC*      36045
+        PRINT8     24745        SUBPERR* E 32577        *IOXLSW* C 36105
+        PRINT80  E 24745        BCD        33201        IOXXPKWT   36106
+        LSPACE     25003        IBCD     E 33202        BCDPUN   E 36107
+        FORIN      25026        PRINTA     33413        COLPUNC* E 36110
+        OCTDEC   E 25061        TABRT/*    33415        COLPUNB* E 36145
+        FORBEG   E 25054        RWTB/*     33422        COLPUNE* E 36145
+        FORNUM   E 25043        BUFCH      33505        IBCDCTR* E 36152
+        R*TO*I     25117        CHTYPE     33635        IOXXLPWT   36252
+        R*TO*INT E 25126        BCDBEG*    33721        CLEARLEX   36255
+        LINE       25141        FT2*     E 34230        DRUMTAP*   36267
+        BILIST     25703        KONV1*   E 34243        COSYTISO   36315
+        NPAGE    E 25770        SWRITT     34337        COZYTISO E 36315
+        ITC        27423        LUNMUN   C 34342        CHKWORD* C 36371
+        PRENT      30026        STOP*      34343          CBOБOД   36372
+        SREADT     30076        LUN*MON    34364
+        BEGPR      30101        OCTTDEC    34372
+
+
+        PTCONS     36402        FT*641   E 37122        TABWB/*    37224
+        IRB1       37065        BINWRIT* E 37151          CBOБOД   37231
+        IRB      E 37066        FT*721   E 37151
+        IWB1     E 37101        SREADB     37211
+        IWB      E 37102        SWRITB     37214
+        BINREAD*   37122        TABRB/*    37217
+
+                                                                                    1
+
+  
+       OДHAЖДЫ, B CTYДEHYЮ ЗИMHЮЮ ПOPY. ABC XYZ 1.5 Я  ИЗ  ЛECY
+                                          _           _  __  ____
+  BЫШEЛ. БЫЛ CИЛЬHЫЙ MOPOЗ
+    _____  ___ _______ _____
+                                                                                KOHEЦ
+
+  
+                                                                                    2
+ КОНЕЦ ЗАДАЧИ
+ 00411: 00 074 0000	*74

@@ -1,0 +1,73 @@
+C=======================================================================
+C     SETCH - put the character SYM into the page buffer KPAGE (/ASP4/, 8000
+C     words, 6 characters each). Does nothing when printing is suppressed (NOPRT,
+C     page outside НСП..КСП). A full buffer stops the job with a message.
+C     REWCHR - start the buffer again and clear it.
+C     PROOF, SLASH - do nothing here (left from another version).
+C=======================================================================
+ SETCH:,NAME,
+ *ASP4*:,LC,8048        . LINE(48),KPAGE(8000)
+ *ASP2*:,LC,1           . SYM
+ *ASPPAG*:,LC,6         . word 5 = NOPRT
+ IWA:,SUBP,
+ PRINT8:,SUBP,
+ MONCARD*:,LC,0         . current card of the monitor
+ B:,UTC,*ASPPAG*+4
+ ,XTA,
+ 13,U1A,                  . NOPRT # 0: return
+ 8,BASE,B
+ ,XTA,IAD                 . address of the next character
+ 14,VTM,*ASP4*+8048
+ ,ITS,14
+ 15,AEX,                  . is it the end of KPAGE?
+ ,UZA,FULL
+ ,UTC,*ASP2*              . SYM
+ ,XTA,
+ ,AAX,BYTE                . low 8 bits
+ ,ATX,CH
+ 14,VTM,CH
+ ,ITS,14
+ 14,VTM,IAD
+ ,ITS,14
+ ,UJ,IWA                  . IWA(CH,IAD) returns to the caller
+ FULL:13,VTM,TFULL        . print the message
+ ,ITS,13
+ 13,VTM,
+ ,ITS,13
+ 13,VTM,1
+ ,ITS,13
+ 13,VJM,PRINT8
+ 13,VTM,MONCARD*          . and the current card
+ ,ITS,13
+ 13,VTM,
+ ,ITS,13
+ 13,VTM,1
+ ,ITS,13
+ 13,VJM,PRINT8
+ ,*74,                    . end of the job
+ PROOF:,ENTRY,
+ 13,UJ,
+ SLASH:,ENTRY,
+ 13,UJ,
+ REWCHR:,ENTRY,
+ 8,BASE,B
+ 14,VTM,*ASP4*+48
+ ,ITS,14
+ ,ATX,IAD
+ ,XTA,M48                 . before the first character of a word
+ ,ATX,IAD+1
+ 12,VTM,-7999
+ 11,VTM,*ASP4*+48
+ ,XTA,
+ CLR:11,ATX,              . clear 8000 words
+ 11,UTM,1
+ 12,VLM,CLR
+ ,STX,
+ 13,UJ,
+ M48:,INT,-48
+ TFULL:,ISO,24H * * БYФEP TEKCTA ПEPEПO
+ ,LOG,3304 4105 2202 0012     . ЛHEH, end of line
+ BYTE:,LOG,377
+ CH:,BSS,1              . character for IWA
+ IAD:,BSS,3             . descriptor: address, shift
+ ,END,

@@ -1,0 +1,13 @@
+C=======================================================================
+C     ASPID* (*ASPID) - call by *CALL ASPID*: load the program ASPID and run it.
+C     Assembled by *ASSEM (the one-pass Madlen of 1.10.72).
+C=======================================================================
+ ASPID*:,NAME,
+ *ASPID:,ENTRY,
+ B:,XTS,NAME              . push A; name of the program
+ ,XTS,
+ 13,VTM,B
+ LOADCALL:,SUBP,
+ ,UJ,LOADCALL
+ NAME:,TEXT,8HASPID
+ ,END,

@@ -1,0 +1,59 @@
+C=======================================================================
+C     Reading back the cards written by PRINT8, for ДИMИП.
+C     IДИMДИ(CARD) - function: 0 if the end of the card (words 12, 13) is blank,
+C                    else not 0.
+C     IДИMДO(CARD) - function: -1 for a card of text; 0 for ".. ", NN for "..NN",
+C                    and then these characters are replaced by blanks.
+C=======================================================================
+ IДИMДИ:,NAME,
+ IДИMДИ:,SUBP,
+ 8,BASE,IДИMДИ
+ ,ATI,9
+ 9,XTA,14B                . CARD(13)
+ ,AEX,BLANK
+ 13,U1A,                  . not blank
+ 9,XTA,13B                . CARD(12)
+ ,AEX,BLANK
+ ,ASN,64-24               . its last 3 characters
+ 13,U1A,
+ ,XTA,ZERO
+ 13,UJ,
+ IДИMДO:,ENTRY,
+ 8,BASE,IДИMДИ
+ ,ATI,9
+ 9,XTA,                   . CARD(1)
+ ,AEX,DOTS
+ ,ASN,64+24               . the first 3 characters
+ ,U1A,NOT0
+ ,XTA,ZERO
+ ,UJ,CLEAR
+ NOT0:,ASN,64+8           . the first 2
+ ,U1A,TEXT
+ 9,XTA,
+ ,ASN,64+24               . first digit
+ ,AAX,M4
+ ,ASN,64-1                . times 2
+ 15,ATX,
+ ,ASN,64-2                . times 8
+ 15,ARX,
+ 9,XTS,                   . second digit
+ ,ASN,64+16
+ ,AAX,M4
+ 15,ARX,
+ ,AOX,ZERO
+ ,UJ,CLEAR
+ TEXT:,XTA,MIN1
+ 13,UJ,
+ CLEAR:9,XTS,             . push the result
+ ,ASN,64-32
+ ,ASN,64+32
+ ,AOX,BLANK4
+ 9,STX,                   . store the word, pop the result
+ 13,UJ,
+ BLANK:,ISO,6H      
+ DOTS:,ISO,6H.. 000
+ MIN1:,INT,-1
+ ZERO:,INT,0
+ BLANK4:,LOG,1002 0040 1000 0000
+ M4:,LOG,17
+ ,END,

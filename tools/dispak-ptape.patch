@@ -1,0 +1,26 @@
+--- a/dispak/extra.c	2026-11-22 15:43:58.832626293 -0800
++++ b/dispak/extra.c	2026-12-24 07:37:39.201179927 -0800
+@@ -2145,6 +2145,23 @@
+ 		}
+ 		return E_SUCCESS;
+ 	}
++	if (((r.l >> 15) & 037) == 0) {
++		/* Output to 8-channel paper tape: raw bytes, 6 rows per word.
++		 * Both offsets are 15 bits wide (Programmer's guide, 5.3.198). */
++		char *name = getenv("DISPAK_PTAPE");
++		ushort a1 = ADDR(reg[r.l >> 20] + (r.l & 077777));
++		ushort a2 = ADDR(reg[r.r >> 20] + (r.r & 077777));
++		FILE *pt = name ? fopen(name, "ab") : NULL;
++
++		if (!pt) {
++			printf("e71: paper tape output, DISPAK_PTAPE is not set\n");
++			return E_UNIMP;
++		}
++		if (a2 >= a1)
++			fwrite(core[a1].w_b, 6, a2 - a1 + 1, pt);
++		fclose(pt);
++		return E_SUCCESS;
++	}
+ 	for (;;++addr) {
+ 		unpack(addr);
+ 		uil = uicore[addr][0];

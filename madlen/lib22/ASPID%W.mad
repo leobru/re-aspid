@@ -1,0 +1,116 @@
+C=======================================================================
+C     ASPID in library 22 of OS Dubna: start and input.
+C     *CALL ASPID*W - pages go to magnetic tape (/REGIM/ word 2 = 1).
+C     *CALL ASPID*D - to the printer. With *CALL ASPID*D:MACRO the built-in
+C     macros below are read before the text.
+C     ASCARD(BUF)   - next card for GETCH: a line of the macros or READ*.
+C     /REGIM/: 1 bold flag 200B, 2 tape, 3 records written, 4 next macro line.
+C     Assembled by *ASSEM (the one-pass Madlen of 1.10.72).
+C=======================================================================
+ ASPID*W:,NAME,
+ *REGIM*:,LC,4
+ TAPE:,EQU,*REGIM*+1
+ NREC:,EQU,*REGIM*+2
+ NEXTL:,EQU,*REGIM*+3
+ PRINT8:,SUBP,
+ READ*:,SUBP,
+ LOADANGO:,SUBP,
+ KILNUMPG:,SUBP,
+ ,UTC,IONE
+ ,XTS,
+ ,UTC,TAPE
+ ,STX,
+ ASPID*D:,ENTRY,
+ ,ATI,3                   . M3 = the control card
+ 2,VTM,*REGIM*
+ 13,MTJ,1                 . M1 = return address
+ 13,VJM,KILNUMPG
+ B1:14,BASE,B1
+ 3,XTA,2                  . its third word
+ ,AEX,TMACR               . is it :MACR?
+ ,ASN,64-8
+ ,U1A,NOMAC
+ ,UTC,MACROS
+ NOMAC:13,VTM,
+ ,ITA,13
+ ,UTC,NEXTL               . macros or 0
+ ,ATX,
+ ,XTA,BOLD                . flag of bold characters
+ 2,ATX,
+ 13,VTM,B3                . return to B3
+ ,XTS,NAME
+ ,UJ,LOADANGO             . load ASPID and run it
+ NAME:,TEXT,8HASPID
+ ASCARD:,ENTRY,
+ ,WTC,NEXTL
+ 10,VTM,
+ 10,VZM,READ*             . no macros: read a card
+ ,STI,12
+ B2:11,VTM,-13
+ 8,BASE,B2
+ COPY:10,XTA,             . copy a line
+ 12,ATX,
+ 10,UTM,1
+ 12,UTM,1
+ 11,UTM,1
+ 10,XTA,
+ ,UZA,PAD                 . end of the macros
+ ,AEX,TMACRO              . next line begins with MAKPO
+ ,ASN,64-8
+ ,U1A,COPY
+ PAD:,XTA,BLANK           . blanks up to 14 words
+ 12,ATX,
+ 12,UTM,1
+ 11,VLM,PAD
+ ,UTC,NEXTL
+ ,XTS,
+ 10,UTM,-1
+ ,ITS,10
+ 10,XTS,1
+ ,UZA,LAST
+ 10,UTC,1
+ LAST:10,VTM,
+ ,ITA,10
+ ,UTC,NEXTL
+ ,ATX,
+ ,XTA,C2
+ ,UJ,PRINT8               . print the line
+ B3:3,BASE,B3
+ 2,XTA,2                  . records written
+ ,AAX,ADDR
+ 1,UZA,                   . none
+ OCTTDEC:,SUBP,
+ 13,VJM,OCTTDEC
+ ,AAX,DIGITS
+ ,ATX,NUM
+ 3,*64,6                  . print ЗАПИСАНО nn ЛИСТОВ
+ 1,UJ,
+ INFO:,Z00,TEXT
+ ,Z00,TEXT                . text for *64
+ ,002,
+ 8,000,
+ TEXT:,LOG,1162 0057 1203 0440
+ ,LOG,1322 7017 0360 7417
+ NUM:,BSS,1
+ TEXT2:,LOG,360 7453 1203 0462
+ ,LOG,1342 1016 4620 7417
+ MACROS:,ISO,48H%CK # #CHП _ #CCБ & #CПБ @ #ДCK58 #ДCЦ60 #HCЦ1 #
+ ,ISO,48HPП    #MAKPO Г #A0 #HOBCЦ #БC3 #CГ0 #A0 #ПБ #Ц #
+ ,ISO,48HKOHMAK#MAKPO ГГ #KПБ #БC3 #A3 #KOHMAK           
+ ,ISO,48H      #MAKPO HA #A0 #KПБ #БC1 #BC2 #CГ0 #A3 #KOH
+ ,ISO,48HMAK   #MAKPO ПEPH #A0 #KПБ #CГ6 #BC2 #БC1 #ЛA3 #
+ ,ISO,48HKOHMAK      #MAKPO ПEP #A0 #KПБ #CГ6 #BC2 #БC1 #
+ ,ISO,48HA0 #KOHMAK        #MAKPO ПAP #A0 #БC5 #CГ0 #BC10
+ ,ISO,48H #A6 #KOHMAK      #MAKPO ПOД #A12 #TAБ36 - #БC3 
+ ,ISO,48H#KOHMAK           #MAKPO Б #ПБ #KOHMAK    #MAKPO
+ ,ISO,18H M #KПБ #KOHMAK   
+ ,LOG,0                       . end of the macros
+ BOLD:,LOG,200
+ C2:,LOG,2
+ DIGITS:,LOG,360 7417 0360 7417. blanks (GOST) and digits
+ BLANK:,ISO,6H      
+ TMACRO:,ISO,6H%MAKPO
+ IONE:,INT,1
+ TMACR:,ISO,6H :MACR
+ ADDR:,LOG,7 7777
+ ,END,

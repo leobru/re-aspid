@@ -1,0 +1,65 @@
+C     TWO-COLUMN LISTING OF CARD IMAGES (VARIANT B ONLY)
+      SUBROUTINE ДИМИП(IA,PR)
+      DIMENSION IA(11)
+      EXTERNAL PR
+      COMMON /ДИМИП/ NP,NL,KB(1430),IFREAD,IFOLD,LCOL,LPAGE
+      DATA NP/0/,NL/0/,KB/1430*6H      /,IFREAD/0/,IFOLD/1/,
+     *LCOL/65/,LPAGE/130/
+      IF(NP.NE.0) GO TO 2
+      NP=1
+      IF(IFOLD.EQ.0) GO TO 1
+      WRITE(51,106)
+      GO TO 2
+    1 WRITE(51,100)
+  100 FORMAT('1',94X,'  2'//)
+  101 FORMAT(1X)
+    2 NL=NL+1
+      CALL PR(IA)
+      IF(IДИМДИ(IA).NE.0) IFREAD=1
+      N=IДИМДО(IA)
+      IF(IA(1).NE.6H*READ ) GO TO 3
+      IF(IA(2).NE.6HOLD   ) GO TO 3
+      NL=LPAGE
+      GO TO 13
+    3 IF(NL.GT.LCOL) GO TO 5
+      DO 4 I=1,11
+      KB(22*NL+I-22)=IA(I)
+    4 CONTINUE
+      GO TO 7
+    5 NL=NL-LCOL
+      DO 6 I=12,22
+      KB(22*NL+I-22)=IA(I-11)
+    6 CONTINUE
+      NL=NL+LCOL
+    7 IF(N) 13,8,9
+    8 N=LCOL
+    9 N=NL+N-1
+      IF(N.LE.LCOL) GO TO 12
+      IF(NL.GT.LCOL) GO TO 11
+      N=LCOL
+      GO TO 12
+   11 IF(N.GT.LPAGE) N=LPAGE
+   12 NL=N
+   13 IF(NL.NE.LPAGE) GO TO 19
+      DO 14 N=1,LCOL
+      WRITE(51,103)(KB(22*N+I-22),I=1,22)
+   14 CONTINUE
+  103 FORMAT(1X,10A6,A3,1X,10A6,A3)
+      DO 15 I=1,1430
+   15 KB(I)=6H      
+      NP=NP+2
+      N=NP+1
+      IF(IFOLD.EQ.0) GO TO 16
+      WRITE(51,106)
+      GO TO 18
+   16 IF(IFREAD.EQ.0) GO TO 17
+      WRITE(51,104)NP,N
+  104 FORMAT('1*',29X,I3,61X,I3//)
+      IFREAD=0
+      GO TO 18
+   17 WRITE(51,105)NP,N
+  105 FORMAT('1',30X,I3,61X,I3//)
+   18 NL=0
+   19 RETURN
+  106 FORMAT('1')
+      END

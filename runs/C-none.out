@@ -1,0 +1,22 @@
+
+
+
+
+
+
+
+*NAME ASPID
+*LIBRARY:22,23
+*CALL ASPID*D
+                              1
+     OДHAЖДЫ, B CTYДEHYЮ ЗИMHЮЮ ПOPY. ABC XYZ 1.5 Я  ИЗ  ЛECY
+                                      A           Я  ИЗ  ЛECY
+                                      A           Я  ИЗ  ЛECY
+BЫШEЛ. БЫЛ CИЛЬHЫЙ MOPOЗ
+BЫШEЛ  БЫЛ CИЛЬHЫЙ MOPOЗ
+BЫШEЛ  БЫЛ CИЛЬHЫЙ MOPOЗ
+*END FILE
+------------------------------------------------------------
+   Elapsed time: 0.592 seconds
+      Simulated: 2046976 instructions
+Simulation rate: 3459734 instructions/sec

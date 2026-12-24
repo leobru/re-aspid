@@ -1,0 +1,59 @@
+ IДИMДИ:,NAME,DTRAN  /01.06.84/
+ IДИMДИ:,SUBP,
+ GAK/3:,EQU,*0026B-IДИMДИ
+ GAK/4:,EQU,GAK/3+3
+ GAK/5:,EQU,GAK/3+1
+ GAK/6:,EQU,GAK/3+5
+ GAK/7:,EQU,GAK/3+2
+ GAL/0:,EQU,GAK/3+4
+ 8,VTM,IДИMДИ
+ ,ATI,9
+ 9,XTA,14B
+ 8,AEX,GAK/3.*0026B-IДИMДИ
+ 13,U1A,
+ 9,XTA,13B
+ 8,AEX,GAK/3.*0026B-IДИMДИ
+ ,ASN,64-24
+ 13,U1A,
+ 8,XTA,GAK/4.GAK/3+3
+ 13,UJ,
+C===========================================
+ IДИMДO:,ENTRY,
+C===========================================
+ 8,VTM,IДИMДИ
+ ,ATI,9
+ 9,XTA,
+ 8,AEX,GAK/5.GAK/3+1
+ ,ASN,64+24
+ ,U1A,*0012B
+ 8,XTA,GAK/4.GAK/3+3
+ ,UJ,*0023B
+ *0012B:,ASN,64+8
+ ,U1A,*0022B
+ 9,XTA,
+ ,ASN,64+24
+ 8,AAX,GAK/6.GAK/3+5
+ ,ASN,64-1
+ 15,ATX,
+ ,ASN,64-2
+ 15,ARX,
+ 9,XTS,
+ ,ASN,64+16
+ 8,AAX,GAK/6.GAK/3+5
+ 15,ARX,
+ 8,AOX,GAK/4.GAK/3+3
+ ,UJ,*0023B
+ *0022B:8,XTA,GAK/7.GAK/3+2
+ 13,UJ,
+ *0023B:9,XTS,
+ ,ASN,64-32
+ ,ASN,64+32
+ 8,AOX,GAL/0.GAK/3+4
+ 9,STX,
+ 13,UJ,
+ *0026B:,ISO,12H      .. 000
+ ,INT,-1
+ ,INT,0
+ ,OCT,1002 0040 1
+ ,LOG,17
+ ,END,

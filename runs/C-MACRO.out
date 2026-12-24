@@ -1,0 +1,51 @@
+                                             24 ДEK 26 07.57
+ ЙOKCEЛ      БЭCM-6/5     ШИФP-12
+ MOHИTOPHAЯ CИCTEMA  ′Д Y Б H A′  -  20/10/88
+
+
+
+
+
+
+
+             ЖЖЖ   ЖЖЖ  ЖЖЖЖ   ЖЖЖ  ЖЖЖ
+            Ж   Ж Ж     Ж   Ж   Ж   Ж  Ж
+            Ж   Ж  ЖЖЖ  Ж   Ж   Ж   Ж   Ж
+            Ж   Ж     Ж Ж   Ж   Ж   Ж   Ж
+            Ж   Ж     Ж ЖЖЖЖ    Ж   Ж   Ж
+            ЖЖЖЖЖ Ж   Ж Ж       Ж   Ж   Ж
+            Ж   Ж  ЖЖЖ  Ж      ЖЖЖ  ЖЖЖЖ
+
+
+
+
+
+
+
+
+*NAME ASPID
+*LIBRARY:22,23
+*CALL ASPID*D:MACRO
+  %CK ≠ ≠CHП _ ≠CCБ ∧ ≠CПБ ° ≠ДCK58 ≠ДCЦ60 ≠HCЦ1 ≠PП
+  ≠MAKPO Г ≠A0 ≠HOBCЦ ≠БC3 ≠CГ0 ≠A0 ≠ПБ ≠Ц ≠KOHMAK
+  ≠MAKPO ГГ ≠KПБ ≠БC3 ≠A3 ≠KOHMAK
+  ≠MAKPO HA ≠A0 ≠KПБ ≠БC1 ≠BC2 ≠CГ0 ≠A3 ≠KOHMAK
+  ≠MAKPO ПEPH ≠A0 ≠KПБ ≠CГ6 ≠BC2 ≠БC1 ≠ЛA3 ≠KOHMAK
+  ≠MAKPO ПEP ≠A0 ≠KПБ ≠CГ6 ≠BC2 ≠БC1 ≠A0 ≠KOHMAK
+  ≠MAKPO ПAP ≠A0 ≠БC5 ≠CГ0 ≠BC10 ≠A6 ≠KOHMAK
+  ≠MAKPO ПOД ≠A12 ≠TAБ36 - ≠БC3 ≠KOHMAK
+  ≠MAKPO Б ≠ПБ ≠KOHMAK
+  ≠MAKPO M ≠KПБ ≠KOHMAK
+                            1
+                        ГЛABA ПEPBAЯ
+                        ГЛABA ПEPBAЯ
+                        ГЛABA ПEPBAЯ
+   OДHAЖДЫ, B CTYДEHYЮ ЗИMHЮЮ ПOPY, Я ИЗ ЛECY BЫШEЛ. MOPOЗ
+                                                     MOPOЗ
+                                                     MOPOЗ
+БЫЛ CИЛЬHЫЙ.
+*END FILE
+------------------------------------------------------------
+   Elapsed time: 0.061 seconds
+      Simulated: 2215885 instructions
+Simulation rate: 36390413 instructions/sec

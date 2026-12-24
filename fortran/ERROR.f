@@ -1,0 +1,38 @@
+C     PUT MESSAGE NERR INTO LINE; PRENT PRINTS IT
+      SUBROUTINE ERROR
+      INTEGER LAST,KEEP
+      COMMON /ASP1/ K1(5)
+      COMMON /ASP2/ K2(463)
+      COMMON /ASP3/ K3(21)
+      COMMON /ASP4/ LINE(48),KPAGE(1500)
+      COMMON /ASP5/ K5(9)
+      COMMON /ASP6/ K6(7),NERR,K61(6)
+      GO TO (1,2,3,4,5,6,7,8,9),NERR
+    1 LINE(25)=6HHEKOP.
+      LINE(26)=6H KOM. 
+      RETURN
+    2 LINE(27)=6HBEЛИK 
+      LINE(28)=6HAБЗAЦ 
+      RETURN
+    3 LINE(29)=6HBEЛИK 
+      LINE(30)=6HCДB ГP
+      RETURN
+    4 LINE(31)=6HHEKOP.
+      LINE(32)=6HOTCTYП
+      RETURN
+    5 LINE(33)=6HДЛИHHO
+      LINE(34)=6HE CЛ. 
+      RETURN
+    6 LINE(35)=6HHEKOP.
+      LINE(36)=6H ДCK  
+      RETURN
+    7 LINE(37)=6HHEKOP.
+      LINE(38)=6H ПPOП 
+      RETURN
+    8 LINE(39)=6HHEKOP 
+      LINE(40)=6HMAKPO 
+      RETURN
+    9 LINE(41)=6HMHOГO 
+      LINE(42)=6HMAKPO 
+      RETURN
+      END

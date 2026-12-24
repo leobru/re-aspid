@@ -1,0 +1,10 @@
+ШИФР 419999 зс5^
+tap 60(2048)^
+ЕЕВ1А3
+*name
+*perso:601470
+*call plcatalog:601470
+*call dtran(PRINT)
+*end file
+``````
+ЕКОНЕЦ

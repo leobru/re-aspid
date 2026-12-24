@@ -1,0 +1,37 @@
+C     LISTING ON UNIT 51, TWO PAGES SIDE BY SIDE; ENTRY NPAGE = NEW PAGE
+      SUBROUTINE BILIST(LIN)
+      DIMENSION LIN(11),KBUF(11,66)
+      COMMON /ASP5/ MODE
+      DATA IST/3/,K/1/,L/1/,M/1/
+      IF(MODE.GT.0) RETURN
+      GO TO (1,3,4),IST
+    1 DO 2 I=1,11
+    2 KBUF(I,L)=LIN(I)
+      L=L+1
+      RETURN
+    3 WRITE(51,100)(KBUF(J,K),J=1,11),(LIN(J),J=1,11)
+  100 FORMAT(1X,10A6,1A2,3X,10A6,1A2)
+      K=K+1
+      IF(K.EQ.L) IST=3
+      RETURN
+    4 WRITE(51,101)(LIN(J),J=1,11)
+  101 FORMAT(66X,10A6,1A2)
+      RETURN
+      ENTRY NPAGE
+      IF(MODE.GT.0) RETURN
+      GO TO (5,6,8),IST
+    5 IST=3
+      IF(L.GT.1) IST=2
+      RETURN
+    6 IF(K.GE.L) GO TO 8
+      L=L-1
+      DO 7 I=K,L
+    7 WRITE(51,100)(KBUF(J,I),J=1,11)
+    8 WRITE(51,102)
+  102 FORMAT('1')
+      IST=1
+      K=IST
+      M=1
+      L=1
+      RETURN
+      END

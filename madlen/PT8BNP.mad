@@ -1,0 +1,23 @@
+C=======================================================================
+C     PT8BNP - binary output to 8-channel punched tape, in place of the routine
+C     of the same name in Monitor-80 (module IOXXPTWT). Saves the registers,
+C     reads 15 words at M3 without using them, and enters PLIKS past its beginning.
+C     PLIKS is not in Monitor-80; ASPID does not call PT8BNP.
+C=======================================================================
+ PT8BNP:,NAME,
+ SAVE*HID:,SUBP,
+ ASAVE*:,SUBP,
+ PLIKS:,SUBP,
+ ,ITS,
+ ,ITS,14
+ 14,VJM,SAVE*HID          . save the registers
+ 3,MTJ,8                  . M8 = M3
+ 2,XTA,                   . M6 = the word at M2
+ ,ATI,6
+ 14,VTM,-14
+ COPY:14,UTC,16B          . read 15 words
+ 8,XTA,
+ 14,VLM,COPY
+ 13,VTM,ASAVE*            . return through ASAVE*
+ ,UJ,PLIKS+4
+ ,END,

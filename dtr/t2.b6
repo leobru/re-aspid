@@ -1,0 +1,14 @@
+ШИФР 419999 зс5^
+tap 60(2248)^
+tap 61(9)^
+ЕЕВ1А3
+*name
+*perso:602733
+*call plcatalog:602733
+*perso:610172
+*call plcatalog:610172
+*libra:2
+*call dtran(PRINT)
+*end file
+``````
+ЕКОНЕЦ
