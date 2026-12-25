@@ -1,0 +1,7 @@
+*name aspid
+*library:22,23
+*call aspid*d
+%ДСК30 %НСЦ25 %А0
+Эта страница имеет номер 25.
+%KP
+*end file

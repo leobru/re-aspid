@@ -1,0 +1,10 @@
+*name aspid
+*library:22,23
+*call aspid*d
+%ДСК40 %А0
+Глава I %ТАБ20 . 3
+%А0
+Глава II %ТАБ19 . 17
+%А0 %ТАБ40 -
+%KP
+*end file

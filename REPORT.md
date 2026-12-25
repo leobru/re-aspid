@@ -179,21 +179,26 @@ the formatted text is read back from the disk with `cosy2txt`.
 Names decoded from the table in `ENDPR` with `directives.py`; `ENDPR` is the same
 in all variants. Meanings come from the handlers (**code**), and where marked, from
 a **run** of A. `KP` and `KK` etc. may be typed with Latin or Cyrillic letters of the
-same shape. The samples are `runs/dir-*.b6`.
+same shape. The samples are `runs/dir-*.b6`; every directive with an effect also has a
+sample for C in `runs/tutorial/`, explained in `notes/tutorial.md`. A character argument
+(`c`) needs a blank before it: `%СК #`.
+
+The empty lines of C (`БС`, `П`) show only with a `dubna` that obeys the line count in
+the first byte of a print record; older builds, used for `runs/C-*.out`, drop them.
 
 | Directive | Meaning |
 |---|---|
 | `А`n | new paragraph with indent n |
 | `ПБ` / `КПБ` | begin / end of emphasised text (capitals on tape, section 3) |
 | `В` / `НВ` | right justification on / off |
-| `ДСК`n | line length, limited to 30–80 |
+| `ДСК`n | line length, limited to 30–80; C prints only the first 62 columns and drops the rest (**run**) |
 | `ДСЦ`n | page length |
 | `П`n | line spacing, 1–3 |
 | `СК`c | control character, `%` at start |
 | `СНП`c | set the hard space character, `$` at start (**run**) |
 | `СПБ`c | set the character that emphasises the next letter, `&` at start (**run**) |
 | `ССБ`c | set the character that cancels emphasis for the next letter, `>` at start (**run**) |
-| `ТАБ`n c | put n copies of the character that follows into the line, no further than its end (**code**) |
+| `ТАБ`n c | put n copies of the character that follows into the line, no further than its end (**run** of C) |
 | `ЛА`n | paragraph moved n columns left of the margin (**run**) |
 | `СГ`n | left margin |
 | `БС`n | n blank lines |

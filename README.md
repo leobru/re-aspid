@@ -31,6 +31,8 @@ In `runs/`, `.b6` decks are for `dispak`, `.dub` decks are for `dubna`.
 
 ## Running ASPID
 
+How to write texts for it: [notes/tutorial.md](notes/tutorial.md).
+
 Library 22 runs under the [dubna](https://github.com/besm6/dubna) simulator as is:
 
 ```
