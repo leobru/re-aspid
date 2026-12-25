@@ -1,0 +1,7 @@
+*name aspid
+*library:22,23
+*call aspid*d
+%ДСК30 %ЭКЗ2 %А0
+Ну, давай на кулаки!
+%KP
+*end file
